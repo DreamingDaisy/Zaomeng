@@ -9,8 +9,9 @@
   </p>
 </div>
 
-> **发布渠道与防骗提醒**  
-> 本项目免费开源，唯一官方发布渠道为本仓库的 [Releases 页面](../../releases)。开发初衷是帮玩家省下重复的日常操作时间，**不存在任何收费版本、卡密或赞助解锁功能**。请勿向任何第三方付费购买或下载来路不明的二次打包程序，以免造成财产或账号损失。
+> **下载与发布说明**  
+> 本项目免费开源，唯一官方发布渠道为本仓库的 **[Releases 页面](https://github.com/DreamingDaisy/Zaomeng4-Assistant/releases/latest)**（点开后在下方 `Assets` 中下载 **`Zaomeng-Windows.zip`**；**不要**点网页上方的绿色 `Code → Download ZIP`，那是开发源码）。  
+> 开发初衷是帮玩家省下重复的日常操作时间，**不存在任何收费版本、卡密或赞助解锁功能**。请勿向任何第三方付费购买或下载来源不明的二次打包程序，以免造成财产或账号损失。
 
 ---
 
@@ -73,8 +74,8 @@
 - *(使用包已随附隔离的精简 Python 运行时，普通用户无需额外安装 Python)*
 
 ### 第二步：下载并完整解压
-1. 前往本仓库右侧的 **[Releases](../../releases)** 页面，找到最新正式版本。
-2. 下载附件 **`Zaomeng-Windows.zip`**。
+1. 点此进入 **[最新正式版下载页（Releases）](https://github.com/DreamingDaisy/Zaomeng4-Assistant/releases/latest)**（也可在仓库右侧栏找到 **Releases** 点进去）。
+2. 翻到页面底部的 **`Assets`** 区域，点击 **`Zaomeng-Windows.zip`** 开始下载（注意不要下载 `Source code` 源码压缩包）。
 3. **请务必完整解压**到一个独立的、拥有写入权限的文件夹（例如 `D:\Tools\造梦行囊\`），**不要**直接在压缩包内双击运行，也不要放到受系统权限保护的 `C:\Program Files\` 下。
 4. 双击运行 **`造梦行囊.exe`** 即可启动。所有本地配置、方案与运行记录均保存在程序同级的 `UserData` 文件夹中。
 
@@ -124,6 +125,20 @@
 
 本项目代码全部开源，最新正式版始终在本仓库 Releases 免费发布。任何收费转卖不仅违背开源初衷，还存在被篡改植入恶意代码、盗取账号的风险。
 </details>
+
+---
+
+## 获取安装包与问题反馈
+
+### 再次确认下载位置（首次使用 GitHub 必看）
+- **安装包直达地址**：👉 **[点击前往 Releases 最新版本](https://github.com/DreamingDaisy/Zaomeng4-Assistant/releases/latest)**
+- **下载哪个文件**：在页面最下方的 **`Assets`** 列表中，点击 **`Zaomeng-Windows.zip`**（约 20 MB，已内置运行所需环境，解压即用）。
+- **常见误区**：不要点击仓库主页上方的绿色 `<> Code → Download ZIP`，也不要下载 `Assets` 里的 `Source code (zip/tar.gz)`，那些都是给开发者看的源代码，里面没有 `造梦行囊.exe`。
+
+### 问题反馈与功能建议（Issues）
+如果你在使用过程中遇到任何异常、Bug、游戏活动变动，或者有更好的功能建议，非常欢迎到 **[Issues 页面](https://github.com/DreamingDaisy/Zaomeng4-Assistant/issues)** 点击右上角 **`New issue`** 反馈：
+- 反馈 Bug 时，建议附上：**当前软件版本号**（可在「设置 → 软件更新」查看）、**具体操作步骤**、以及**报错提示或相关截图**；
+- 贴图前记得打开右上角或账号页的**「隐藏账号信息」**（或自行打码），避免暴露个人账号与存档隐私。
 
 ---
 
