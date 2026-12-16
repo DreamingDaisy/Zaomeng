@@ -54,30 +54,35 @@ public partial class MainWindow
             VerticalScrollBarVisibility=ScrollBarVisibility.Auto
         };
         AutomationProperties.SetName(table,kind+"属性对比表");
-        DataGridTextColumn AddColumn(string label,string path,int width,bool numeric=false)
+        DataGridTextColumn AddColumn(string label,string path,int width,bool numeric=false,int minimum=68)
         {
             var style=new Style(typeof(TextBlock));
             style.Setters.Add(new Setter(VerticalAlignmentProperty,VerticalAlignment.Center));
-            style.Setters.Add(new Setter(MarginProperty,new Thickness(8,0,8,0)));
+            style.Setters.Add(new Setter(MarginProperty,new Thickness(8,0,numeric ? 12 : 8,0)));
             style.Setters.Add(new Setter(TextBlock.TextTrimmingProperty,TextTrimming.CharacterEllipsis));
             if(numeric)
             {
                 style.Setters.Add(new Setter(TextBlock.TextAlignmentProperty,TextAlignment.Right));
                 style.Setters.Add(new Setter(TextBlock.FontFamilyProperty,Resource<FontFamily>("MonoFont")));
             }
-            var column=new DataGridTextColumn {Header=label,Width=width,MinWidth=54,ElementStyle=style,
+            var column=new DataGridTextColumn {Header=label,Width=width,MinWidth=numeric ? minimum : 54,ElementStyle=style,
                 SortMemberPath=path,Binding=new Binding(path){Mode=BindingMode.OneWay,TargetNullValue="—"}};
             table.Columns.Add(column);
             return column;
         }
-        var original=AddColumn("序号","Slot",66,true);
+        var original=AddColumn("序号","Slot",68,true);
         AddColumn("名称","Source.Item.Name",160);
         AddColumn("状态","State",92);
         AddColumn("类型","Source.Item.Category",88);
         AddColumn("品质","Source.Quality",105);
         AddColumn("等级","Source.Item.Level",68,true);
         AddColumn("数量","Source.Item.Quantity",68,true);
-        var columns=stats.ToDictionary(s=>s.Key,s=>AddColumn(s.Title,$"Stats[{s.Key}]",s.Title.Length>2?110:86,true));
+        var columns = stats.ToDictionary(s => s.Key, s =>
+        {
+            bool integer = s.Key is "hpMax" or "mpMax" or "atk" or "phyDef" or "magRes";
+            int width = s.Title.Length > 2 ? 110 : integer ? 80 : 84;
+            return AddColumn(s.Title, $"Stats[{s.Key}]", width, true, integer ? 68 : 74);
+        });
         AddColumn("物品编号","Source.Item.ItemId",122,true);
         AddColumn("图片资源","Source.PictureNumber",108,true);
         table.FrozenColumnCount=2;
@@ -86,7 +91,9 @@ public partial class MainWindow
         line.Margin=new(0,12,0,6);
         var preview=new WrapPanel();
         dialog.Body.Children.Add(preview);
-        dialog.Body.Children.Add(AppDialog.Label("范围为打开时的筛选结果。选择属性可将该列移到名称后，默认从高到低。点击表头切换排序。— 表示未读取。定位不改变整理清单。"));
+        var legend = HelpText("范围为打开时的筛选结果。选择属性可将该列移到名称后，默认从高到低。点击表头切换排序。— 表示未读取。定位不改变整理清单。", 18);
+        legend.Margin = new(0, 6, 0, 0);
+        dialog.Body.Children.Add(legend);
         dialog.AddAction("关闭",DialogChoice.Cancel);
         var locate=dialog.AddAction("定位到背包",DialogChoice.Primary,primary:true);
         void ShowRow()

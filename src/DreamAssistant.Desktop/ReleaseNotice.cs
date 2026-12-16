@@ -9,19 +9,18 @@ public partial class MainWindow
 {
     private AppDialog? releaseNotice;
     private const string LocalNews = """
-        软件更新已支持内置来源。可在设置中关闭启动检查或指定其他公开仓库。
+        欢迎使用「造梦行囊」首个免费开源版本！
 
-        「执行方案」新增全选和取消全选。只调整当前筛选结果中的可选任务，不会启动任务。
+        我们开发并开源这款工具的初心很简单：希望能帮热爱《造梦西游4》的玩家们省下每天机械重复的日常时间，把精力留给真正有趣的游戏体验。
 
-        神秘商店结果不明时不会重买。符合条件时会重新读取同一存档，再继续无关任务。任务摘要会显示失败原因。
+        本软件永久免费、代码公开透明，没有任何收费项目、会员门槛或暗箱操作。请务必仅通过官方开源仓库免费下载，切勿轻信任何收费群、倒卖包或来路不明的闭源工具，谨防上当受骗或造成账号损失。
 
-        航海宝箱每周最多 3 次，仅在活动期的周六、周日尝试。部分限时活动将先核对官方档期。
+        本版核心能力涵盖：
+        · 日常与副本：一键日常、执行方案编排（支持全选/取消全选）、快捷副本、悬赏检索与官方档期核对
+        · 物资与推算：道具/装备/羽毛整理、属性对比、打造与法宝合成预算、商城兑换核对
+        · 辅助与工具：宠物坐骑资质筛选、九转炼丹练习与辅助、独立运行输出与 GitHub 正式版安全更新
 
-        前台放生增加本次捕获、确认框和回执核对。画面不明确时请回背包手动检查。
-
-        勾选下方选项可在下次更新前隐藏这条公告，之后仍可从设置中打开。
-
-        自动放生仍有误判风险，建议保持关闭，使用同存档名单手动核对。
+        安全提醒：部分写入与不可逆操作（出售、分解、放生、兑换等）请在确认弹窗中仔细核对账号、存档与数量；实验性「前台自动放生」默认关闭，建议保持关闭并使用背包回读手动核对。
         """;
 
     private void ShowUnreadNotice(object? sender,EventArgs args)
@@ -55,11 +54,24 @@ public partial class MainWindow
             if(onlyUnread && hidden)return;
         }
         catch(Exception ex) when(ex is IOException or UnauthorizedAccessException) { }
-        var window=new AppDialog(this,"版本公告",560){ShowActivated=captureDirectory==null};
+        var window=new AppDialog(this,"版本公告",Math.Min(728, SystemParameters.WorkArea.Width)){ShowActivated=captureDirectory==null};
         releaseNotice=window;
-        window.Body.Children.Add(Text($"造梦行囊  v{noticeVersion}",16,true));
-        window.Body.Children.Add(AppDialog.Label(text,14));
-        window.Body.Children.Add(Text("可在「设置 → 软件更新 → 版本公告」中再次查看。",12,false,"MutedBrush"));
+        var header = VersionHeader("造梦行囊", noticeVersion, 18);
+        header.Margin = new(0, 0, 0, 14);
+        var openSource = Pill(Text("免费开源", 12, true, "SuccessBrush"), "SuccessTintBrush");
+        openSource.Margin = new(8, 0, 0, 0);
+        header.Children.Add(openSource);
+        window.Body.Children.Add(header);
+
+        var announcement = AppDialog.Label(text, 13);
+        announcement.LineHeight = 22;
+        var card = Callout(announcement);
+        card.CornerRadius = new(8);
+        card.Padding = new(16, 14, 16, 14);
+        window.Body.Children.Add(card);
+        var tip = HelpText("可在「设置 → 软件更新 → 版本公告」中再次查看。");
+        tip.Margin = new(0, 12, 0, 0);
+        window.Body.Children.Add(tip);
         var mute=new CheckBox{Content="下次更新前不再显示",IsChecked=hidden,Margin=new(0,14,0,0)};
         window.Body.Children.Add(mute);
         window.AddAction("我知道了",DialogChoice.Primary,true,true);

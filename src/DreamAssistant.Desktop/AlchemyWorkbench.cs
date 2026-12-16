@@ -20,11 +20,15 @@ public partial class MainWindow
             materialTrialNeedsReconnect || readOnlyUseBuild)) return;
         var title = mode switch { "local" => "计时练习", "practice" => "在线练习", "free" => "免费正式局", _ => "继续正式局" };
         var dialog = new AppDialog(this, $"九转炼丹 · {title}", 575);
-        var info = MonoText("等待开始", 14, true, "AccentBrush");
-        dialog.Body.Children.Add(info);
+        var info = MonoText("等待开始", 13, false, "AccentBrush");
+        info.FontWeight = FontWeights.SemiBold;
+        info.TextAlignment = TextAlignment.Center;
+        var score = Callout(info, outline: "TopHighlightBrush");
+        score.CornerRadius = new(18);
+        dialog.Body.Children.Add(score);
         var board = new UniformGrid { Columns = 7, Rows = 6, HorizontalAlignment = HorizontalAlignment.Center, Margin = new(0,10,0,10) };
         dialog.Body.Children.Add(board);
-        var hint = AppDialog.Label(local ? "本地模拟相邻三合一与连锁，落渣和发药按历史配置估算。练习不发奖励。" :
+        var hint = HelpText(local ? "本地模拟相邻三合一与连锁，落渣和发药按历史配置估算。练习不发奖励。" :
             mode == "free" ? "开始将消耗一次免费活动机会。未核实免费次数时不启动，不购买次数。" :
             mode == "resume" ? "继续当前存档未结束的正式局。" : "在线练习不发奖励。");
         dialog.Body.Children.Add(hint);
@@ -32,10 +36,14 @@ public partial class MainWindow
         var goal = new ComboBox { ItemsSource = new[]{"手动结算","5,000 分","10,000 分","20,000 分","45,000 分"}, SelectedIndex = 4, Width = 145 };
         AutomationProperties.SetName(goal,"达标结算");
         options.Children.Add(goal);
-        options.Children.Add(Text("  默认 45,000 分自动结算，可改为手动", 12, false, "MutedBrush"));
+        var goalHint = HelpText("默认 45,000 分自动结算，可改为手动");
+        goalHint.Margin = new(10, 0, 0, 0);
+        goalHint.VerticalAlignment = VerticalAlignment.Center;
+        options.Children.Add(goalHint);
         dialog.Body.Children.Add(options);
         var advisor=new AlchemyAdvisor();
-        var strategy=AppDialog.Label("正在等待棋盘。",12);
+        var strategy = HelpText("正在等待棋盘。");
+        strategy.Margin = new(0, 8, 0, 6);
         dialog.Body.Children.Add(strategy);
         var history=new TextBox {IsReadOnly=true,TextWrapping=TextWrapping.Wrap,MaxHeight=135,
             VerticalScrollBarVisibility=ScrollBarVisibility.Auto};
@@ -61,7 +69,7 @@ public partial class MainWindow
         bool refreshed=false;
         var rewardCheck=Button("核对奖励到账",()=>{});
         rewardCheck.Visibility=Visibility.Collapsed;
-        var receiptText=AppDialog.Label("");
+        var receiptText=HelpText("");
         receiptText.Visibility=Visibility.Collapsed;
         dialog.Body.Children.Add(receiptText);
         dialog.Body.Children.Add(rewardCheck);
@@ -117,11 +125,14 @@ public partial class MainWindow
             {
                 int pos = AlchemyTurn.DisplayIndex(n/7,n%7);
                 if (!AlchemyTurn.Playable(pos)) { board.Children.Add(new Border()); continue; }
-                var tile = AlchemyTile(turn?.Cells.ElementAtOrDefault(pos) ?? 0);
+                int tier = turn?.Cells.ElementAtOrDefault(pos) ?? 0;
+                var tile = AlchemyTile(tier);
                 if (pos == recommended && !finished) { tile.SetResourceReference(Border.BorderBrushProperty,"AccentBrush"); tile.BorderThickness=new(2); }
                 var cell = new Button { Content=tile, Width=52, Height=49, Padding=new(0), BorderThickness=new(0),
                     Background=System.Windows.Media.Brushes.Transparent,
                     IsEnabled=!finished && !pending && !automatic && turn?.CanPlay(pos)==true };
+                // Occupied cells are read-only, but their tier colors still convey board state.
+                if (tier > 0) cell.Opacity = 1;
                 AutomationProperties.SetName(cell,$"丹炉位置 {pos}");
                 cell.Click += async (_,_) => await Play("move",pos);
                 board.Children.Add(cell);

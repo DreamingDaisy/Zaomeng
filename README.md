@@ -1,12 +1,173 @@
-# 造梦行囊
+<div align="center">
+  <img src="docs/images/brand-logo.png" alt="造梦行囊徽标" width="88" height="88" />
+  <h1>造梦行囊</h1>
+  <p><strong>免费开源的《造梦西游4》Windows 桌面日常与物资助手</strong></p>
+  <p>
+    <img alt="Platform" src="https://img.shields.io/badge/Windows-10%20%2F%2011-262119?style=flat-square&labelColor=141518&color=CFA15A" />
+    <img alt=".NET 10 WPF" src="https://img.shields.io/badge/.NET%2010-WPF-262119?style=flat-square&labelColor=141518&color=CFA15A" />
+    <img alt="Free & Open Source" src="https://img.shields.io/badge/开源免费-永久免费无收费-17261F?style=flat-square&labelColor=141518&color=62B388" />
+  </p>
+</div>
 
-《造梦西游4》的日常与物资工具。启动程序为 `造梦行囊.exe`，用户配置保存在程序目录的 `UserData` 文件夹。
+> **免费开源与防骗声明**  
+> 本项目**完全免费、代码公开透明**，没有任何付费功能、卡密、会员门槛或广告。开发初衷只是为了帮同样热爱《造梦西游4》的玩家省下机械重复的日常时间。  
+> **请务必仅从本仓库的 [Releases 页面](../../releases) 免费下载使用，切勿向任何个人、群聊或网店花钱购买倒卖包，也不要轻信来路不明的闭源收费工具，谨防上当受骗或造成账号受损。**
 
-## v0.76.2
+---
 
-执行方案的「全选」和「取消全选」只改变当前可见且能手动勾选的任务。搜索、分类和只看已勾选会影响范围。该操作不会提交游戏请求。
+## 界面预览
 
-- 桌面界面位于 src/DreamAssistant.Desktop，方案操作见 PlannerWorkspace.cs。
-- 执行队列与结果汇总位于 src/DreamAssistant.Core，离线回归检查位于 checks。
-- Python 后端位于 backend，测试位于 backend/tests。
-- 构建步骤见上级目录的 GitHub发布/发布说明.md。使用 Windows、.NET 10 SDK 和 Python 3.13。完整工作区的 local-feed 可供离线还原，纯源码包请使用 NuGet。
+内置 **玄墨流金（深色）** 与 **宣纸朱砂（浅色）** 两套精雕桌面主题，支持顶栏一键切换。
+
+### 物资管理 · 装备整理与分段容量预览（玄墨深色）
+![物资管理与装备整理（玄墨深色）](docs/images/hero-inventory-dark.png)
+
+### 宣纸朱砂浅色模式对照
+![物资管理与装备整理（宣纸浅色）](docs/images/inventory-light.png)
+
+<table>
+  <tr>
+    <td width="50%">
+      <strong>执行方案编排与批量勾选</strong><br/>
+      <img src="docs/images/planner-dark.png" alt="执行方案" />
+    </td>
+    <td width="50%">
+      <strong>商城兑换与限购预算器</strong><br/>
+      <img src="docs/images/shop-budget-dark.png" alt="商城兑换" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>九转炼丹 · 器物棋盘与练习</strong><br/>
+      <img src="docs/images/alchemy-dark.png" alt="九转炼丹" />
+    </td>
+    <td width="50%">
+      <strong>宠物坐骑 · 多维资质筛选</strong><br/>
+      <img src="docs/images/companions-dark.png" alt="宠物坐骑" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## 核心功能一览
+
+| 模块 | 主要能力 |
+| --- | --- |
+| **执行方案与一键日常** | 覆盖 34 项日常任务与 75 项配置字段；支持自定义编排顺序、方案导入/导出、按当前筛选一键全选/取消全选；自动核对部分限时活动及周末双倍官方档期（按北京时间计算）。 |
+| **副本刷取与悬赏** | 支持 3 个独立快捷副本位置、主线 65 关与罗汉堂 27 关入口检索、普通与神域悬赏按地点/奖励/编号查询、逐轮掉落统计与点券预算上限保护。 |
+| **背包整理与属性对比** | 道具、装备、羽毛完整回读；支持名称/编号/品质/部位筛选、分段式容量条实时预览腾出格数、多属性横向对比表、前后背包净增减对账。 |
+| **打造合成与商城预算** | 内置 310 件装备与 20 种法宝（224 套公式）配方，自动核对背包材料与灵魂缺口；支持法宝五行组合与成长率目标判定；商城 96 档商品支持份数预算与周限购核对。 |
+| **宠物坐骑工具** | 支持生命/攻击/防御资质及宠物潜力/根骨/灵力多维筛选、出战管理、捕捉条件按档案保存与同存档背包变化核对。 |
+| **九转炼丹助手** | 提供离线棋盘推演沙盘、30 格计时练习局、自动落子建议与步步落子记录，支持设定目标分数自动结算。 |
+| **多档案与安全更新** | 本地多档案配置相互隔离，支持自动备份恢复、隐私信息一键隐藏、独立运行输出窗以及基于 GitHub Releases SHA-256 校验的一键安全更新。 |
+
+---
+
+## 新手三步上手指引
+
+### 第一步：确认系统环境
+- **操作系统**：Windows 10（版本 2004 及以上）或 Windows 11（64 位）
+- **运行依赖**：
+  - [.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/download/dotnet/10.0)
+  - Microsoft Edge WebView2 Runtime（Windows 11 默认自带，Win10 如缺失可从[微软官网](https://developer.microsoft.com/microsoft-edge/webview2/)安装）
+- *(使用包已随附隔离的精简 Python 运行时，普通用户无需额外安装 Python)*
+
+### 第二步：下载并完整解压
+1. 前往本仓库右侧的 **[Releases](../../releases)** 页面，找到最新正式版本。
+2. 下载附件 **`Zaomeng-Windows.zip`**。
+3. **请务必完整解压**到一个独立的、拥有写入权限的文件夹（例如 `D:\Tools\造梦行囊\`），**不要**直接在压缩包内双击运行，也不要放到受系统权限保护的 `C:\Program Files\` 下。
+4. 双击运行 **`造梦行囊.exe`** 即可启动。所有本地配置、方案与运行记录均保存在程序同级的 `UserData` 文件夹中。
+
+### 第三步：登录存档并开始使用
+1. 启动后点击右上角 **「登录游戏」** 或左侧 **「账号存档」**。
+2. 点击 **「登录官方账号」**，在弹出的 4399 官方网页中正常登录，随后点击 **「授权并读取存档」**。
+3. 在存档列表中选择要进入的角色槽位，进入后即可自动同步余额并刷新背包、使用日常与物资工具。
+
+> **单会话提醒**  
+> 同一游戏存档同一时间只能由一个客户端连接。若需要回到网页/客户端游玩该存档，请先在「账号存档」点击 **「断开游戏连接」**，避免两边同时在线顶号。
+
+---
+
+## 安全与隐私说明
+
+- **官方网页登录，不保存密码**：账号登录完全在 4399 官方网页中完成，软件不收集、不存储、不上传任何账号密码或授权令牌。
+- **不可逆操作多重确认**：涉及出售装备/道具、分解羽毛、兑换商品、删除存档或放生宠物等不可逆操作时，均提供独立确认窗，部分高风险操作需手动输入确认短语。
+- **实验性功能默认关闭**：前台自动放生等功能默认保持关闭；如遇网络波动或结果未确认，软件会主动停止而非盲目重试，请先刷新背包核对后再继续。
+- **隐私隐藏模式**：点击账号名或「隐藏账号信息」可一键脱敏显示，方便录屏、截图或分享交流。
+- **数据备份**：每次保存配置都会自动生成 `workspace.json.bak` 备份；升级新版时软件更新器也会自动保留整个 `UserData` 文件夹。
+
+---
+
+## 常见问题（FAQ）
+
+<details>
+<summary><strong>1. 双击 造梦行囊.exe 没反应或提示缺少运行时怎么办？</strong></summary>
+
+请下载安装微软官方的 **.NET 10 Desktop Runtime (x64)**（注意选择 `Desktop Runtime` 而非仅控制台运行时）。安装完成后重新双击启动即可。
+</details>
+
+<details>
+<summary><strong>2. 如何从旧版本升级并保留原有方案和配置？</strong></summary>
+
+- **已内置更新器的版本**：在「设置 → 软件更新」点击「检查更新」，下载校验完成后点击「重启并安装」，程序会自动保留 `UserData` 目录。
+- **手动升级**：先关闭旧版并备份整个 `UserData` 文件夹，将新版解压到新目录后，把备份的 `UserData` 复制到新版 `造梦行囊.exe` 同级目录即可。
+</details>
+
+<details>
+<summary><strong>3. 为什么背包或商城里物品没有显示游戏原图？</strong></summary>
+
+为尊重版权并保持安装包轻量，发布包未内置游戏原版美术资源。你可以在对应页面勾选「加载道具图片 / 显示装备图片」并指定本机图片目录，或在「设置 → 外观」按需开启在线补图（默认关闭，不携带任何账号或登录信息）。
+</details>
+
+<details>
+<summary><strong>4. 为什么不要从第三方群聊或网店购买本工具？</strong></summary>
+
+本项目代码全部开源，最新正式版始终在本仓库 Releases 免费发布。任何收费转卖不仅违背开源初衷，还存在被篡改植入恶意代码、盗取账号的风险。
+</details>
+
+---
+
+## 开发者构建与离线测试
+
+欢迎开发者审查源码、提交 Issue 或共同完善。本项目采用 **C# / WPF（.NET 10）** 桌面外壳 + **Python 3.12/3.13** 后端 worker 架构，包含 **1,183 项**离线自动化校验（Core 391 + Backend 321 + 宠物 12 + WPF 界面 459）。
+
+### 本地构建环境
+- Windows 10/11 + [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)（`global.json` 指定 `10.0.101`）
+- Python 3.12+（测试推荐 Python 3.13）
+
+### 常用构建与验证命令（PowerShell）
+
+```powershell
+# 1. 运行 Python 后端单元测试（321 项）
+Push-Location backend
+py -3.13 -B -m unittest discover -s tests
+Pop-Location
+
+# 2. 构建 Release 桌面端
+dotnet build src/DreamAssistant.Desktop/DreamAssistant.Desktop.csproj -c Release
+
+# 3. 运行 .NET 核心逻辑离线校验（391 项）
+$env:DREAM_ASSISTANT_TEST_PYTHON = (py -3.13 -c "import sys; print(sys.executable)").Trim()
+dotnet run --project checks/DreamAssistant.Checks.csproj -c Release -- ./check-data/core-verify
+```
+
+### 目录结构
+
+```text
+├── src/
+│   ├── DreamAssistant.Core/      # 核心模型、方案校验、配方/商城/炼丹/更新引擎
+│   └── DreamAssistant.Desktop/   # WPF 桌面端界面、玄墨/宣纸双主题与各工作台
+├── backend/                      # 协议编解码、游戏会话、物资投影与单元测试
+├── checks/                       # Core 层 391 项离线回归测试套件
+├── tools/                        # 离线目录核对与运行时打包辅助脚本
+└── docs/                         # README 截图与版本发布说明
+```
+
+---
+
+## 致谢与声明
+
+- 本项目仅供个人学习、资料整理与节省日常操作时间之用，与 4399 及《造梦西游4》官方无任何隶属关系。
+- 随包使用的第三方开源协议详见发布包内的 `ThirdPartyNotices` 目录。
+- 请合理游戏、遵守平台规则，涉及账号资产与不可逆操作请始终以游戏内实际状态为准。

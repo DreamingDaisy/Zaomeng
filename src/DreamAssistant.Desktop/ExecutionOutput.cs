@@ -38,9 +38,12 @@ public partial class MainWindow
         {
             Owner=this,ShowActivated=captureDirectory==null,Title="造梦行囊 · 运行输出",Width=Math.Min(830,SystemParameters.WorkArea.Width),
             Height=Math.Min(590,SystemParameters.WorkArea.Height),MinWidth=520,MinHeight=320,Content=view,
-            Icon=Icon,WindowStartupLocation=WindowStartupLocation.CenterOwner,FontFamily=FontFamily
+            Icon=new System.Windows.Media.Imaging.BitmapImage(new Uri("pack://application:,,,/Assets/app.ico")),
+            UseLayoutRounding=true,SnapsToDevicePixels=true,
+            WindowStartupLocation=WindowStartupLocation.CenterOwner,FontFamily=FontFamily
         };
-        window.SetResourceReference(BackgroundProperty,"CardBrush");
+        window.SetResourceReference(BackgroundProperty,"CanvasBrush");
+        window.SetResourceReference(ForegroundProperty,"TextBrush");
         outputWindow=window;redrawOutput=refresh;
         window.PreviewKeyDown+=(_,e)=>{
             if(e.Key==System.Windows.Input.Key.Escape) { e.Handled=true;window.Close(); }
@@ -52,7 +55,7 @@ public partial class MainWindow
 
     private FrameworkElement BuildOutputPanel(out Action refresh)
     {
-        var layout=new DockPanel { Margin=new Thickness(18) };
+        var layout = new DockPanel();
         var bar=new DockPanel { Margin=new(0,0,0,12) };
         var title=Text("运行输出",17,true);
         title.VerticalAlignment=VerticalAlignment.Center;
@@ -71,7 +74,7 @@ public partial class MainWindow
         close.ToolTip="Esc 关闭输出窗口，执行中的任务继续运行";
         close.Margin=new(10,0,0,0);
         DockPanel.SetDock(close,Dock.Right);footer.Children.Add(close);
-        var count=Text("",12,false,"MutedBrush");count.VerticalAlignment=VerticalAlignment.Center;
+        var count=HelpText("");count.VerticalAlignment=VerticalAlignment.Center;
         footer.Children.Add(count);
         DockPanel.SetDock(footer,Dock.Bottom);layout.Children.Add(footer);
         var log=new TextBox
@@ -79,10 +82,14 @@ public partial class MainWindow
             IsReadOnly=true,IsUndoEnabled=false,AcceptsReturn=true,TextWrapping=TextWrapping.Wrap,
             VerticalScrollBarVisibility=ScrollBarVisibility.Auto,HorizontalContentAlignment=HorizontalAlignment.Stretch,
             VerticalContentAlignment=VerticalAlignment.Top,Padding=new(12),MinHeight=100,
-            FontFamily=new FontFamily("Cascadia Mono,Microsoft YaHei UI"),FontSize=13
+            FontFamily=Resource<FontFamily>("MonoFont"),FontSize=12.5,
+            Background=Brushes.Transparent,BorderBrush=Brushes.Transparent
         };
         AutomationProperties.SetName(log,"运行输出内容");
-        layout.Children.Add(log);
+        var viewport = Callout(log, "CardBrush");
+        viewport.Padding = new(0);
+        viewport.CornerRadius = new(8);
+        layout.Children.Add(viewport);
         void Draw()
         {
             var visible=executionOutput.Where(e=>(warnings.IsChecked!=true || e.Warning) &&
@@ -103,6 +110,9 @@ public partial class MainWindow
         warnings.Checked+=(_,_)=>Draw();warnings.Unchecked+=(_,_)=>Draw();
         follow.Checked+=(_,_)=>Draw();
         refresh=Draw;Draw();
-        return layout;
+        var frame = Callout(layout, "CanvasBrush", "TopHighlightBrush");
+        frame.Padding = new(18, 16, 18, 16);
+        frame.CornerRadius = new(0);
+        return frame;
     }
 }

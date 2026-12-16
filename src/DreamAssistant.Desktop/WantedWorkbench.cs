@@ -7,18 +7,30 @@ namespace DreamAssistant.Desktop;
 
 public partial class MainWindow
 {
+    private TextBlock WantedReward(string label)
+    {
+        var reward = Text(label, 12.5, false, "AccentBrush");
+        reward.FontWeight = FontWeights.Medium;
+        reward.Margin = new(0, 4, 0, 0);
+        return reward;
+    }
+
     private AppDialog ConfirmWantedAction(Window owner,WantedRow row,WantedGroup branch,string saveId)
     {
         var dialog=new AppDialog(owner,"确认指定悬赏");
         var action=row.Status switch {"ready"=>"仅交付","accepted"=>"完成并交付",_=>"接取、完成并交付"};
-        dialog.Body.Children.Add(AppDialog.Label($"{SaveCaption(saveId)} · {(branch.Group=="normal"?"普通":"神域")}悬赏剩余 {branch.Remaining} 次"));
-        dialog.Body.Children.Add(AppDialog.Label($"{row.Name} · #{row.Id} · {row.StateText}",15));
+        dialog.Body.Children.Add(HelpText($"{SaveCaption(saveId)} · {(branch.Group=="normal"?"普通":"神域")}悬赏剩余 {branch.Remaining} 次"));
+        var heading = Text($"{row.Name} · #{row.Id} · {row.StateText}", 15, true);
+        heading.Margin = new(0, 10, 0, 8);
+        dialog.Body.Children.Add(heading);
         if(QuestReward.For(row,branch.Group) is {} reward)
         {
             dialog.Body.Children.Add(AppDialog.Label(reward.Place()));
-            dialog.Body.Children.Add(AppDialog.Label(reward.Label));
+            dialog.Body.Children.Add(WantedReward(reward.Label));
         }
-        dialog.Body.Children.Add(AppDialog.Label($"将{action}该任务，可能消耗悬赏次数和副本资源。执行前重新查询列表，仅处理此编号。"));
+        var caution = HelpText($"将{action}该任务，可能消耗悬赏次数和副本资源。执行前重新查询列表，仅处理此编号。");
+        caution.Margin = new(0, 12, 0, 0);
+        dialog.Body.Children.Add(caution);
         dialog.AddAction("取消",DialogChoice.Cancel,isDefault:true);
         dialog.AddAction("确认执行",DialogChoice.Primary,primary:true);
         return dialog;
@@ -33,21 +45,28 @@ public partial class MainWindow
         var normal=new CheckBox { Content="普通悬赏",IsChecked=true,Margin=new(0,0,24,0) };
         var shenyu=new CheckBox {Content="神域悬赏",IsChecked=true};
         var filters=new ComboBox { ItemsSource=new[]{"全部类型","挑战化蛇","捉拿大盗","挑战化蛇 + 捉拿大盗"},SelectedIndex=0 };
-        var group=new WrapPanel { Margin=new(0,8,0,12) };
-        group.Children.Add(normal);group.Children.Add(shenyu);
+        var group = new DockPanel { Margin = new(0, 0, 0, 10) };
+        var read=Button("查询当前悬赏",()=>{});
+        read.Style = Resource<Style>("AccentTintButton");
+        read.Margin = new(0);
+        DockPanel.SetDock(read, Dock.Right);
+        group.Children.Add(read);
+        normal.VerticalAlignment = shenyu.VerticalAlignment = VerticalAlignment.Center;
+        group.Children.Add(normal);
+        group.Children.Add(shenyu);
         dialog.Body.Children.Add(group);
         dialog.Body.Children.Add(Field("普通悬赏类型",filters));
-        var read=Button("查询当前悬赏",()=>{});
         read.IsEnabled=captureDirectory==null && AccountState.ResourceContext!=null && !readOnlyUseBuild;
-        var hint=AppDialog.Label(sample!=null ? "离线示例" : read.IsEnabled ?
+        var hint=HelpText(sample!=null ? "离线示例" : read.IsEnabled ?
             "查询会请求游戏更新悬赏列表，可能改变当前列表。不会代为接取或交付。" : "进入存档后可查询。离线也可配置方案。");
-        dialog.Body.Children.Add(read);dialog.Body.Children.Add(hint);
+        dialog.Body.Children.Add(hint);
         var query=new TextBox {Tag="查找任务、地点、状态、奖励或编号",MaxLength=96,Margin=new(0,10,0,0)};
         System.Windows.Automation.AutomationProperties.SetName(query,"搜索悬赏和奖励");
         dialog.Body.Children.Add(query);
         var list=new StackPanel();
         dialog.Body.Children.Add(list);
-        var info=AppDialog.Label("");
+        var info=HelpText("");
+        info.Margin = new(0, 8, 0, 0);
         dialog.Body.Children.Add(info);
         dialog.AddAction("取消",DialogChoice.Cancel);
         var append=dialog.AddAction("加入执行方案",DialogChoice.Primary,primary:true);
@@ -74,27 +93,31 @@ public partial class MainWindow
                 if (enabled!=true) continue;
                 var branch=rows.SingleOrDefault(r=>r.Group==key);
                 var title=Text(name+"  ·  "+(branch==null ? "本次没有返回此类数据" :
-                    $"剩余 {branch.Remaining}/{branch.Maximum} 次"),14,true);
-                title.Margin=new(0,15,0,6);
+                    $"剩余 {branch.Remaining}/{branch.Maximum} 次"),15,true);
+                title.Margin=new(0,14,0,8);
                 list.Children.Add(title);
                 if (branch==null) continue;
                 var visible=branch.Rows.Where(r=>r.Matches(key=="normal"?filters.SelectedIndex:0) &&
                     r.MatchesSearch(term,key)).ToArray();
-                if (visible.Length==0) list.Children.Add(AppDialog.Label("没有符合条件的悬赏。"));
+                if (visible.Length==0) list.Children.Add(HelpText("没有符合条件的悬赏。"));
                 foreach(var row in visible)
                 {
                     var cell=new StackPanel();
                     cell.Children.Add(Text($"{row.Name}  ·  {row.Id}  ·  {row.StateText}",13,true));
-                    if (!row.Known) cell.Children.Add(AppDialog.Label("本地未收录，执行时跳过。"));
-                    else if (row.Target.Length!=0 && row.Target!=row.Name) cell.Children.Add(AppDialog.Label(row.Target.Replace("<br>","\n")));
+                    if (!row.Known) cell.Children.Add(HelpText("本地未收录，执行时跳过。"));
+                    else if (row.Target.Length!=0 && row.Target!=row.Name) cell.Children.Add(HelpText(row.Target.Replace("<br>","\n")));
                     if(QuestReward.For(row,key) is {} prize)
                     {
-                        cell.Children.Add(Text(prize.Place(),13,true));
-                        var rewardText=Text(prize.Label,13,true,"AccentBrush");
+                        var place = Text(prize.Place(), 13);
+                        place.Margin = new(0, 4, 0, 0);
+                        cell.Children.Add(place);
+                        var rewardText = WantedReward(prize.Label);
                         rewardText.ToolTip=$"奖励编号 {prize.RewardId} · {prize.Search} · 本地配置仅供参考，以实际交付为准。";
                         cell.Children.Add(rewardText);
                     }
-                    var card=Card(cell,new Thickness(12,8,12,8));card.Margin=new(0,0,0,6);
+                    var card = Callout(cell);
+                    card.Padding = new(14, 12, 14, 12);
+                    card.Margin = new(0, 0, 0, 10);
                     var menu=new ContextMenu();
                     menu.Items.Add(new MenuItem {Header=$"{row.Name} · #{row.Id} · {row.StateText}",IsEnabled=false});
                     var select=new MenuItem {Header="只选"+name};
@@ -123,7 +146,7 @@ public partial class MainWindow
                             single=draft;
                             dialog.Finish(DialogChoice.Secondary);
                         });
-                        pick.Margin=new(0,6,0,0);
+                        pick.Margin=new(0,9,0,0);
                         pick.HorizontalAlignment=HorizontalAlignment.Left;
                         pick.IsEnabled=sample==null && loadedContext!=null && loadedContext==AccountState.ResourceContext && !readOnlyUseBuild;
                         var individual=new MenuItem {Header=$"配置本条 · #{row.Id}",IsEnabled=pick.IsEnabled};

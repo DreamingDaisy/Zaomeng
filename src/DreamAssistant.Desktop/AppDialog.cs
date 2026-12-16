@@ -12,7 +12,7 @@ public sealed class AppDialog : Window
     public WrapPanel Actions { get; } = new() { HorizontalAlignment = HorizontalAlignment.Right };
     public DialogChoice Choice { get; private set; } = DialogChoice.Cancel;
 
-    public AppDialog(Window? owner, string title, double width = 500)
+    public AppDialog(Window? owner, string title, double width = 500, UIElement? footerStatus = null)
     {
         Icon = owner?.Icon ?? new System.Windows.Media.Imaging.BitmapImage(new Uri("pack://application:,,,/Assets/app.ico"));
         if (owner is { IsLoaded: true, IsVisible: true }) Owner = owner;
@@ -55,7 +55,16 @@ public sealed class AppDialog : Window
         close.Click += (_, _) => Finish(DialogChoice.Cancel); Grid.SetColumn(close, 2); header.Children.Add(close);
         header.MouseLeftButtonDown += (_, e) => { if (e.LeftButton == MouseButtonState.Pressed && !e.Handled) DragMove(); };
         DockPanel.SetDock(header, Dock.Top); layout.Children.Add(header);
-        var footer = new Border { Padding = new Thickness(20, 12, 20, 14), BorderThickness = new Thickness(0, 1, 0, 0), Child = Actions };
+        UIElement footerContent = Actions;
+        if (footerStatus != null)
+        {
+            var bar = new DockPanel();
+            DockPanel.SetDock(Actions, Dock.Right);
+            bar.Children.Add(Actions);
+            bar.Children.Add(footerStatus);
+            footerContent = bar;
+        }
+        var footer = new Border { Padding = new Thickness(20, 12, 20, 14), BorderThickness = new Thickness(0, 1, 0, 0), Child = footerContent };
         footer.SetResourceReference(Border.BorderBrushProperty, "LineBrush");
         DockPanel.SetDock(footer, Dock.Bottom); layout.Children.Add(footer);
         var scroll = new ScrollViewer { Content = Body, MaxHeight = Math.Max(160, SystemParameters.WorkArea.Height - 230), VerticalScrollBarVisibility = ScrollBarVisibility.Auto, HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled, Padding = new Thickness(20, 2, 20, 20) };
@@ -73,7 +82,7 @@ public sealed class AppDialog : Window
 
     public static TextBlock Label(string message, double size = 13)
     {
-        var text = new TextBlock { Text = message, FontSize = size, TextWrapping = TextWrapping.Wrap, LineHeight = size * 1.65 };
+        var text = new TextBlock { Text = message, FontSize = size, TextWrapping = TextWrapping.Wrap, LineHeight = size * 1.6 };
         text.SetResourceReference(TextBlock.ForegroundProperty, "TextBrush"); return text;
     }
     public static AppDialog Message(Window? owner, string title, string message, string primary = "知道了", string? secondary = null, string? cancel = null)

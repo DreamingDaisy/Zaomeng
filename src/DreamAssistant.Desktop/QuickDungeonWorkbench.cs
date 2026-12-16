@@ -19,7 +19,7 @@ public partial class MainWindow
         var initial = options.FirstOrDefault(s => s.Map.ControlId == (saved?.StageId ?? draft?.StageId) &&
             s.VariantId==(saved?.VariantId ?? draft?.VariantId ?? "default")) ?? options.First();
         if(slot>0 && saved==null && initial.Details==null)initial=options.First(s=>s.Details!=null);
-        var dialog = new AppDialog(this, title, 560);
+        var dialog = new AppDialog(this, title, Math.Min(640, SystemParameters.WorkArea.Width));
         var first = new ComboBox { ItemsSource = options, SelectedItem = initial, IsTextSearchEnabled = true };
         var last = new ComboBox { ItemsSource = options, SelectedItem = options.Last() };
         var count = MonoInput((saved?.Count ?? 1).ToString());
@@ -31,6 +31,12 @@ public partial class MainWindow
         System.Windows.Automation.AutomationProperties.SetName(gap,"快捷轮间等待");
         var clear = new CheckBox { Content = "推进通关进度", IsChecked = saved?.Clear ?? false, Margin = new Thickness(0, 8, 0, 8) };
         var mode=new ComboBox {ItemsSource=new[]{PalaceSouls.Title,"自选主线 · 不推进进度"},SelectedIndex=souls && saved==null ? 0 : 1};
+        TextBlock Guidance(string message)
+        {
+            var note = HelpText(message);
+            note.Margin = new(0, 8, 0, 10);
+            return note;
+        }
         if(souls)dialog.Body.Children.Add(Field("刷灵魂路线",mode));
         var mainOptions=new StackPanel();
         dialog.Body.Children.Add(mainOptions);
@@ -38,7 +44,7 @@ public partial class MainWindow
         System.Windows.Automation.AutomationProperties.SetName(search,"查找关卡和奖励");
         var extra=new CheckBox {Content="含扩展副本",IsChecked=slot>0 && initial.Details==null,
             Margin=new(10,0,0,0),VerticalAlignment=VerticalAlignment.Center};
-        var details=AppDialog.Label("");
+        var details=HelpText("");
         System.Windows.Automation.AutomationProperties.SetName(details,"关卡奖励预览");
         if(!range)
         {
@@ -50,23 +56,36 @@ public partial class MainWindow
         mainOptions.Children.Add(Field(range ? "起始关卡" : "目标关卡", first));
         if(!range)
         {
-            var card=Card(details,new Thickness(12,8,12,8));
+            var card=Callout(details);
             card.Margin=new(0,0,0,8);
             card.ToolTip="游戏配置中的副本奖励仅供参考，不保证本轮掉落。";
             mainOptions.Children.Add(card);
         }
-        mainOptions.Children.Add(range ? Field("结束关卡", last) : Field("次数（1 至 10000）", count));
-        mainOptions.Children.Add(Field("结算间隔 ms（1 至 60000，遵守关卡最低时长）",delay));
-        if (!range) mainOptions.Children.Add(Field("轮间等待 ms（0 至 60000）",gap));
+        if (range)
+        {
+            mainOptions.Children.Add(Field("结束关卡", last));
+            mainOptions.Children.Add(Field("结算间隔 ms（1 至 60000，遵守关卡最低时长）", delay));
+        }
+        else
+        {
+            mainOptions.Children.Add(FormGrid([
+                Field("次数（1 至 10000）", count),
+                Field("结算间隔 ms（1 至 60000）", delay),
+                Field("轮间等待 ms（0 至 60000）", gap)
+            ], columns: 3));
+            mainOptions.Children.Add(HelpText("结算间隔遵守关卡最低时长。"));
+        }
         if (slot > 0) mainOptions.Children.Add(clear);
-        var description = AppDialog.Label(range ? "逐关结算，每关一次。会改变存档通关进度，原版提示新号存在封号风险。请先核对起止关卡，结算确认不保证下一关已解锁。" :
+        var description = Guidance(range ? "逐关结算，每关一次。会改变存档通关进度，原版提示新号存在封号风险。请先核对起止关卡，结算确认不保证下一关已解锁。" :
             souls ? "重复刷取所选主线，不推进通关进度。按运行前后两次灵魂余额计算净变化，收益以实际结算为准。" :
             "配置奖励不保证实际掉落。下方为当前档案该位置上次执行的结果。");
         mainOptions.Children.Add(description);
         var palace=new StackPanel();
         var query=Button("查询守卫太宗悬赏",()=>{});
+        query.HorizontalAlignment = HorizontalAlignment.Left;
+        query.Style = Resource<Style>("AccentTintButton");
         var offers=new StackPanel();
-        var info=AppDialog.Label("请进入存档后查询。查询可能更新游戏中的悬赏列表。");
+        var info=Guidance("请进入存档后查询。查询可能更新游戏中的悬赏列表。");
         var selectedRows=new List<WantedRow>();
         var group=palaceSample;
         bool busy=false;
@@ -74,12 +93,12 @@ public partial class MainWindow
         if(souls)
         {
             dialog.Body.Children.Add(palace);
-            palace.Children.Add(AppDialog.Label("原版使用皇宫 3006。此处通过普通悬赏进入，每条仅执行一次，会接取、完成并交付所选任务，消耗悬赏次数。没有对应任务时不会改刷其他关卡。"));
+            palace.Children.Add(Guidance("原版使用皇宫 3006。此处通过普通悬赏进入，每条仅执行一次，会接取、完成并交付所选任务，消耗悬赏次数。没有对应任务时不会改刷其他关卡。"));
             palace.Children.Add(query);
             palace.Children.Add(info);
             palace.Children.Add(offers);
         }
-        var summary = AppDialog.Label("");
+        var summary = Guidance("");
         dialog.Body.Children.Add(summary);
         QuickOrigin? source=slot>0 ? new(profile.ProfileId,slot) :
             context==null ? null : new(profile.ProfileId,slot,QuestReceipt.Scope(context.Save));
@@ -99,11 +118,11 @@ public partial class MainWindow
                             first.SelectedIndex=resume.First;last.SelectedIndex=resume.Last;
                         });
                         dialog.Body.Children.Add(restore);
-                        dialog.Body.Children.Add(AppDialog.Label("上次未确认的关卡可能已完成，请先在游戏内核对进度。填入范围不会自动运行。"));
+                        dialog.Body.Children.Add(Guidance("上次未确认的关卡可能已完成，请先在游戏内核对进度。填入范围不会自动运行。"));
                     }
                 }
                 catch(Exception ex) when(ex is System.IO.IOException or System.IO.InvalidDataException or System.Text.Json.JsonException or UnauthorizedAccessException)
-                { dialog.Body.Children.Add(AppDialog.Label("上次执行记录未能读取，请手动选择范围。")); }
+                { dialog.Body.Children.Add(Guidance("上次执行记录未能读取，请手动选择范围。")); }
             }
         }
         if (slot>0 && source!=null)
@@ -114,7 +133,11 @@ public partial class MainWindow
             { report="掉落记录暂时无法读取。"; }
             var output=new TextBox { Text=report,IsReadOnly=true,TextWrapping=TextWrapping.Wrap,MaxHeight=160,
                 VerticalScrollBarVisibility=ScrollBarVisibility.Auto };
-            dialog.Body.Children.Add(Field($"位置 {slot} · 上次掉落信息",output));
+            var drops = new StackPanel();
+            drops.Children.Add(Text($"位置 {slot} · 上次掉落信息", 12, true, "MutedBrush"));
+            output.Margin = new(0, 6, 0, 0);
+            drops.Children.Add(output);
+            dialog.Body.Children.Add(Callout(drops));
         }
         dialog.AddAction("取消", DialogChoice.Cancel);
         var save = dialog.AddAction(range ? "加入当前方案" : "仅保存", DialogChoice.Secondary);

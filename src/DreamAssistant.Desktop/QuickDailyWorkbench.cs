@@ -38,8 +38,9 @@ public partial class MainWindow
             $"当前存档 · {IdentityLabel(AccountState.SelectedSave?.CharacterName)} · 槽位 {AccountState.SelectedSave?.Slot} · "+
             (QuickDailyPlan.HasSave(profile,context.Save)?"已读取专属配置":profile.QuickDaily==null?
                 "首次设置，保存后单独使用":"沿用离线模板，未带入额外授权和宠物队伍");
-        var location=Text(scope,12,true,"AccentBrush");
-        location.Margin=new(0,0,0,8);dialog.Body.Children.Add(location);
+        var location = Callout(Text(scope, 12, true, "AccentBrush"), "TintBrush", "TintBorderBrush");
+        location.Margin = new(0, 0, 0, 12);
+        dialog.Body.Children.Add(location);
         var toolbar=new DockPanel {Margin=new(0,0,0,10)};
         var selected=new CheckBox {Content="只看已选",VerticalAlignment=VerticalAlignment.Center,Margin=new(12,0,12,0)};
         var help=Button("说明必看",()=>AppDialog.ShowMessage(dialog,"一键日常说明",
@@ -50,7 +51,7 @@ public partial class MainWindow
         DockPanel.SetDock(help,Dock.Right);toolbar.Children.Add(help);
         DockPanel.SetDock(selected,Dock.Right);toolbar.Children.Add(selected);
         toolbar.Children.Add(search);dialog.Body.Children.Add(toolbar);
-        var status=AppDialog.Label("");
+        var status=HelpText("");
         status.Margin=new(0,0,0,8);
         dialog.Body.Children.Add(status);
         var list=new StackPanel();
@@ -92,7 +93,6 @@ public partial class MainWindow
         foreach(var task in plan.Tasks)
         {
             var line=Columns(new GridLength(198),new GridLength(1,GridUnitType.Star),new GridLength(92),new GridLength(78));
-            line.Margin=new(0,3,0,3);
             var check=new CheckBox {Content=TaskLabel(task),IsChecked=task.Enabled,VerticalAlignment=VerticalAlignment.Center};
             AutomationProperties.SetName(check,task.DefinitionId);
             var numbered=Columns(new GridLength(33),new GridLength(1,GridUnitType.Star));
@@ -151,7 +151,7 @@ public partial class MainWindow
             if (choices.Count>0) Add(line,FormGrid(choices,choices.Count),1);
             else
             {
-                var note=Text(DailyExecutionCatalog.IsPrepared(task) ? DailyHint(task) : "按顺序领取免费奖励。",12,false,"MutedBrush");
+                var note=HelpText(DailyExecutionCatalog.IsPrepared(task) ? DailyHint(task) : "按顺序领取免费奖励。");
                 note.VerticalAlignment=VerticalAlignment.Center;
                 Add(line,note,1);
             }
@@ -171,12 +171,15 @@ public partial class MainWindow
             }
             if (countFields.ContainsKey(task))
             {
-                var hint=Text("",12,false,"AccentBrush");
-                hint.Margin=new(198,0,0,5);
+                var hint=HelpText("");
+                hint.Margin=new(198,4,0,0);
                 roundLabels[task]=hint;
                 section.Children.Add(hint);
             }
-            rows.Add((task,section));list.Children.Add(section);
+            var row = new Border { Child = section, Padding = new(0, 6, 0, 6), BorderThickness = new(0, 0, 0, 1) };
+            row.SetResourceReference(Border.BorderBrushProperty, "LineBrush");
+            rows.Add((task, row));
+            list.Children.Add(row);
         }
         search.TextChanged+=(_,_)=>Refresh();
         selected.Checked+=(_,_)=>Refresh();selected.Unchecked+=(_,_)=>Refresh();

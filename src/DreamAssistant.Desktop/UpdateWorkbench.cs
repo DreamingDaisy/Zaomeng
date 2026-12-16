@@ -55,9 +55,7 @@ public partial class MainWindow
         DockPanel.SetDock(check,Dock.Right);top.Children.Add(check);
         var news=Button("版本公告",()=>ShowReleaseNotice(false));
         DockPanel.SetDock(news,Dock.Right);top.Children.Add(news);
-        var title=Text($"软件更新    v{ReleaseUpdate.Current}",16,true);
-        title.VerticalAlignment=VerticalAlignment.Center;
-        top.Children.Add(title);
+        top.Children.Add(VersionHeader("软件更新", ReleaseUpdate.Current.ToString()));
         body.Children.Add(top);
         var status=Text("",13,false,"MutedBrush");
         status.Margin=new(0,10,0,6);
@@ -77,7 +75,7 @@ public partial class MainWindow
         body.Children.Add(source);
         var autoCheck=new CheckBox {Content="启动时检查并下载正式版，安装前询问",IsChecked=updates.Automatic};
         body.Children.Add(autoCheck);
-        var hint=Text("仅填写你信任的公开 GitHub 仓库。清空并保存可恢复默认来源。取消勾选可关闭启动检查。",12,false,"MutedBrush");
+        var hint=HelpText("仅填写你信任的公开 GitHub 仓库。清空并保存可恢复默认来源。取消勾选可关闭启动检查。");
         hint.Margin=new(0,6,0,0);
         body.Children.Add(hint);
         void Refresh()

@@ -16,18 +16,22 @@ public partial class MainWindow
     private AppDialog NewSlotDialog(string account,int slot,List<int> roles)
     {
         var dialog=new AppDialog(this,"创建存档");
-        dialog.Body.Children.Add(AppDialog.Label($"{account} · 空槽位 {slot}",15));
+        var heading = Text($"{account} · 空槽位 {slot}", 15, true);
+        heading.Margin = new(0, 0, 0, 12);
+        dialog.Body.Children.Add(heading);
         var first=new ComboBox {ItemsSource=StartingRole.All,SelectedIndex=-1};
         var second=new ComboBox {ItemsSource=StartingRole.All,SelectedIndex=-1,IsEnabled=false};
         AutomationProperties.SetName(first,"1P 角色");
         AutomationProperties.SetName(second,"2P 角色");
-        var dual=new CheckBox {Content="双人存档",Margin=new(0,8,0,8)};
+        var dual=new CheckBox {Content="双人存档",Margin=new(0,0,0,10)};
         dialog.Body.Children.Add(Field("1P 角色",first));
         dialog.Body.Children.Add(dual);
         dialog.Body.Children.Add(Field("2P 角色",second));
-        var note=AppDialog.Label("");
-        dialog.Body.Children.Add(note);
-        dialog.Body.Children.Add(AppDialog.Label("仅在重新读取仍为空位时创建。原槽位的本地方案与记录会保留，使用前请重新核对。"));
+        var note = Text("", 13, true);
+        var preview = Callout(note);
+        preview.Margin = new(0, 0, 0, 10);
+        dialog.Body.Children.Add(preview);
+        dialog.Body.Children.Add(HelpText("仅在重新读取仍为空位时创建。原槽位的本地方案与记录会保留，使用前请重新核对。"));
         dialog.AddAction("取消",DialogChoice.Cancel,isDefault:true);
         var submit=dialog.AddAction("确认创建",DialogChoice.Primary,primary:true);
         void Update()
@@ -56,10 +60,16 @@ public partial class MainWindow
     private AppDialog DeleteSlotDialog(string account,GameSaveDescriptor save,TextBox confirmation)
     {
         var dialog=new AppDialog(this,"删除游戏存档");
-        dialog.Body.Children.Add(AppDialog.Label($"{account} · 槽位 {save.Slot} · 存档 ID {save.Key.SaveId}",15));
-        dialog.Body.Children.Add(AppDialog.Label(save.CharacterName));
-        dialog.Body.Children.Add(Text("此操作将删除整个游戏存档，无法撤销。双人存档的两位角色都会被删除。",14,true,"ErrorBrush"));
-        dialog.Body.Children.Add(AppDialog.Label("请核对账号与槽位，输入「确认删除」。本地档案和执行记录保留。"));
+        dialog.Body.Children.Add(Text($"{account} · 槽位 {save.Slot} · 存档 ID {save.Key.SaveId}", 15, true));
+        var character = AppDialog.Label(save.CharacterName);
+        character.Margin = new(0, 4, 0, 10);
+        dialog.Body.Children.Add(character);
+        var warning = Text("此操作将删除整个游戏存档，无法撤销。双人存档的两位角色都会被删除。", 12, true, "ErrorBrush");
+        warning.LineHeight = 19;
+        dialog.Body.Children.Add(Callout(warning, "ErrorTintBrush", "ErrorTintBrush"));
+        var hint = HelpText("请核对账号与槽位，输入「确认删除」。本地档案和执行记录保留。");
+        hint.Margin = new(0, 10, 0, 8);
+        dialog.Body.Children.Add(hint);
         AutomationProperties.SetName(confirmation,"删除确认文字");
         dialog.Body.Children.Add(confirmation);
         dialog.AddAction("取消",DialogChoice.Cancel,isDefault:true);

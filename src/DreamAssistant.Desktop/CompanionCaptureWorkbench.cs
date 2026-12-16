@@ -278,28 +278,63 @@ public partial class MainWindow
         int? free=baseline?.Remaining;
         if (free is <=0) return;
         int manualLimit=Math.Min(limit,free??limit);
-        var dialog=new AppDialog(this,$"前台捕捉 · {species.Name}",560);
-        if(baseline is {TotalSent:>0})
-            dialog.Body.Children.Add(AppDialog.Label($"已尝试 {baseline.TotalSent}/{rule.Attempts??1} 次 · 剩余 {configured} 次。"));
+        var status = Text("尚未开始。", 12, false, "AccentBrush");
+        status.LineHeight = 19;
+        var strip = Callout(status, "TintBrush", "TintBorderBrush");
+        strip.Margin = new(0, 0, 12, 0);
+        var dialog = new AppDialog(this, $"前台捕捉 · {species.Name}", Math.Min(720, SystemParameters.WorkArea.Width), strip);
+        dialog.Actions.VerticalAlignment = VerticalAlignment.Center;
+        void Section(string title)
+        {
+            var heading = Text(title, 12, true, "MutedBrush");
+            heading.Margin = new(0, 0, 0, 9);
+            dialog.Body.Children.Add(heading);
+        }
+        void Option(CheckBox check)
+        {
+            check.Margin = new(0, 0, 0, 7);
+            dialog.Body.Children.Add(check);
+        }
+        Section("识别与入口");
+        if (baseline is { TotalSent: > 0 })
+        {
+            var progress = HelpText($"已尝试 {baseline.TotalSent}/{rule.Attempts??1} 次 · 剩余 {configured} 次。");
+            progress.Margin = new(0, 0, 0, 6);
+            dialog.Body.Children.Add(progress);
+        }
         var reader=CaptureReader.Create();
-        var vision=new CheckBox { Content="画面识别 · 识别目标并等待捕捉反馈", IsChecked=reader!=null, IsEnabled=reader!=null, Margin=new(0,6,0,6) };
-        dialog.Body.Children.Add(vision);
+        var vision=new CheckBox { Content="画面识别 · 识别目标并等待捕捉反馈", IsChecked=reader!=null, IsEnabled=reader!=null };
+        Option(vision);
         if (free.HasValue)
-            dialog.Body.Children.Add(AppDialog.Label($"按背包记录最多还能保留 {free} 只。未确认的尝试暂占空位。"));
+        {
+            var capacity = HelpText($"按背包记录最多还能保留 {free} 只。未确认的尝试暂占空位。");
+            capacity.Margin = new(0, 0, 0, 6);
+            dialog.Body.Children.Add(capacity);
+        }
         var entry=new ComboBox { ItemsSource=new[]{"已在场景中，不点击入口"}.Concat(species.Entrances).ToArray(),SelectedIndex=0,IsEnabled=reader!=null };
         System.Windows.Automation.AutomationProperties.SetName(entry,"捕捉场景入口");
-        dialog.Body.Children.Add(Field("可选 · 在地图上自动点击一次",entry));
-        var entryNote=AppDialog.Label($"原版地点  {species.OriginalLocation}\n先打开地图并将所选入口置于窗口中部。F8 后软件会移动鼠标并点击同名入口。不会代点确认或购买，隐藏关仍需自行解锁。");
+        var location = NeutralPill(Text($"原版地点  {species.OriginalLocation}", 12, false, "MutedBrush"));
+        var entrance = Columns(new GridLength(1, GridUnitType.Star), new GridLength(1, GridUnitType.Star));
+        location.Margin = new(12, 0, 0, 0);
+        Add(entrance, entry, 0);
+        Add(entrance, location, 1);
+        dialog.Body.Children.Add(Field("可选 · 在地图上自动点击一次", entrance));
+        var entryNote = HelpText("请将地图入口移到窗口中部。按 F8 后会移动鼠标并点击同名入口，不代点确认或购买。隐藏关需自行解锁。");
+        entryNote.Margin = new(0, 0, 0, 10);
         dialog.Body.Children.Add(entryNote);
+
+        Section("捕捉与移动策略");
         var resume=new CheckBox { Content="保留未达标个体，继续等待下一个目标",IsChecked=false,IsEnabled=reader!=null && limit>1 };
-        dialog.Body.Children.Add(resume);
+        Option(resume);
         var auto=new CheckBox { Content="未达标自动放生并继续捕捉（不可撤销）",IsChecked=false,
             ToolTip="需先记录同存档背包，设置有效筛选条件，开启画面识别。本次授权只对本批有效。" };
         ToolTipService.SetShowOnDisabled(auto,true);
-        dialog.Body.Children.Add(auto);
+        Option(auto);
         var consent=new TextBox {MaxLength=20,Tag="输入 自动放生 确认本批"};
         System.Windows.Automation.AutomationProperties.SetName(consent,"自动放生确认");
-        var consentPanel=new StackPanel();
+        var consentPanel=new StackPanel { Margin=new(0, 0, 0, 10) };
+        var warning=new StackPanel();
+        consent.Margin=new(0, 8, 0, 0);
         var targets=new List<string>();
         void AddTarget(string name,int? value){if(value is >0)targets.Add($"{name} ≥ {value}");}
         AddTarget("生命",rule.Health);AddTarget("攻击",rule.Attack);AddTarget("防御",rule.Defense);
@@ -308,44 +343,46 @@ public partial class MainWindow
             AddTarget("潜力",rule.Potential);AddTarget("根骨",rule.Bone);AddTarget("灵力",rule.Spirit);
             if(rule.BabyOnly)targets.Add("仅宝宝");
         }
-        consentPanel.Children.Add(AppDialog.Label($"本批目标  {species.Name} · {string.Join("、",targets)}。任一条件不满足时放生。"));
-        consentPanel.Children.Add(AppDialog.Label($"仅处理本批新捕获的{species.Name}。仅在明确标有本次捕获时自动点击放生及对应确认。没有明确标识时，回同一存档点「核对并自动放生未达标个体」后逐只处理。误识别可能导致永久损失。输入「自动放生」开启。"));
+        warning.Children.Add(HelpText($"本批目标  {species.Name} · {string.Join("、",targets)}。任一条件不满足时放生。"));
+        warning.Children.Add(HelpText($"仅处理本批新捕获的{species.Name}。仅在明确标有本次捕获时自动点击放生及对应确认。没有明确标识时，回同一存档点「核对并自动放生未达标个体」后逐只处理。误识别可能导致永久损失。输入「自动放生」开启。"));
+        consentPanel.Children.Add(Callout(warning));
         consentPanel.Children.Add(consent);
         dialog.Body.Children.Add(consentPanel);
         var approach=new CheckBox { Content="自动靠近可见目标（A 向左、D 向右）", IsEnabled=reader!=null, IsChecked=false };
         var playerBox=new TextBox { MaxLength=24 };
         System.Windows.Automation.AutomationProperties.SetName(playerBox,"画面中的角色名");
         var playerField=Field("输入画面中角色头顶的完整名称，仅本次使用",playerBox);
-        var movementNote=AppDialog.Label("短步靠近最多 12 步。请先核对游戏按键，确保两个名称可见。跳跃只根据距离判断，无法识别地形。");
-        dialog.Body.Children.Add(approach);
+        var movementNote=HelpText("短步靠近最多 12 步。请先核对游戏按键，确保两个名称可见。跳跃只根据距离判断，无法识别地形。");
+        Option(approach);
         var patrol=new CheckBox { Content="未见目标时水平巡查（最多额外 12 步）", IsChecked=false };
-        dialog.Body.Children.Add(patrol);
+        Option(patrol);
         var jump=new CheckBox { Content="目标在近处上方时向上跳（K，最多 3 次）", IsChecked=false };
         var attack=new CheckBox { Content="近身且未见捕捉提示时普攻（J，最多 12 次）", IsChecked=false };
-        dialog.Body.Children.Add(jump);
+        Option(jump);
         var hop=new CheckBox { Content="同层目标连续三步未靠近时短跳一次（A 或 D 配合 K）",IsChecked=false };
-        dialog.Body.Children.Add(hop);
+        Option(hop);
         var descend=new CheckBox {Content="已核对 S+K 可下跳，宠物在近处下方时尝试一次（实验）",IsChecked=false,
             ToolTip="仅用于可下穿的平台，先在游戏中核对按键。坐骑和密道不支持。"};
         var align=new CheckBox {Content="宠物在斜下方时，先左右移动到它上方再下跳",IsChecked=false,
             ToolTip="每步重新定位，走到同层后不再下跳。距离不缩短时停止。无法识别平台边缘。"};
-        if(!species.Mount){dialog.Body.Children.Add(descend);dialog.Body.Children.Add(align);}
-        if (species.CanFight) dialog.Body.Children.Add(attack);
+        if(!species.Mount){Option(descend);Option(align);}
+        if (species.CanFight) Option(attack);
         var routeOption=new CheckBox { Content="密道图样路线（实验 · J 普攻，W 进门）",IsChecked=false };
         var routePanel=new StackPanel();
         var marks=new List<RouteStep>();
         if (species.CanFight)
         {
-            dialog.Body.Children.Add(routeOption);
+            Option(routeOption);
             dialog.Body.Children.Add(routePanel);
-            routePanel.Children.Add(AppDialog.Label(species.Name switch {
+            var routeHelp = new StackPanel();
+            routeHelp.Children.Add(HelpText(species.Name switch {
                 "熊山君"=>"朱雀街第三屏 · 打灭二楼灯笼，再打窗户。进门后留意地刺。",
                 "金毛吼"=>"九龙宝殿 · 依次打亮龙珠，进门后击碎寒冰。",
                 _=>"五台山口第三屏 · 击碎坡路下的突起石块，再进门。"
             }));
-            routePanel.Children.Add(AppDialog.Label("按顺序选择原尺寸 PNG 局部截图（宽高各 24–200 像素）。门前可插入路标，靠近后直接找下一图，不普攻。小怪或机关用普攻图，必须有一个门。门后可加门内路标。连续两帧确认隐藏关名和角色后可继续找目标。图样要唯一、接近角色名高度。若启用巡查，路线内共巡查至多 12 步，仍找不到时需手动走近。每张普攻图最多 12 次 J，门只按一次 W。勾选同层短跳后每张图最多尝试一次，跳后需重新定位。"));
+            routeHelp.Children.Add(HelpText("按顺序选择原尺寸 PNG 局部截图（宽高各 24–200 像素）。门前可插入路标，靠近后直接找下一图，不普攻。小怪或机关用普攻图，必须有一个门。门后可加门内路标。连续两帧确认隐藏关名和角色后可继续找目标。图样要唯一、接近角色名高度。若启用巡查，路线内共巡查至多 12 步，仍找不到时需手动走近。每张普攻图最多 12 次 J，门只按一次 W。勾选同层短跳后每张图最多尝试一次，跳后需重新定位。"));
             var buttons=new WrapPanel();
-            var summary=AppDialog.Label("未添加图样");
+            var summary=HelpText("未添加图样");
             var list=new StackPanel();
             var archive=new CaptureRouteStore(captureDirectory ?? store.DirectoryPath,species);
             void Redraw(string message)
@@ -417,7 +454,7 @@ public partial class MainWindow
                 marks.RemoveAt(marks.Count-1);
                 Redraw("当前改动尚未保存。");
             }));
-            routePanel.Children.Add(AppDialog.Label("保存会覆盖此坐骑的本机路线，保留图样和顺序。恢复会替换当前列表。删除已存路线后仍可在本窗口重新保存。"));
+            routeHelp.Children.Add(HelpText("保存会覆盖此坐骑的本机路线，保留图样和顺序。恢复会替换当前列表。删除已存路线后仍可在本窗口重新保存。"));
             buttons.Children.Add(Button("保存路线",()=>{
                 try{archive.Save(marks);Redraw("已保存，下次勾选密道路线时自动恢复。");}
                 catch(ArgumentException ex){summary.Text=ex.Message;}
@@ -428,31 +465,43 @@ public partial class MainWindow
                 try{archive.Forget();Redraw("已删除本机路线，当前列表仅本次有效。");}
                 catch(Exception ex) when(ex is System.IO.IOException or UnauthorizedAccessException){summary.Text="无法删除本机路线。";}
             }));
+            var routeCard = Callout(routeHelp);
+            routeCard.Margin = new(0, 0, 0, 8);
+            routePanel.Children.Add(routeCard);
             bool loaded=false;
             routeOption.Checked+=(_,_)=>{if(!loaded){loaded=true;Restore();}};
             routePanel.Children.Add(buttons); routePanel.Children.Add(summary); routePanel.Children.Add(list);
         }
+        playerField.Margin = new(0, 4, 0, 6);
         dialog.Body.Children.Add(playerField);
-        dialog.Body.Children.Add(movementNote);
-        dialog.Body.Children.Add(AppDialog.Label(reader==null ? "本机缺少简体中文 OCR，仅可使用手动对准模式。" :
-            "识别模式只在 F8 启动后读取前台游戏窗口中部，画面在本机处理，不保存。需看清目标名称，坐骑还需捕捉提示。"));
+        dialog.Body.Children.Add(Divider(5, 10));
+        Section("键位与间隔");
+        var guidance = new StackPanel();
+        guidance.Children.Add(movementNote);
+        guidance.Children.Add(HelpText(reader==null ? "本机缺少简体中文 OCR，仅可使用手动对准模式。" :
+            "按 F8 后仅读取前台游戏窗口中部，画面仅在本机处理，不保存。需看清目标名称，坐骑还需捕捉提示。"));
         var key=new ComboBox { ItemsSource=species.Mount ?
             (species.ToolId==0 ? new[]{"W · 普通捕捉"} : new[]{"W · 普通捕捉",$"S · 消耗{species.Tool}"}) :
             new[]{"U · 游戏内已装备的捕宠葫芦"},SelectedIndex=0 };
         var interval=new ComboBox { ItemsSource=new[]{"每 3 秒","每 5 秒","每 8 秒","每 10 秒"},SelectedIndex=1 };
-        var batchLabel=AppDialog.Label("");
-        dialog.Body.Children.Add(batchLabel);
-        dialog.Body.Children.Add(Field("捕捉键",key));
-        if (!species.Mount) dialog.Body.Children.Add(Field("尝试间隔",interval));
-        dialog.Body.Children.Add(AppDialog.Label("点击准备后，在 60 秒内切到标题以“造梦西游4”或“造梦西游四”开头的游戏窗口，点入游戏画面，按 F8 开始。再按 F8 或切换窗口停止。"));
-        var instructions=AppDialog.Label("");
+        var keyField = Field("捕捉键", key);
+        dialog.Body.Children.Add(species.Mount ? keyField :
+            FormGrid([keyField, Field("尝试间隔", interval)], columns: 2));
+
+        var batchLabel = HelpText("");
+        guidance.Children.Add(batchLabel);
+        guidance.Children.Add(HelpText("点击准备后，请在 60 秒内切到标题以「造梦西游4」或「造梦西游四」开头的游戏窗口，点入游戏画面，按 F8 开始。再按 F8 或切换窗口停止。"));
+        var instructions = HelpText("");
+        guidance.Children.Add(instructions);
+        foreach (TextBlock note in guidance.Children) note.Margin = new(0, 2, 0, 2);
+        dialog.Body.Children.Add(Callout(guidance));
         var ready=Button("准备捕捉",()=>{},true);
         void Explain()
         {
             var item=species.Mount && key.SelectedIndex==1;
             limit=item && stock.HasValue ? (int)Math.Min(configured,stock.Value) : configured;
             int batchLimit=vision.IsChecked==true ? limit : Math.Min(manualLimit,limit);
-            batchLabel.Text=$"{species.Area} · 本批最多 {batchLimit} 次。请在游戏界面确认按键和消耗，不要打开聊天或其他输入框。";
+            batchLabel.Text=$"{species.Area} · 本批最多 {batchLimit} 次。请在游戏内核对按键和消耗，勿打开聊天或其他输入框。";
             auto.IsEnabled=vision.IsChecked==true && baseline?.CanAutoRelease==true && limit>0;
             bool autoMode=auto.IsEnabled && auto.IsChecked==true;
             consentPanel.Visibility=autoMode ? Visibility.Visible : Visibility.Collapsed;
@@ -493,9 +542,7 @@ public partial class MainWindow
         approach.Checked+=(_,_)=>Explain(); approach.Unchecked+=(_,_)=>Explain();
         descend.Checked+=(_,_)=>Explain(); descend.Unchecked+=(_,_)=>Explain();
         routeOption.Checked+=(_,_)=>Explain(); routeOption.Unchecked+=(_,_)=>Explain();
-        Explain(); dialog.Body.Children.Add(instructions);
-        var status=AppDialog.Label("尚未开始。");
-        dialog.Body.Children.Add(status);
+        Explain();
         dialog.Actions.Children.Add(ready);
         dialog.AddAction("停止并关闭",DialogChoice.Cancel);
         var timer=new DispatcherTimer { Interval=TimeSpan.FromMilliseconds(75) };

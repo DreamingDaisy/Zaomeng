@@ -77,7 +77,7 @@ public partial class MainWindow : Window
     }
 
     private T Resource<T>(string key) => (T)FindResource(key);
-    private TextBlock Text(string value, double size = 14, bool bold = false, string? brush = null)
+    private TextBlock Text(string value, double size = 13, bool bold = false, string? brush = null)
     {
         var text = new TextBlock { Text = value, FontSize = size, FontWeight = bold ? FontWeights.SemiBold : FontWeights.Normal, TextWrapping = TextWrapping.Wrap };
         if (brush is not null) text.SetResourceReference(TextBlock.ForegroundProperty, brush);
@@ -212,8 +212,8 @@ public partial class MainWindow : Window
         var header = Columns(new GridLength(1, GridUnitType.Star), GridLength.Auto);
         header.Margin = new Thickness(0, 0, 0, 22);
         var titles = new StackPanel { Margin = new Thickness(0, 0, 12, 0) };
-        var main = Text(title, 25, true); main.Margin = new Thickness(0, 0, 0, 5); titles.Children.Add(main);
-        titles.Children.Add(Text(description, 12, false, "MutedBrush"));
+        var main = Text(title, 24, true); main.Margin = new Thickness(0, 0, 0, 5); titles.Children.Add(main);
+        titles.Children.Add(HelpText(description));
         Add(header, titles, 0);
         if (right is not null) { if (right is FrameworkElement element) element.VerticalAlignment = VerticalAlignment.Center; Add(header, right, 1); }
         Add(root, header, 0);
@@ -410,7 +410,7 @@ public partial class MainWindow : Window
         var root = PageLayout("设置", "管理版本更新、外观与本地配置");
         var stack = new StackPanel();
         if(!readOnlyUseBuild)stack.Children.Add(BuildUpdateSettings());
-        var appearance = new StackPanel(); appearance.Children.Add(Text("外观", 16, true));
+        var appearance = new StackPanel(); appearance.Children.Add(Text("外观", 15, true));
         var themes = new WrapPanel { Margin = new(0, 14, 0, 0) };
         foreach (var (theme, label) in new[] { ("light", "宣纸浅色"), ("dark", "玄墨深色") })
         {
@@ -436,10 +436,10 @@ public partial class MainWindow : Window
             if(gearPictures!=null)gearPictures=PicturesFor(gearPictures.Folder);
         };
         appearance.Children.Add(remote);
-        appearance.Children.Add(AppDialog.Label("仅在对应页面开启图片后生效。优先读本机 PNG，缺图时向 sbai.4399.com 请求对应资源文件，不发送账号或存档。图片只在内存暂存，关闭开关后停止请求。",12));
+        appearance.Children.Add(HelpText("仅在对应页面开启图片后生效。优先读本机 PNG，缺图时向 sbai.4399.com 请求对应资源文件，不发送账号或存档。图片只在内存暂存，关闭开关后停止请求。", 18));
         var appearanceCard = Card(appearance); appearanceCard.Margin = new Thickness(0, 0, 0, 16); stack.Children.Add(appearanceCard);
-        var data = new StackPanel(); data.Children.Add(Text("本地配置", 16, true));
-        var explanation = Text("每个本地档案独立保存方案与刷取设置，每次保存自动保留一份备份。", 12, false, "MutedBrush"); explanation.Margin = new Thickness(0, 15, 0, 12); data.Children.Add(explanation);
+        var data = new StackPanel(); data.Children.Add(Text("本地配置", 15, true));
+        var explanation = HelpText("每个本地档案独立保存方案与刷取设置，每次保存自动保留一份备份。"); explanation.Margin = new Thickness(0, 15, 0, 12); data.Children.Add(explanation);
         var path = MonoInput(store.DirectoryPath);
         path.IsReadOnly = true;
         path.SetResourceReference(Control.BackgroundProperty, "CanvasBrush");
@@ -471,7 +471,7 @@ public partial class MainWindow : Window
         edition.Margin = new(10, 0, 0, 0);
         heading.Children.Add(edition);
         about.Children.Add(heading);
-        var scope = Text("面向《造梦西游4》的桌面行囊与本地推衍工作台，支持背包清点、打造与商城预算、生存推衍及方案管理。", 12, false, "MutedBrush");
+        var scope = HelpText("面向《造梦西游4》的桌面行囊与本地推衍工作台，支持背包清点、打造与商城预算、生存推衍及方案管理。");
         scope.Margin = new(0, 12, 0, 0);
         about.Children.Add(scope);
         stack.Children.Add(Card(about));

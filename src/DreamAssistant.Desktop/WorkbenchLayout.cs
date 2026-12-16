@@ -6,6 +6,41 @@ namespace DreamAssistant.Desktop;
 
 public partial class MainWindow
 {
+    private TextBlock HelpText(string message, double lineHeight = 19)
+    {
+        var note = Text(message, 12, false, "MutedBrush");
+        note.LineHeight = lineHeight;
+        return note;
+    }
+
+    private static Border Callout(UIElement child, string fill = "ElevatedBrush", string outline = "LineBrush")
+    {
+        var surface = new Border
+        {
+            Child = child, Padding = new Thickness(12, 8, 12, 8),
+            CornerRadius = new CornerRadius(6), BorderThickness = new Thickness(1)
+        };
+        surface.SetResourceReference(Border.BackgroundProperty, fill);
+        surface.SetResourceReference(Border.BorderBrushProperty, outline);
+        return surface;
+    }
+
+    private StackPanel VersionHeader(string title, string version, double size = 15)
+    {
+        var row = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center };
+        var heading = Text(title, size, true);
+        heading.VerticalAlignment = VerticalAlignment.Center;
+        row.Children.Add(heading);
+        var badge = Pill(MonoText($"v{version}", 12, false, "AccentBrush"));
+        badge.Margin = new(10, 0, 0, 0);
+        badge.Padding = new(8, 2, 8, 2);
+        badge.CornerRadius = new(5);
+        badge.BorderThickness = new(1);
+        badge.SetResourceReference(Border.BorderBrushProperty, "TintBorderBrush");
+        row.Children.Add(badge);
+        return row;
+    }
+
     private TextBlock MonoText(string value, double size = 12, bool bold = false, string brush = "MutedBrush")
     {
         var label = Text(value, size, bold, brush);
