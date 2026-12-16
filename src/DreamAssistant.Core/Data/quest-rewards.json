@@ -1,0 +1,3950 @@
+{
+  "20001": {
+    "DungeonId": 2001,
+    "Locations": [
+      {
+        "Id": 2001,
+        "Name": "悲鸣冰川"
+      }
+    ],
+    "TaskName": "战二头虫",
+    "RewardId": 40001,
+    "Group": "daily",
+    "Souls": 1231,
+    "Experience": 9880,
+    "Items": [
+      {
+        "Id": 109000001,
+        "Name": "冰晶",
+        "Count": 2
+      }
+    ]
+  },
+  "20002": {
+    "DungeonId": 2132,
+    "Locations": [
+      {
+        "Id": 2132,
+        "Name": "悲鸣冰川"
+      }
+    ],
+    "TaskName": "战四头虫",
+    "RewardId": 40002,
+    "Group": "daily",
+    "Souls": 3097,
+    "Experience": 25760,
+    "Items": [
+      {
+        "Id": 109000001,
+        "Name": "冰晶",
+        "Count": 6
+      }
+    ]
+  },
+  "20003": {
+    "DungeonId": 2026,
+    "Locations": [
+      {
+        "Id": 2026,
+        "Name": "悲鸣冰川"
+      }
+    ],
+    "TaskName": "战六头虫",
+    "RewardId": 40003,
+    "Group": "daily",
+    "Souls": 2828,
+    "Experience": 23320,
+    "Items": [
+      {
+        "Id": 109100001,
+        "Name": "雾晶",
+        "Count": 2
+      }
+    ]
+  },
+  "20004": {
+    "DungeonId": 2133,
+    "Locations": [
+      {
+        "Id": 2133,
+        "Name": "悲鸣冰川"
+      }
+    ],
+    "TaskName": "战八头虫",
+    "RewardId": 40004,
+    "Group": "daily",
+    "Souls": 7115,
+    "Experience": 55520,
+    "Items": [
+      {
+        "Id": 109100001,
+        "Name": "雾晶",
+        "Count": 6
+      }
+    ]
+  },
+  "20005": {
+    "DungeonId": 2044,
+    "Locations": [
+      {
+        "Id": 2044,
+        "Name": "悲鸣冰川"
+      }
+    ],
+    "TaskName": "战二阶九头虫",
+    "RewardId": 40005,
+    "Group": "daily",
+    "Souls": 6498,
+    "Experience": 42520,
+    "Items": [
+      {
+        "Id": 109200001,
+        "Name": "炎晶",
+        "Count": 2
+      }
+    ]
+  },
+  "20006": {
+    "DungeonId": 2134,
+    "Locations": [
+      {
+        "Id": 2134,
+        "Name": "悲鸣冰川"
+      }
+    ],
+    "TaskName": "战四阶九头虫",
+    "RewardId": 40006,
+    "Group": "daily",
+    "Souls": 16347,
+    "Experience": 96800,
+    "Items": [
+      {
+        "Id": 109200001,
+        "Name": "炎晶",
+        "Count": 6
+      }
+    ]
+  },
+  "20019": {
+    "DungeonId": 2094,
+    "Locations": [
+      {
+        "Id": 2094,
+        "Name": "沙底层"
+      }
+    ],
+    "TaskName": "战天蝉若虫",
+    "RewardId": 40019,
+    "Group": "daily",
+    "Souls": 12126,
+    "Experience": 60700,
+    "Items": [
+      {
+        "Id": 109200002,
+        "Name": "沙晶",
+        "Count": 6
+      }
+    ]
+  },
+  "20020": {
+    "DungeonId": 2096,
+    "Locations": [
+      {
+        "Id": 2096,
+        "Name": "沙暴层"
+      },
+      {
+        "Id": 2094,
+        "Name": "沙底层"
+      }
+    ],
+    "TaskName": "战天蝉若虫或双翅雄蝉",
+    "RewardId": 40020,
+    "Group": "daily",
+    "Souls": 14928,
+    "Experience": 67480,
+    "Items": [
+      {
+        "Id": 109200002,
+        "Name": "沙晶",
+        "Count": 6
+      }
+    ]
+  },
+  "20021": {
+    "DungeonId": 2098,
+    "Locations": [
+      {
+        "Id": 2098,
+        "Name": "寒沙层"
+      }
+    ],
+    "TaskName": "战四翅巨蝉",
+    "RewardId": 40021,
+    "Group": "daily",
+    "Souls": 22628,
+    "Experience": 82120,
+    "Items": [
+      {
+        "Id": 109200002,
+        "Name": "沙晶",
+        "Count": 6
+      }
+    ]
+  },
+  "20022": {
+    "DungeonId": 2100,
+    "Locations": [
+      {
+        "Id": 2100,
+        "Name": "流沙层"
+      },
+      {
+        "Id": 2098,
+        "Name": "寒沙层"
+      }
+    ],
+    "TaskName": "战四翅巨蝉或六翅天蝉",
+    "RewardId": 40022,
+    "Group": "daily",
+    "Souls": 34297,
+    "Experience": 98200,
+    "Items": [
+      {
+        "Id": 109200002,
+        "Name": "沙晶",
+        "Count": 6
+      }
+    ]
+  },
+  "20023": {
+    "DungeonId": 2102,
+    "Locations": [
+      {
+        "Id": 2102,
+        "Name": "藤蔓层"
+      }
+    ],
+    "TaskName": "战枯叶螳螂",
+    "RewardId": 40023,
+    "Group": "daily",
+    "Souls": 51986,
+    "Experience": 115720,
+    "Items": [
+      {
+        "Id": 109200003,
+        "Name": "木晶",
+        "Count": 7
+      }
+    ]
+  },
+  "20024": {
+    "DungeonId": 2104,
+    "Locations": [
+      {
+        "Id": 2104,
+        "Name": "毒雾层"
+      },
+      {
+        "Id": 2102,
+        "Name": "藤蔓层"
+      }
+    ],
+    "TaskName": "战枯叶螳螂或兰花螳螂",
+    "RewardId": 40024,
+    "Group": "daily",
+    "Souls": 78796,
+    "Experience": 134680,
+    "Items": [
+      {
+        "Id": 109200003,
+        "Name": "木晶",
+        "Count": 7
+      }
+    ]
+  },
+  "20025": {
+    "DungeonId": 2106,
+    "Locations": [
+      {
+        "Id": 2106,
+        "Name": "沼泽层"
+      }
+    ],
+    "TaskName": "战魔花螳螂",
+    "RewardId": 40025,
+    "Group": "daily",
+    "Souls": 119433,
+    "Experience": 155080,
+    "Items": [
+      {
+        "Id": 109200003,
+        "Name": "木晶",
+        "Count": 7
+      }
+    ]
+  },
+  "20026": {
+    "DungeonId": 2108,
+    "Locations": [
+      {
+        "Id": 2108,
+        "Name": "鬼火层"
+      },
+      {
+        "Id": 2106,
+        "Name": "沼泽层"
+      }
+    ],
+    "TaskName": "战魔花螳螂或魂火螳螂",
+    "RewardId": 40026,
+    "Group": "daily",
+    "Souls": 181027,
+    "Experience": 176920,
+    "Items": [
+      {
+        "Id": 109200003,
+        "Name": "木晶",
+        "Count": 7
+      }
+    ]
+  },
+  "20039": {
+    "DungeonId": 2128,
+    "Locations": [
+      {
+        "Id": 2128,
+        "Name": "丰草层"
+      },
+      {
+        "Id": 2129,
+        "Name": "繁花层"
+      }
+    ],
+    "TaskName": "战巨刺螫蜂或金环双蜂",
+    "RewardId": 40039,
+    "Group": "daily",
+    "Souls": 181027,
+    "Experience": 176920,
+    "Items": [
+      {
+        "Id": 109300004,
+        "Name": "瑰晶",
+        "Count": 7
+      }
+    ]
+  },
+  "20040": {
+    "DungeonId": 2130,
+    "Locations": [
+      {
+        "Id": 2130,
+        "Name": "河谷层"
+      },
+      {
+        "Id": 2131,
+        "Name": "云顶层"
+      }
+    ],
+    "TaskName": "战幽灵冥蜂或无尽女王蜂",
+    "RewardId": 40040,
+    "Group": "daily",
+    "Souls": 362057,
+    "Experience": 216520,
+    "Items": [
+      {
+        "Id": 109300004,
+        "Name": "瑰晶",
+        "Count": 7
+      }
+    ]
+  },
+  "20027": {
+    "DungeonId": 7001,
+    "Locations": [
+      {
+        "Id": 7001,
+        "Name": "万灵馆"
+      }
+    ],
+    "TaskName": "战胜静幻或静行",
+    "RewardId": 40027,
+    "Group": "daily",
+    "Souls": 12126,
+    "Experience": 60700,
+    "Items": [
+      {
+        "Id": 178200001,
+        "Name": "血焰珠",
+        "Count": 7
+      }
+    ]
+  },
+  "20028": {
+    "DungeonId": 7001,
+    "Locations": [
+      {
+        "Id": 7001,
+        "Name": "万灵馆"
+      }
+    ],
+    "TaskName": "战胜静磐或静武",
+    "RewardId": 40028,
+    "Group": "daily",
+    "Souls": 27858,
+    "Experience": 89980,
+    "Items": [
+      {
+        "Id": 178200001,
+        "Name": "血焰珠",
+        "Count": 7
+      }
+    ]
+  },
+  "20029": {
+    "DungeonId": 2113,
+    "Locations": [
+      {
+        "Id": 2113,
+        "Name": "雷云台"
+      },
+      {
+        "Id": 2112,
+        "Name": "桃花林"
+      }
+    ],
+    "TaskName": "战胜风魔猿或雷魔猿",
+    "RewardId": 40029,
+    "Group": "daily",
+    "Souls": 64002,
+    "Experience": 125020,
+    "Items": [
+      {
+        "Id": 178300001,
+        "Name": "七煞髓",
+        "Count": 7
+      }
+    ]
+  },
+  "20030": {
+    "DungeonId": 2114,
+    "Locations": [
+      {
+        "Id": 2114,
+        "Name": "盘根窟"
+      },
+      {
+        "Id": 2115,
+        "Name": "流萤森"
+      }
+    ],
+    "TaskName": "战胜土魔猿或木魔猿",
+    "RewardId": 40030,
+    "Group": "daily",
+    "Souls": 147040,
+    "Experience": 165820,
+    "Items": [
+      {
+        "Id": 178300001,
+        "Name": "七煞髓",
+        "Count": 7
+      }
+    ]
+  },
+  "20034": {
+    "DungeonId": 2122,
+    "Locations": [
+      {
+        "Id": 2122,
+        "Name": "炼狱海"
+      },
+      {
+        "Id": 2123,
+        "Name": "幽野林"
+      }
+    ],
+    "TaskName": "战胜炎魔猪或巨力猪",
+    "RewardId": 40034,
+    "Group": "daily",
+    "Souls": 222871,
+    "Experience": 188380,
+    "Items": [
+      {
+        "Id": 178400001,
+        "Name": "青罡金",
+        "Count": 7
+      }
+    ]
+  },
+  "20038": {
+    "DungeonId": 2124,
+    "Locations": [
+      {
+        "Id": 2124,
+        "Name": "风雪原"
+      },
+      {
+        "Id": 2125,
+        "Name": "碧水潭"
+      }
+    ],
+    "TaskName": "战胜雪魔猪或水魔猪",
+    "RewardId": 40038,
+    "Group": "daily",
+    "Souls": 294081,
+    "Experience": 204220,
+    "Items": [
+      {
+        "Id": 178400001,
+        "Name": "青罡金",
+        "Count": 7
+      }
+    ]
+  },
+  "20044": {
+    "DungeonId": 2142,
+    "Locations": [
+      {
+        "Id": 2142,
+        "Name": "云武台"
+      },
+      {
+        "Id": 2143,
+        "Name": "熔心廊"
+      }
+    ],
+    "TaskName": "战胜金魔虎或火魔虎",
+    "RewardId": 40044,
+    "Group": "daily",
+    "Souls": 388044,
+    "Experience": 220700,
+    "Items": [
+      {
+        "Id": 178600001,
+        "Name": "幽影砂",
+        "Count": 7
+      }
+    ]
+  },
+  "20045": {
+    "DungeonId": 2144,
+    "Locations": [
+      {
+        "Id": 2144,
+        "Name": "咒石岭"
+      },
+      {
+        "Id": 2145,
+        "Name": "罡风崖"
+      }
+    ],
+    "TaskName": "战胜石魔虎或风魔虎",
+    "RewardId": 40045,
+    "Group": "daily",
+    "Souls": 512028,
+    "Experience": 237820,
+    "Items": [
+      {
+        "Id": 178600001,
+        "Name": "幽影砂",
+        "Count": 7
+      }
+    ]
+  },
+  "20007": {
+    "DungeonId": 2021,
+    "Locations": [
+      {
+        "Id": 2021,
+        "Name": "神兽森林"
+      }
+    ],
+    "TaskName": "战赤鲤黄尝将军",
+    "RewardId": 40007,
+    "Group": "daily",
+    "Souls": 5278,
+    "Experience": 37180,
+    "Items": [
+      {
+        "Id": 178100001,
+        "Name": "玲珑鳞",
+        "Count": 5
+      }
+    ]
+  },
+  "20008": {
+    "DungeonId": 2021,
+    "Locations": [
+      {
+        "Id": 2021,
+        "Name": "神兽森林"
+      }
+    ],
+    "TaskName": "战森林水底",
+    "RewardId": 40008,
+    "Group": "daily",
+    "Souls": 11776,
+    "Experience": 79700,
+    "Items": [
+      {
+        "Id": 178100001,
+        "Name": "玲珑鳞",
+        "Count": 14
+      }
+    ]
+  },
+  "20009": {
+    "DungeonId": 360,
+    "Locations": [
+      {
+        "Id": 360,
+        "Name": "噩梦夙夜径"
+      }
+    ],
+    "TaskName": "战噩梦角木蛟",
+    "RewardId": 40009,
+    "Group": "daily",
+    "Souls": 27858,
+    "Experience": 89980,
+    "Items": [
+      {
+        "Id": 179600001,
+        "Name": "九阴丝",
+        "Count": 1
+      }
+    ]
+  },
+  "20010": {
+    "DungeonId": 370,
+    "Locations": [
+      {
+        "Id": 370,
+        "Name": "噩梦太虚星河"
+      }
+    ],
+    "TaskName": "战噩梦应龙·鼓",
+    "RewardId": 40010,
+    "Group": "daily",
+    "Souls": 32001,
+    "Experience": 95420,
+    "Items": [
+      {
+        "Id": 179600002,
+        "Name": "九阴铁",
+        "Count": 1
+      }
+    ]
+  },
+  "20011": {
+    "DungeonId": 380,
+    "Locations": [
+      {
+        "Id": 380,
+        "Name": "噩梦钟晷极地"
+      }
+    ],
+    "TaskName": "战噩梦时间祖巫",
+    "RewardId": 40011,
+    "Group": "daily",
+    "Souls": 36759,
+    "Experience": 101020,
+    "Items": [
+      {
+        "Id": 179600003,
+        "Name": "九阴珠",
+        "Count": 1
+      }
+    ]
+  },
+  "20012": {
+    "DungeonId": 400,
+    "Locations": [
+      {
+        "Id": 400,
+        "Name": "噩梦凌云渡"
+      }
+    ],
+    "TaskName": "战噩梦那伽王",
+    "RewardId": 40012,
+    "Group": "daily",
+    "Souls": 42225,
+    "Experience": 106780,
+    "Items": [
+      {
+        "Id": 179600004,
+        "Name": "化生丝",
+        "Count": 1
+      }
+    ]
+  },
+  "20013": {
+    "DungeonId": 410,
+    "Locations": [
+      {
+        "Id": 410,
+        "Name": "噩梦蓝毗尼园"
+      }
+    ],
+    "TaskName": "战噩梦摩呼罗迦王",
+    "RewardId": 40013,
+    "Group": "daily",
+    "Souls": 48504,
+    "Experience": 112700,
+    "Items": [
+      {
+        "Id": 179600005,
+        "Name": "化生铁",
+        "Count": 1
+      }
+    ]
+  },
+  "20014": {
+    "DungeonId": 420,
+    "Locations": [
+      {
+        "Id": 420,
+        "Name": "噩梦菩提道场"
+      }
+    ],
+    "TaskName": "战噩梦罗骞驮",
+    "RewardId": 40014,
+    "Group": "daily",
+    "Souls": 55717,
+    "Experience": 118780,
+    "Items": [
+      {
+        "Id": 179600006,
+        "Name": "化生珠",
+        "Count": 1
+      }
+    ]
+  },
+  "20015": {
+    "DungeonId": 430,
+    "Locations": [
+      {
+        "Id": 430,
+        "Name": "噩梦七叶树窟"
+      }
+    ],
+    "TaskName": "战噩梦婆雅稚",
+    "RewardId": 40015,
+    "Group": "daily",
+    "Souls": 64002,
+    "Experience": 125020,
+    "Items": [
+      {
+        "Id": 179600007,
+        "Name": "迷仙丝",
+        "Count": 1
+      }
+    ]
+  },
+  "20016": {
+    "DungeonId": 440,
+    "Locations": [
+      {
+        "Id": 440,
+        "Name": "噩梦寒暑水"
+      }
+    ],
+    "TaskName": "战噩梦毗摩智多罗",
+    "RewardId": 40016,
+    "Group": "daily",
+    "Souls": 73519,
+    "Experience": 131420,
+    "Items": [
+      {
+        "Id": 179600008,
+        "Name": "迷仙铁",
+        "Count": 1
+      }
+    ]
+  },
+  "20017": {
+    "DungeonId": 450,
+    "Locations": [
+      {
+        "Id": 450,
+        "Name": "噩梦幕山"
+      }
+    ],
+    "TaskName": "战噩梦罗喉",
+    "RewardId": 40017,
+    "Group": "daily",
+    "Souls": 84452,
+    "Experience": 137980,
+    "Items": [
+      {
+        "Id": 179600009,
+        "Name": "迷仙珠",
+        "Count": 1
+      }
+    ]
+  },
+  "20018": {
+    "DungeonId": 460,
+    "Locations": [
+      {
+        "Id": 460,
+        "Name": "噩梦不周山"
+      }
+    ],
+    "TaskName": "战噩梦诛仙剑阵",
+    "RewardId": 40018,
+    "Group": "daily",
+    "Souls": 97010,
+    "Experience": 144700,
+    "Items": [
+      {
+        "Id": 197300006,
+        "Name": "诛仙剑阵宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "20031": {
+    "DungeonId": 500,
+    "Locations": [
+      {
+        "Id": 500,
+        "Name": "噩梦孤魂岭"
+      }
+    ],
+    "TaskName": "战噩梦獒狠",
+    "RewardId": 40031,
+    "Group": "daily",
+    "Souls": 168904,
+    "Experience": 173180,
+    "Items": [
+      {
+        "Id": 179600010,
+        "Name": "断魂丝",
+        "Count": 1
+      }
+    ]
+  },
+  "20032": {
+    "DungeonId": 501,
+    "Locations": [
+      {
+        "Id": 501,
+        "Name": "噩梦通冥铁索"
+      }
+    ],
+    "TaskName": "战噩梦通冥铁索",
+    "RewardId": 40032,
+    "Group": "daily",
+    "Souls": 194021,
+    "Experience": 180700,
+    "Items": [
+      {
+        "Id": 179600011,
+        "Name": "断魂铁",
+        "Count": 1
+      }
+    ]
+  },
+  "20033": {
+    "DungeonId": 502,
+    "Locations": [
+      {
+        "Id": 502,
+        "Name": "噩梦播冢山巅"
+      }
+    ],
+    "TaskName": "战噩梦西方鬼帝",
+    "RewardId": 40033,
+    "Group": "daily",
+    "Souls": 222871,
+    "Experience": 188380,
+    "Items": [
+      {
+        "Id": 179600012,
+        "Name": "断魂珠",
+        "Count": 1
+      }
+    ]
+  },
+  "20035": {
+    "DungeonId": 503,
+    "Locations": [
+      {
+        "Id": 503,
+        "Name": "噩梦罗浮山"
+      }
+    ],
+    "TaskName": "战噩梦草鬼婆母",
+    "RewardId": 40035,
+    "Group": "daily",
+    "Souls": 256012,
+    "Experience": 196220,
+    "Items": [
+      {
+        "Id": 179600013,
+        "Name": "蔽日丝",
+        "Count": 1
+      }
+    ]
+  },
+  "20036": {
+    "DungeonId": 504,
+    "Locations": [
+      {
+        "Id": 504,
+        "Name": "噩梦岁暮荒园"
+      }
+    ],
+    "TaskName": "战噩梦岁暮荒园",
+    "RewardId": 40036,
+    "Group": "daily",
+    "Souls": 294081,
+    "Experience": 204220,
+    "Items": [
+      {
+        "Id": 179600014,
+        "Name": "蔽日铁",
+        "Count": 1
+      }
+    ]
+  },
+  "20037": {
+    "DungeonId": 505,
+    "Locations": [
+      {
+        "Id": 505,
+        "Name": "噩梦梦影寺"
+      }
+    ],
+    "TaskName": "战噩梦南方鬼帝",
+    "RewardId": 40037,
+    "Group": "daily",
+    "Souls": 337811,
+    "Experience": 212380,
+    "Items": [
+      {
+        "Id": 179600015,
+        "Name": "蔽日珠",
+        "Count": 1
+      }
+    ]
+  },
+  "20041": {
+    "DungeonId": 506,
+    "Locations": [
+      {
+        "Id": 506,
+        "Name": "噩梦抱犊山"
+      }
+    ],
+    "TaskName": "战噩梦拘魂鬼王",
+    "RewardId": 40041,
+    "Group": "daily",
+    "Souls": 388044,
+    "Experience": 220700,
+    "Items": [
+      {
+        "Id": 179600016,
+        "Name": "冥寂丝",
+        "Count": 1
+      }
+    ]
+  },
+  "20042": {
+    "DungeonId": 507,
+    "Locations": [
+      {
+        "Id": 507,
+        "Name": "噩梦彼岸花海"
+      }
+    ],
+    "TaskName": "战噩梦彼岸花海",
+    "RewardId": 40042,
+    "Group": "daily",
+    "Souls": 445746,
+    "Experience": 229180,
+    "Items": [
+      {
+        "Id": 179600017,
+        "Name": "冥寂铁",
+        "Count": 1
+      }
+    ]
+  },
+  "20043": {
+    "DungeonId": 508,
+    "Locations": [
+      {
+        "Id": 508,
+        "Name": "噩梦往生路"
+      }
+    ],
+    "TaskName": "战噩梦鬼帝周乞和嵇康",
+    "RewardId": 40043,
+    "Group": "daily",
+    "Souls": 512028,
+    "Experience": 237820,
+    "Items": [
+      {
+        "Id": 179600018,
+        "Name": "冥寂珠",
+        "Count": 1
+      }
+    ]
+  },
+  "20046": {
+    "DungeonId": 509,
+    "Locations": [
+      {
+        "Id": 509,
+        "Name": "噩梦罗酆谷"
+      }
+    ],
+    "TaskName": "战噩梦土伯",
+    "RewardId": 40046,
+    "Group": "daily",
+    "Souls": 588166,
+    "Experience": 246620,
+    "Items": [
+      {
+        "Id": 179600019,
+        "Name": "星辰丝",
+        "Count": 1
+      }
+    ]
+  },
+  "20047": {
+    "DungeonId": 510,
+    "Locations": [
+      {
+        "Id": 510,
+        "Name": "噩梦九泉"
+      }
+    ],
+    "TaskName": "战噩梦九泉",
+    "RewardId": 40047,
+    "Group": "daily",
+    "Souls": 675626,
+    "Experience": 255580,
+    "Items": [
+      {
+        "Id": 179600020,
+        "Name": "星辰铁",
+        "Count": 1
+      }
+    ]
+  },
+  "20048": {
+    "DungeonId": 511,
+    "Locations": [
+      {
+        "Id": 511,
+        "Name": "噩梦业火莲台"
+      }
+    ],
+    "TaskName": "战噩梦北方鬼帝",
+    "RewardId": 40048,
+    "Group": "daily",
+    "Souls": 776092,
+    "Experience": 264700,
+    "Items": [
+      {
+        "Id": 179600021,
+        "Name": "星辰珠",
+        "Count": 1
+      }
+    ]
+  },
+  "20049": {
+    "DungeonId": 512,
+    "Locations": [
+      {
+        "Id": 512,
+        "Name": "噩梦桃止山"
+      }
+    ],
+    "TaskName": "战噩梦五奇冥鬼",
+    "RewardId": 40049,
+    "Group": "daily",
+    "Souls": 891496,
+    "Experience": 273980,
+    "Items": [
+      {
+        "Id": 179600022,
+        "Name": "玄幽丝",
+        "Count": 1
+      }
+    ]
+  },
+  "20050": {
+    "DungeonId": 513,
+    "Locations": [
+      {
+        "Id": 513,
+        "Name": "噩梦幽都鬼城"
+      }
+    ],
+    "TaskName": "战噩梦幽都鬼城",
+    "RewardId": 40050,
+    "Group": "daily",
+    "Souls": 1024061,
+    "Experience": 283420,
+    "Items": [
+      {
+        "Id": 179600023,
+        "Name": "玄幽铁",
+        "Count": 1
+      }
+    ]
+  },
+  "20051": {
+    "DungeonId": 514,
+    "Locations": [
+      {
+        "Id": 514,
+        "Name": "噩梦万世冥阁"
+      }
+    ],
+    "TaskName": "战噩梦鬼帝郁垒和神荼",
+    "RewardId": 40051,
+    "Group": "daily",
+    "Souls": 1176339,
+    "Experience": 293020,
+    "Items": [
+      {
+        "Id": 179600024,
+        "Name": "玄幽珠",
+        "Count": 1
+      }
+    ]
+  },
+  "20052": {
+    "DungeonId": 515,
+    "Locations": [
+      {
+        "Id": 515,
+        "Name": "噩梦血河池"
+      }
+    ],
+    "TaskName": "战噩梦血海真身",
+    "RewardId": 40052,
+    "Group": "daily",
+    "Souls": 1351260,
+    "Experience": 302780,
+    "Items": [
+      {
+        "Id": 185300003,
+        "Name": "双元幽核",
+        "Count": 1
+      }
+    ]
+  },
+  "20053": {
+    "DungeonId": 600,
+    "Locations": [
+      {
+        "Id": 600,
+        "Name": "噩梦天禄金山"
+      }
+    ],
+    "TaskName": "战噩梦吞宝魔吏",
+    "RewardId": 40053,
+    "Group": "daily",
+    "Souls": 1552191,
+    "Experience": 312700,
+    "Items": [
+      {
+        "Id": 179600025,
+        "Name": "贪妄魔晶",
+        "Count": 1
+      }
+    ]
+  },
+  "20054": {
+    "DungeonId": 601,
+    "Locations": [
+      {
+        "Id": 601,
+        "Name": "噩梦伏龙宝树"
+      }
+    ],
+    "TaskName": "战噩梦伏龙宝树",
+    "RewardId": 40054,
+    "Group": "daily",
+    "Souls": 1783001,
+    "Experience": 322780,
+    "Items": [
+      {
+        "Id": 179600026,
+        "Name": "贪妄锻火",
+        "Count": 1
+      }
+    ]
+  },
+  "20055": {
+    "DungeonId": 602,
+    "Locations": [
+      {
+        "Id": 602,
+        "Name": "噩梦金蟾宝宫"
+      }
+    ],
+    "TaskName": "战噩梦贪欲魔主",
+    "RewardId": 40055,
+    "Group": "daily",
+    "Souls": 2048133,
+    "Experience": 333020,
+    "Items": [
+      {
+        "Id": 179600027,
+        "Name": "贪妄灵液",
+        "Count": 1
+      }
+    ]
+  },
+  "100040": {
+    "DungeonId": 2,
+    "Locations": [
+      {
+        "Id": 2,
+        "Name": "朱雀街"
+      }
+    ],
+    "TaskName": "击败熊山君",
+    "RewardId": 70040,
+    "Group": "side",
+    "Souls": 123,
+    "Experience": 160,
+    "Items": [
+      {
+        "Id": 136100001,
+        "Name": "三色花",
+        "Count": 1
+      }
+    ]
+  },
+  "100039": {
+    "DungeonId": 3,
+    "Locations": [
+      {
+        "Id": 3,
+        "Name": "未央宫"
+      }
+    ],
+    "TaskName": "究天古剑",
+    "RewardId": 70039,
+    "Group": "side",
+    "Souls": 151,
+    "Experience": 330,
+    "Items": [
+      {
+        "Id": 150100001,
+        "Name": "法宝洗炼石",
+        "Count": 1
+      }
+    ]
+  },
+  "100001": {
+    "DungeonId": 2034,
+    "Locations": [
+      {
+        "Id": 2034,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "击败五行祖巫",
+    "RewardId": 70001,
+    "Group": "side",
+    "Souls": 41000,
+    "Experience": 258000,
+    "Items": [
+      {
+        "Id": 170100002,
+        "Name": "句芒之翼",
+        "Count": 1
+      }
+    ]
+  },
+  "100002": {
+    "DungeonId": 1018,
+    "Locations": [
+      {
+        "Id": 1018,
+        "Name": "噩梦万佛朝阁"
+      }
+    ],
+    "TaskName": "击败噩梦土之祖巫",
+    "RewardId": 70002,
+    "Group": "side",
+    "Souls": 41000,
+    "Experience": 258000,
+    "Items": [
+      {
+        "Id": 199000127,
+        "Name": "第二心法武器礼包",
+        "Count": 2
+      }
+    ]
+  },
+  "100003": {
+    "DungeonId": 2054,
+    "Locations": [
+      {
+        "Id": 2054,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "击败四象祖巫",
+    "RewardId": 70003,
+    "Group": "side",
+    "Souls": 233000,
+    "Experience": 800000,
+    "Items": [
+      {
+        "Id": 170300001,
+        "Name": "四象之翼",
+        "Count": 1
+      }
+    ]
+  },
+  "100004": {
+    "DungeonId": 360,
+    "Locations": [
+      {
+        "Id": 360,
+        "Name": "噩梦夙夜径"
+      }
+    ],
+    "TaskName": "击败噩梦角木蛟",
+    "RewardId": 70004,
+    "Group": "side",
+    "Souls": 280000,
+    "Experience": 886000,
+    "Items": [
+      {
+        "Id": 179600001,
+        "Name": "九阴丝",
+        "Count": 3
+      }
+    ]
+  },
+  "100005": {
+    "DungeonId": 370,
+    "Locations": [
+      {
+        "Id": 370,
+        "Name": "噩梦太虚星河"
+      }
+    ],
+    "TaskName": "击败噩梦应龙·鼓",
+    "RewardId": 70005,
+    "Group": "side",
+    "Souls": 334000,
+    "Experience": 977000,
+    "Items": [
+      {
+        "Id": 179600002,
+        "Name": "九阴铁",
+        "Count": 3
+      }
+    ]
+  },
+  "100010": {
+    "DungeonId": 380,
+    "Locations": [
+      {
+        "Id": 380,
+        "Name": "噩梦钟晷极地"
+      }
+    ],
+    "TaskName": "击败噩梦时间祖巫",
+    "RewardId": 70010,
+    "Group": "side",
+    "Souls": 399000,
+    "Experience": 1075000,
+    "Items": [
+      {
+        "Id": 179600003,
+        "Name": "九阴珠",
+        "Count": 3
+      }
+    ]
+  },
+  "100012": {
+    "DungeonId": 400,
+    "Locations": [
+      {
+        "Id": 400,
+        "Name": "噩梦凌云渡"
+      }
+    ],
+    "TaskName": "击败噩梦那伽王",
+    "RewardId": 70012,
+    "Group": "side",
+    "Souls": 476000,
+    "Experience": 1180000,
+    "Items": [
+      {
+        "Id": 179600004,
+        "Name": "化生丝",
+        "Count": 3
+      }
+    ]
+  },
+  "100013": {
+    "DungeonId": 410,
+    "Locations": [
+      {
+        "Id": 410,
+        "Name": "噩梦蓝毗尼园"
+      }
+    ],
+    "TaskName": "击败噩梦摩呼罗迦王",
+    "RewardId": 70013,
+    "Group": "side",
+    "Souls": 567000,
+    "Experience": 1290000,
+    "Items": [
+      {
+        "Id": 179600005,
+        "Name": "化生铁",
+        "Count": 3
+      }
+    ]
+  },
+  "100014": {
+    "DungeonId": 420,
+    "Locations": [
+      {
+        "Id": 420,
+        "Name": "噩梦菩提道场"
+      }
+    ],
+    "TaskName": "击败噩梦罗骞驮",
+    "RewardId": 70014,
+    "Group": "side",
+    "Souls": 675000,
+    "Experience": 1408000,
+    "Items": [
+      {
+        "Id": 179600006,
+        "Name": "化生珠",
+        "Count": 3
+      }
+    ]
+  },
+  "100015": {
+    "DungeonId": 430,
+    "Locations": [
+      {
+        "Id": 430,
+        "Name": "噩梦七叶树窟"
+      }
+    ],
+    "TaskName": "击败噩梦婆雅稚",
+    "RewardId": 70015,
+    "Group": "side",
+    "Souls": 802000,
+    "Experience": 1532000,
+    "Items": [
+      {
+        "Id": 179600007,
+        "Name": "迷仙丝",
+        "Count": 3
+      }
+    ]
+  },
+  "100016": {
+    "DungeonId": 440,
+    "Locations": [
+      {
+        "Id": 440,
+        "Name": "噩梦寒暑水"
+      }
+    ],
+    "TaskName": "击败噩梦毗摩智多罗",
+    "RewardId": 70016,
+    "Group": "side",
+    "Souls": 952000,
+    "Experience": 1663000,
+    "Items": [
+      {
+        "Id": 179600008,
+        "Name": "迷仙铁",
+        "Count": 3
+      }
+    ]
+  },
+  "100018": {
+    "DungeonId": 450,
+    "Locations": [
+      {
+        "Id": 450,
+        "Name": "噩梦幕山"
+      }
+    ],
+    "TaskName": "击败噩梦罗喉",
+    "RewardId": 70018,
+    "Group": "side",
+    "Souls": 1128000,
+    "Experience": 1801000,
+    "Items": [
+      {
+        "Id": 179600009,
+        "Name": "迷仙珠",
+        "Count": 3
+      }
+    ]
+  },
+  "100019": {
+    "DungeonId": 460,
+    "Locations": [
+      {
+        "Id": 460,
+        "Name": "噩梦不周山"
+      }
+    ],
+    "TaskName": "击败噩梦诛仙剑阵",
+    "RewardId": 70019,
+    "Group": "side",
+    "Souls": 757758,
+    "Experience": 1030744,
+    "Items": [
+      {
+        "Id": 185300001,
+        "Name": "诛仙剑魂",
+        "Count": 1
+      }
+    ]
+  },
+  "100030": {
+    "DungeonId": 500,
+    "Locations": [
+      {
+        "Id": 500,
+        "Name": "噩梦孤魂岭"
+      }
+    ],
+    "TaskName": "击败噩梦獒狠",
+    "RewardId": 70030,
+    "Group": "side",
+    "Souls": 2600000,
+    "Experience": 2600000,
+    "Items": [
+      {
+        "Id": 179600010,
+        "Name": "断魂丝",
+        "Count": 3
+      }
+    ]
+  },
+  "100031": {
+    "DungeonId": 501,
+    "Locations": [
+      {
+        "Id": 501,
+        "Name": "噩梦通冥铁索"
+      }
+    ],
+    "TaskName": "通关噩梦通冥铁索",
+    "RewardId": 70031,
+    "Group": "side",
+    "Souls": 3070000,
+    "Experience": 2790000,
+    "Items": [
+      {
+        "Id": 179600011,
+        "Name": "断魂铁",
+        "Count": 3
+      }
+    ]
+  },
+  "100032": {
+    "DungeonId": 502,
+    "Locations": [
+      {
+        "Id": 502,
+        "Name": "噩梦播冢山巅"
+      }
+    ],
+    "TaskName": "击败噩梦西方鬼帝",
+    "RewardId": 70032,
+    "Group": "side",
+    "Souls": 3620000,
+    "Experience": 2980000,
+    "Items": [
+      {
+        "Id": 179600012,
+        "Name": "断魂珠",
+        "Count": 3
+      }
+    ]
+  },
+  "100033": {
+    "DungeonId": 503,
+    "Locations": [
+      {
+        "Id": 503,
+        "Name": "噩梦罗浮山"
+      }
+    ],
+    "TaskName": "击败噩梦草鬼婆母",
+    "RewardId": 70033,
+    "Group": "side",
+    "Souls": 4270000,
+    "Experience": 3190000,
+    "Items": [
+      {
+        "Id": 179600013,
+        "Name": "蔽日丝",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100034": {
+    "DungeonId": 504,
+    "Locations": [
+      {
+        "Id": 504,
+        "Name": "噩梦岁暮荒园"
+      }
+    ],
+    "TaskName": "通关噩梦岁暮荒园",
+    "RewardId": 70034,
+    "Group": "side",
+    "Souls": 4518000,
+    "Experience": 3230000,
+    "Items": [
+      {
+        "Id": 179600014,
+        "Name": "蔽日铁",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100035": {
+    "DungeonId": 505,
+    "Locations": [
+      {
+        "Id": 505,
+        "Name": "噩梦梦影寺"
+      }
+    ],
+    "TaskName": "击败噩梦南方鬼帝",
+    "RewardId": 70035,
+    "Group": "side",
+    "Souls": 4905300,
+    "Experience": 3366600,
+    "Items": [
+      {
+        "Id": 179600015,
+        "Name": "蔽日珠",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100036": {
+    "DungeonId": 506,
+    "Locations": [
+      {
+        "Id": 506,
+        "Name": "噩梦抱犊山"
+      }
+    ],
+    "TaskName": "击败噩梦拘魂鬼王",
+    "RewardId": 70036,
+    "Group": "side",
+    "Souls": 5560000,
+    "Experience": 3542000,
+    "Items": [
+      {
+        "Id": 179600016,
+        "Name": "冥寂丝",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100037": {
+    "DungeonId": 507,
+    "Locations": [
+      {
+        "Id": 507,
+        "Name": "噩梦彼岸花海"
+      }
+    ],
+    "TaskName": "通关噩梦彼岸花海",
+    "RewardId": 70037,
+    "Group": "side",
+    "Souls": 6237000,
+    "Experience": 3685500,
+    "Items": [
+      {
+        "Id": 179600017,
+        "Name": "冥寂铁",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100038": {
+    "DungeonId": 508,
+    "Locations": [
+      {
+        "Id": 508,
+        "Name": "噩梦往生路"
+      }
+    ],
+    "TaskName": "击败噩梦鬼帝周乞和嵇康",
+    "RewardId": 70038,
+    "Group": "side",
+    "Souls": 6808000,
+    "Experience": 3744000,
+    "Items": [
+      {
+        "Id": 179600018,
+        "Name": "冥寂珠",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100041": {
+    "DungeonId": 509,
+    "Locations": [
+      {
+        "Id": 509,
+        "Name": "噩梦罗酆谷"
+      }
+    ],
+    "TaskName": "击败噩梦土伯",
+    "RewardId": 70041,
+    "Group": "side",
+    "Souls": 7412400,
+    "Experience": 3812700,
+    "Items": [
+      {
+        "Id": 179600019,
+        "Name": "星辰丝",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100042": {
+    "DungeonId": 510,
+    "Locations": [
+      {
+        "Id": 510,
+        "Name": "噩梦九泉"
+      }
+    ],
+    "TaskName": "通关噩梦九泉",
+    "RewardId": 70042,
+    "Group": "side",
+    "Souls": 8085200,
+    "Experience": 3898200,
+    "Items": [
+      {
+        "Id": 179600020,
+        "Name": "星辰铁",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100043": {
+    "DungeonId": 511,
+    "Locations": [
+      {
+        "Id": 511,
+        "Name": "噩梦业火莲台"
+      }
+    ],
+    "TaskName": "击败噩梦北方鬼帝",
+    "RewardId": 70043,
+    "Group": "side",
+    "Souls": 8879000,
+    "Experience": 4009050,
+    "Items": [
+      {
+        "Id": 179600021,
+        "Name": "星辰珠",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100044": {
+    "DungeonId": 512,
+    "Locations": [
+      {
+        "Id": 512,
+        "Name": "噩梦桃止山"
+      }
+    ],
+    "TaskName": "击败噩梦五奇冥鬼",
+    "RewardId": 70044,
+    "Group": "side",
+    "Souls": 9727800,
+    "Experience": 4127200,
+    "Items": [
+      {
+        "Id": 179600022,
+        "Name": "玄幽丝",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100045": {
+    "DungeonId": 513,
+    "Locations": [
+      {
+        "Id": 513,
+        "Name": "噩梦幽都鬼城"
+      }
+    ],
+    "TaskName": "通关噩梦幽都鬼城",
+    "RewardId": 70045,
+    "Group": "side",
+    "Souls": 10818000,
+    "Experience": 4243750,
+    "Items": [
+      {
+        "Id": 179600023,
+        "Name": "玄幽铁",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100046": {
+    "DungeonId": 514,
+    "Locations": [
+      {
+        "Id": 514,
+        "Name": "噩梦万世冥阁"
+      }
+    ],
+    "TaskName": "击败噩梦鬼帝郁垒和神荼",
+    "RewardId": 70046,
+    "Group": "side",
+    "Souls": 12426000,
+    "Experience": 4367400,
+    "Items": [
+      {
+        "Id": 179600024,
+        "Name": "玄幽珠",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100047": {
+    "DungeonId": 515,
+    "Locations": [
+      {
+        "Id": 515,
+        "Name": "噩梦血河池"
+      }
+    ],
+    "TaskName": "击败噩梦血海真身",
+    "RewardId": 70047,
+    "Group": "side",
+    "Souls": 12426000,
+    "Experience": 4367400,
+    "Items": [
+      {
+        "Id": 185300003,
+        "Name": "双元幽核",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100048": {
+    "DungeonId": 515,
+    "Locations": [
+      {
+        "Id": 515,
+        "Name": "噩梦血河池"
+      }
+    ],
+    "TaskName": "击败噩梦血海真身十次",
+    "RewardId": 70048,
+    "Group": "side",
+    "Souls": 12426000,
+    "Experience": 4367400,
+    "Items": [
+      {
+        "Id": 185300003,
+        "Name": "双元幽核",
+        "Count": 15
+      },
+      {
+        "Id": 185300002,
+        "Name": "暗影血核",
+        "Count": 15
+      }
+    ]
+  },
+  "100049": {
+    "DungeonId": 600,
+    "Locations": [
+      {
+        "Id": 600,
+        "Name": "噩梦天禄金山"
+      }
+    ],
+    "TaskName": "击败噩梦吞宝魔吏",
+    "RewardId": 70049,
+    "Group": "side",
+    "Souls": 15300000,
+    "Experience": 4532200,
+    "Items": [
+      {
+        "Id": 179600025,
+        "Name": "贪妄魔晶",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100050": {
+    "DungeonId": 601,
+    "Locations": [
+      {
+        "Id": 601,
+        "Name": "噩梦伏龙宝树"
+      }
+    ],
+    "TaskName": "通关噩梦伏龙宝树",
+    "RewardId": 70050,
+    "Group": "side",
+    "Souls": 17574000,
+    "Experience": 4651200,
+    "Items": [
+      {
+        "Id": 179600026,
+        "Name": "贪妄锻火",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100051": {
+    "DungeonId": 602,
+    "Locations": [
+      {
+        "Id": 602,
+        "Name": "噩梦金蟾宝宫"
+      }
+    ],
+    "TaskName": "击败噩梦贪欲魔主",
+    "RewardId": 70051,
+    "Group": "side",
+    "Souls": 20190000,
+    "Experience": 4768500,
+    "Items": [
+      {
+        "Id": 179600027,
+        "Name": "贪妄灵液",
+        "Count": 3
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100006": {
+    "DungeonId": 7001,
+    "Locations": [
+      {
+        "Id": 7001,
+        "Name": "万灵馆"
+      }
+    ],
+    "TaskName": "战胜静幻",
+    "RewardId": 70006,
+    "Group": "side",
+    "Souls": 2785,
+    "Experience": 17752,
+    "Items": [
+      {
+        "Id": 178200001,
+        "Name": "血焰珠",
+        "Count": 30
+      },
+      {
+        "Id": 168200001,
+        "Name": "斗宠积分券",
+        "Count": 1
+      }
+    ]
+  },
+  "100007": {
+    "DungeonId": 7001,
+    "Locations": [
+      {
+        "Id": 7001,
+        "Name": "万灵馆"
+      }
+    ],
+    "TaskName": "战胜静行",
+    "RewardId": 70007,
+    "Group": "side",
+    "Souls": 4222,
+    "Experience": 22552,
+    "Items": [
+      {
+        "Id": 178200001,
+        "Name": "血焰珠",
+        "Count": 45
+      },
+      {
+        "Id": 168200001,
+        "Name": "斗宠积分券",
+        "Count": 1
+      }
+    ]
+  },
+  "100008": {
+    "DungeonId": 7001,
+    "Locations": [
+      {
+        "Id": 7001,
+        "Name": "万灵馆"
+      }
+    ],
+    "TaskName": "战胜静磐",
+    "RewardId": 70008,
+    "Group": "side",
+    "Souls": 6400,
+    "Experience": 27928,
+    "Items": [
+      {
+        "Id": 178200001,
+        "Name": "血焰珠",
+        "Count": 60
+      },
+      {
+        "Id": 168200001,
+        "Name": "斗宠积分券",
+        "Count": 1
+      }
+    ]
+  },
+  "100009": {
+    "DungeonId": 7001,
+    "Locations": [
+      {
+        "Id": 7001,
+        "Name": "万灵馆"
+      }
+    ],
+    "TaskName": "战胜静武",
+    "RewardId": 70009,
+    "Group": "side",
+    "Souls": 9700,
+    "Experience": 33880,
+    "Items": [
+      {
+        "Id": 178200001,
+        "Name": "血焰珠",
+        "Count": 75
+      },
+      {
+        "Id": 168200001,
+        "Name": "斗宠积分券",
+        "Count": 1
+      }
+    ]
+  },
+  "100011": {
+    "DungeonId": 1004,
+    "Locations": [
+      {
+        "Id": 1004,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "加入联盟",
+    "RewardId": 70011,
+    "Group": "side",
+    "Souls": 5200,
+    "Experience": 2930,
+    "Items": [
+      {
+        "Id": 145300001,
+        "Name": "还魂丹",
+        "Count": 1
+      },
+      {
+        "Id": 107100002,
+        "Name": "中级幸运符",
+        "Count": 1
+      }
+    ]
+  },
+  "100020": {
+    "DungeonId": 46,
+    "Locations": [
+      {
+        "Id": 46,
+        "Name": "不周山"
+      }
+    ],
+    "TaskName": "四剑归一",
+    "RewardId": 70020,
+    "Group": "side",
+    "Souls": 1580000,
+    "Experience": 420000,
+    "Items": []
+  },
+  "100021": {
+    "DungeonId": 9001,
+    "Locations": [
+      {
+        "Id": 9001,
+        "Name": "逆星台"
+      }
+    ],
+    "TaskName": "逆星台",
+    "RewardId": 70021,
+    "Group": "side",
+    "Souls": 948000,
+    "Experience": 525000,
+    "Items": [
+      {
+        "Id": 186010011,
+        "Name": "九佑莲叶",
+        "Count": 3
+      }
+    ]
+  },
+  "100022": {
+    "DungeonId": 9002,
+    "Locations": [
+      {
+        "Id": 9002,
+        "Name": "碧落海"
+      }
+    ],
+    "TaskName": "碧落海",
+    "RewardId": 70022,
+    "Group": "side",
+    "Souls": 1122000,
+    "Experience": 565000,
+    "Items": [
+      {
+        "Id": 186010012,
+        "Name": "九佑莲刺",
+        "Count": 3
+      }
+    ]
+  },
+  "100023": {
+    "DungeonId": 9004,
+    "Locations": [
+      {
+        "Id": 9004,
+        "Name": "浩瀚舍沙"
+      }
+    ],
+    "TaskName": "浩瀚舍沙",
+    "RewardId": 70023,
+    "Group": "side",
+    "Souls": 1320000,
+    "Experience": 607500,
+    "Items": [
+      {
+        "Id": 186010014,
+        "Name": "九佑莲子",
+        "Count": 3
+      }
+    ]
+  },
+  "100024": {
+    "DungeonId": 9005,
+    "Locations": [
+      {
+        "Id": 9005,
+        "Name": "曼陀罗崖"
+      }
+    ],
+    "TaskName": "曼陀罗崖",
+    "RewardId": 70024,
+    "Group": "side",
+    "Souls": 1560000,
+    "Experience": 650000,
+    "Items": [
+      {
+        "Id": 186010017,
+        "Name": "湮灭莲叶",
+        "Count": 3
+      }
+    ]
+  },
+  "100025": {
+    "DungeonId": 9007,
+    "Locations": [
+      {
+        "Id": 9007,
+        "Name": "无极深渊"
+      }
+    ],
+    "TaskName": "无极深渊",
+    "RewardId": 70025,
+    "Group": "side",
+    "Souls": 1842000,
+    "Experience": 697500,
+    "Items": [
+      {
+        "Id": 186010018,
+        "Name": "湮灭莲刺",
+        "Count": 3
+      }
+    ]
+  },
+  "100026": {
+    "DungeonId": 9009,
+    "Locations": [
+      {
+        "Id": 9009,
+        "Name": "厄夜地宫"
+      }
+    ],
+    "TaskName": "厄夜地宫",
+    "RewardId": 70026,
+    "Group": "side",
+    "Souls": 2172000,
+    "Experience": 745000,
+    "Items": [
+      {
+        "Id": 186010020,
+        "Name": "湮灭莲子",
+        "Count": 3
+      }
+    ]
+  },
+  "100027": {
+    "DungeonId": 9012,
+    "Locations": [
+      {
+        "Id": 9012,
+        "Name": "神域金木"
+      }
+    ],
+    "TaskName": "神域金木",
+    "RewardId": 70027,
+    "Group": "side",
+    "Souls": 2562000,
+    "Experience": 797500,
+    "Items": [
+      {
+        "Id": 186010022,
+        "Name": "永生莲叶",
+        "Count": 3
+      }
+    ]
+  },
+  "100028": {
+    "DungeonId": 9014,
+    "Locations": [
+      {
+        "Id": 9014,
+        "Name": "永生泉"
+      }
+    ],
+    "TaskName": "不死泉",
+    "RewardId": 70028,
+    "Group": "side",
+    "Souls": 3012000,
+    "Experience": 850000,
+    "Items": [
+      {
+        "Id": 186010023,
+        "Name": "永生莲刺",
+        "Count": 3
+      }
+    ]
+  },
+  "100029": {
+    "DungeonId": 9017,
+    "Locations": [
+      {
+        "Id": 9017,
+        "Name": "云水镜"
+      }
+    ],
+    "TaskName": "云水镜",
+    "RewardId": 70029,
+    "Group": "side",
+    "Souls": 3546000,
+    "Experience": 905000,
+    "Items": [
+      {
+        "Id": 186010025,
+        "Name": "永生莲子",
+        "Count": 3
+      }
+    ]
+  },
+  "100017": {
+    "DungeonId": 2067,
+    "Locations": [
+      {
+        "Id": 2067,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "击败三才祖巫",
+    "RewardId": 70017,
+    "Group": "side",
+    "Souls": 675000,
+    "Experience": 1408000,
+    "Items": [
+      {
+        "Id": 170400001,
+        "Name": "帝江之翼",
+        "Count": 1
+      }
+    ]
+  },
+  "110001": {
+    "DungeonId": 4,
+    "Locations": [
+      {
+        "Id": 4,
+        "Name": "九华山麓"
+      }
+    ],
+    "TaskName": "九华山麓",
+    "RewardId": 73001,
+    "Group": "side",
+    "Souls": 207,
+    "Experience": 300,
+    "Items": [
+      {
+        "Id": 199000158,
+        "Name": "摩愿防具",
+        "Count": 1
+      }
+    ]
+  },
+  "110002": {
+    "DungeonId": 5,
+    "Locations": [
+      {
+        "Id": 5,
+        "Name": "双溪寺"
+      }
+    ],
+    "TaskName": "双溪寺",
+    "RewardId": 73002,
+    "Group": "side",
+    "Souls": 272,
+    "Experience": 530,
+    "Items": [
+      {
+        "Id": 199000159,
+        "Name": "摩愿武器",
+        "Count": 1
+      }
+    ]
+  },
+  "110003": {
+    "DungeonId": 6,
+    "Locations": [
+      {
+        "Id": 6,
+        "Name": "神光金岭"
+      }
+    ],
+    "TaskName": "神光金岭",
+    "RewardId": 73003,
+    "Group": "side",
+    "Souls": 370,
+    "Experience": 890,
+    "Items": [
+      {
+        "Id": 106100002,
+        "Name": "2级强化石",
+        "Count": 2
+      },
+      {
+        "Id": 215000002,
+        "Name": "摩愿手环",
+        "Count": null
+      }
+    ]
+  },
+  "110004": {
+    "DungeonId": 7,
+    "Locations": [
+      {
+        "Id": 7,
+        "Name": "普陀山脚"
+      }
+    ],
+    "TaskName": "普陀山脚",
+    "RewardId": 73004,
+    "Group": "side",
+    "Souls": 490,
+    "Experience": 1390,
+    "Items": [
+      {
+        "Id": 199000160,
+        "Name": "罗悲防具",
+        "Count": 1
+      }
+    ]
+  },
+  "110005": {
+    "DungeonId": 8,
+    "Locations": [
+      {
+        "Id": 8,
+        "Name": "九龙宝殿"
+      }
+    ],
+    "TaskName": "九龙宝殿",
+    "RewardId": 73005,
+    "Group": "side",
+    "Souls": 640,
+    "Experience": 2070,
+    "Items": [
+      {
+        "Id": 199000161,
+        "Name": "罗悲武器",
+        "Count": 1
+      }
+    ]
+  },
+  "110006": {
+    "DungeonId": 9,
+    "Locations": [
+      {
+        "Id": 9,
+        "Name": "法华灵洞"
+      }
+    ],
+    "TaskName": "法华灵洞",
+    "RewardId": 73006,
+    "Group": "side",
+    "Souls": 830,
+    "Experience": 2930,
+    "Items": [
+      {
+        "Id": 106100002,
+        "Name": "2级强化石",
+        "Count": 2
+      },
+      {
+        "Id": 225000003,
+        "Name": "罗悲玉璧",
+        "Count": null
+      }
+    ]
+  },
+  "110007": {
+    "DungeonId": 10,
+    "Locations": [
+      {
+        "Id": 10,
+        "Name": "峨眉山道"
+      }
+    ],
+    "TaskName": "峨眉山道",
+    "RewardId": 73007,
+    "Group": "side",
+    "Souls": 1080,
+    "Experience": 2740,
+    "Items": [
+      {
+        "Id": 199000162,
+        "Name": "浮行防具",
+        "Count": 1
+      }
+    ]
+  },
+  "110008": {
+    "DungeonId": 11,
+    "Locations": [
+      {
+        "Id": 11,
+        "Name": "清音阁"
+      }
+    ],
+    "TaskName": "清音阁",
+    "RewardId": 73008,
+    "Group": "side",
+    "Souls": 1480,
+    "Experience": 3940,
+    "Items": [
+      {
+        "Id": 199000163,
+        "Name": "浮行武器",
+        "Count": 1
+      }
+    ]
+  },
+  "110009": {
+    "DungeonId": 12,
+    "Locations": [
+      {
+        "Id": 12,
+        "Name": "金顶云海"
+      }
+    ],
+    "TaskName": "金顶云海",
+    "RewardId": 73009,
+    "Group": "side",
+    "Souls": 1980,
+    "Experience": 4080,
+    "Items": [
+      {
+        "Id": 106100002,
+        "Name": "2级强化石",
+        "Count": 2
+      },
+      {
+        "Id": 225000004,
+        "Name": "浮行珠",
+        "Count": null
+      }
+    ]
+  },
+  "110010": {
+    "DungeonId": 13,
+    "Locations": [
+      {
+        "Id": 13,
+        "Name": "五台山口"
+      }
+    ],
+    "TaskName": "五台山口",
+    "RewardId": 73010,
+    "Group": "side",
+    "Souls": 2500,
+    "Experience": 5450,
+    "Items": [
+      {
+        "Id": 199000164,
+        "Name": "多智防具",
+        "Count": 1
+      }
+    ]
+  },
+  "110011": {
+    "DungeonId": 14,
+    "Locations": [
+      {
+        "Id": 14,
+        "Name": "锦绣峰"
+      }
+    ],
+    "TaskName": "锦绣峰",
+    "RewardId": 73011,
+    "Group": "side",
+    "Souls": 3300,
+    "Experience": 7070,
+    "Items": [
+      {
+        "Id": 199000165,
+        "Name": "多智武器",
+        "Count": 1
+      }
+    ]
+  },
+  "110012": {
+    "DungeonId": 15,
+    "Locations": [
+      {
+        "Id": 15,
+        "Name": "万佛朝阁"
+      }
+    ],
+    "TaskName": "万佛朝阁",
+    "RewardId": 73012,
+    "Group": "side",
+    "Souls": 4300,
+    "Experience": 7400,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 235000005,
+        "Name": "多智锦囊",
+        "Count": null
+      }
+    ]
+  },
+  "110013": {
+    "DungeonId": 17,
+    "Locations": [
+      {
+        "Id": 17,
+        "Name": "金沙村"
+      }
+    ],
+    "TaskName": "金沙村",
+    "RewardId": 73013,
+    "Group": "side",
+    "Souls": 5900,
+    "Experience": 10020,
+    "Items": [
+      {
+        "Id": 199000166,
+        "Name": "风廉防具",
+        "Count": 1
+      }
+    ]
+  },
+  "110014": {
+    "DungeonId": 18,
+    "Locations": [
+      {
+        "Id": 18,
+        "Name": "百仙园"
+      }
+    ],
+    "TaskName": "百仙园",
+    "RewardId": 73014,
+    "Group": "side",
+    "Souls": 7900,
+    "Experience": 13140,
+    "Items": [
+      {
+        "Id": 199000167,
+        "Name": "风廉武器",
+        "Count": 1
+      }
+    ]
+  },
+  "110015": {
+    "DungeonId": 19,
+    "Locations": [
+      {
+        "Id": 19,
+        "Name": "傲来国"
+      }
+    ],
+    "TaskName": "傲来国",
+    "RewardId": 73015,
+    "Group": "side",
+    "Souls": 10300,
+    "Experience": 16780,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119300003,
+        "Name": "风廉饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110016": {
+    "DungeonId": 20,
+    "Locations": [
+      {
+        "Id": 20,
+        "Name": "花果山"
+      }
+    ],
+    "TaskName": "花果山",
+    "RewardId": 73016,
+    "Group": "side",
+    "Souls": 13300,
+    "Experience": 20960,
+    "Items": [
+      {
+        "Id": 199000168,
+        "Name": "萍雨防具",
+        "Count": 1
+      }
+    ]
+  },
+  "110017": {
+    "DungeonId": 21,
+    "Locations": [
+      {
+        "Id": 21,
+        "Name": "水帘洞"
+      }
+    ],
+    "TaskName": "水帘洞",
+    "RewardId": 73017,
+    "Group": "side",
+    "Souls": 17000,
+    "Experience": 25760,
+    "Items": [
+      {
+        "Id": 199000169,
+        "Name": "萍雨武器",
+        "Count": 1
+      }
+    ]
+  },
+  "110018": {
+    "DungeonId": 22,
+    "Locations": [
+      {
+        "Id": 22,
+        "Name": "桃花谷"
+      }
+    ],
+    "TaskName": "桃花谷",
+    "RewardId": 73018,
+    "Group": "side",
+    "Souls": 21400,
+    "Experience": 31200,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119300006,
+        "Name": "萍雨饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110019": {
+    "DungeonId": 23,
+    "Locations": [
+      {
+        "Id": 23,
+        "Name": "蝙蝠窟"
+      }
+    ],
+    "TaskName": "蝙蝠窟",
+    "RewardId": 73019,
+    "Group": "side",
+    "Souls": 26800,
+    "Experience": 37300,
+    "Items": [
+      {
+        "Id": 199000170,
+        "Name": "震雷防具",
+        "Count": 1
+      }
+    ]
+  },
+  "110020": {
+    "DungeonId": 24,
+    "Locations": [
+      {
+        "Id": 24,
+        "Name": "七星洞"
+      }
+    ],
+    "TaskName": "七星洞",
+    "RewardId": 73020,
+    "Group": "side",
+    "Souls": 33000,
+    "Experience": 44000,
+    "Items": [
+      {
+        "Id": 199000171,
+        "Name": "震雷武器",
+        "Count": 1
+      }
+    ]
+  },
+  "110021": {
+    "DungeonId": 25,
+    "Locations": [
+      {
+        "Id": 25,
+        "Name": "万妖穴"
+      }
+    ],
+    "TaskName": "万妖穴",
+    "RewardId": 73021,
+    "Group": "side",
+    "Souls": 41000,
+    "Experience": 51600,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119300009,
+        "Name": "震雷饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110022": {
+    "DungeonId": 26,
+    "Locations": [
+      {
+        "Id": 26,
+        "Name": "琉璃宫"
+      }
+    ],
+    "TaskName": "琉璃宫",
+    "RewardId": 73022,
+    "Group": "side",
+    "Souls": 50000,
+    "Experience": 60000,
+    "Items": [
+      {
+        "Id": 199000172,
+        "Name": "朱电防具",
+        "Count": 1
+      }
+    ]
+  },
+  "110023": {
+    "DungeonId": 27,
+    "Locations": [
+      {
+        "Id": 27,
+        "Name": "金玉宫"
+      }
+    ],
+    "TaskName": "金玉宫",
+    "RewardId": 73023,
+    "Group": "side",
+    "Souls": 61000,
+    "Experience": 69200,
+    "Items": [
+      {
+        "Id": 199000173,
+        "Name": "朱电武器",
+        "Count": 1
+      }
+    ]
+  },
+  "110024": {
+    "DungeonId": 28,
+    "Locations": [
+      {
+        "Id": 28,
+        "Name": "浮天台"
+      }
+    ],
+    "TaskName": "浮天台",
+    "RewardId": 73024,
+    "Group": "side",
+    "Souls": 75000,
+    "Experience": 79200,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119400003,
+        "Name": "朱电饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110025": {
+    "DungeonId": 30,
+    "Locations": [
+      {
+        "Id": 30,
+        "Name": "苍梧渊"
+      }
+    ],
+    "TaskName": "苍梧渊",
+    "RewardId": 73025,
+    "Group": "side",
+    "Souls": 91000,
+    "Experience": 90200,
+    "Items": [
+      {
+        "Id": 199000174,
+        "Name": "奢天防具",
+        "Count": 1
+      }
+    ]
+  },
+  "110026": {
+    "DungeonId": 31,
+    "Locations": [
+      {
+        "Id": 31,
+        "Name": "寒山坡"
+      }
+    ],
+    "TaskName": "寒山坡",
+    "RewardId": 73026,
+    "Group": "side",
+    "Souls": 111000,
+    "Experience": 102000,
+    "Items": [
+      {
+        "Id": 199000175,
+        "Name": "奢天武器",
+        "Count": 1
+      }
+    ]
+  },
+  "110027": {
+    "DungeonId": 32,
+    "Locations": [
+      {
+        "Id": 32,
+        "Name": "冻天"
+      }
+    ],
+    "TaskName": "冻天",
+    "RewardId": 73027,
+    "Group": "side",
+    "Souls": 134000,
+    "Experience": 115000,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119400006,
+        "Name": "奢天饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110028": {
+    "DungeonId": 33,
+    "Locations": [
+      {
+        "Id": 33,
+        "Name": "蜃楼城"
+      }
+    ],
+    "TaskName": "蜃楼城",
+    "RewardId": 73028,
+    "Group": "side",
+    "Souls": 161000,
+    "Experience": 128800,
+    "Items": [
+      {
+        "Id": 199000176,
+        "Name": "帝空防具",
+        "Count": 1
+      }
+    ]
+  },
+  "110029": {
+    "DungeonId": 34,
+    "Locations": [
+      {
+        "Id": 34,
+        "Name": "幻境阁"
+      }
+    ],
+    "TaskName": "幻境阁",
+    "RewardId": 73029,
+    "Group": "side",
+    "Souls": 194000,
+    "Experience": 143800,
+    "Items": [
+      {
+        "Id": 199000177,
+        "Name": "帝空武器",
+        "Count": 1
+      }
+    ]
+  },
+  "110030": {
+    "DungeonId": 35,
+    "Locations": [
+      {
+        "Id": 35,
+        "Name": "壶中洞天"
+      }
+    ],
+    "TaskName": "壶中洞天",
+    "RewardId": 73030,
+    "Group": "side",
+    "Souls": 233000,
+    "Experience": 160000,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119400009,
+        "Name": "帝空饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110031": {
+    "DungeonId": 36,
+    "Locations": [
+      {
+        "Id": 36,
+        "Name": "夙夜径"
+      }
+    ],
+    "TaskName": "夙夜径",
+    "RewardId": 73031,
+    "Group": "side",
+    "Souls": 280000,
+    "Experience": 177200,
+    "Items": [
+      {
+        "Id": 199000178,
+        "Name": "烛时防具",
+        "Count": 1
+      }
+    ]
+  },
+  "110032": {
+    "DungeonId": 37,
+    "Locations": [
+      {
+        "Id": 37,
+        "Name": "太虚星河"
+      }
+    ],
+    "TaskName": "太虚星河",
+    "RewardId": 73032,
+    "Group": "side",
+    "Souls": 334000,
+    "Experience": 195400,
+    "Items": [
+      {
+        "Id": 199000179,
+        "Name": "烛时武器",
+        "Count": 1
+      }
+    ]
+  },
+  "110033": {
+    "DungeonId": 38,
+    "Locations": [
+      {
+        "Id": 38,
+        "Name": "钟晷极地"
+      }
+    ],
+    "TaskName": "钟晷极地",
+    "RewardId": 73033,
+    "Group": "side",
+    "Souls": 399000,
+    "Experience": 215000,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119400011,
+        "Name": "烛时饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110034": {
+    "DungeonId": 40,
+    "Locations": [
+      {
+        "Id": 40,
+        "Name": "凌云渡"
+      }
+    ],
+    "TaskName": "凌云渡",
+    "RewardId": 73034,
+    "Group": "side",
+    "Souls": 476000,
+    "Experience": 236000,
+    "Items": [
+      {
+        "Id": 199000194,
+        "Name": "释罗防具",
+        "Count": 1
+      }
+    ]
+  },
+  "110035": {
+    "DungeonId": 41,
+    "Locations": [
+      {
+        "Id": 41,
+        "Name": "蓝毗尼园"
+      }
+    ],
+    "TaskName": "蓝毗尼园",
+    "RewardId": 73035,
+    "Group": "side",
+    "Souls": 567000,
+    "Experience": 258000,
+    "Items": [
+      {
+        "Id": 199000207,
+        "Name": "释罗武器",
+        "Count": 1
+      }
+    ]
+  },
+  "110036": {
+    "DungeonId": 42,
+    "Locations": [
+      {
+        "Id": 42,
+        "Name": "菩提道场"
+      }
+    ],
+    "TaskName": "菩提道场",
+    "RewardId": 73036,
+    "Group": "side",
+    "Souls": 675000,
+    "Experience": 281600,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119400014,
+        "Name": "释罗饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110037": {
+    "DungeonId": 43,
+    "Locations": [
+      {
+        "Id": 43,
+        "Name": "七叶树窟"
+      }
+    ],
+    "TaskName": "七叶树窟",
+    "RewardId": 73037,
+    "Group": "side",
+    "Souls": 802000,
+    "Experience": 306400,
+    "Items": [
+      {
+        "Id": 199000220,
+        "Name": "摩多防具",
+        "Count": 1
+      }
+    ]
+  },
+  "110038": {
+    "DungeonId": 44,
+    "Locations": [
+      {
+        "Id": 44,
+        "Name": "寒暑水"
+      }
+    ],
+    "TaskName": "寒暑水",
+    "RewardId": 73038,
+    "Group": "side",
+    "Souls": 952000,
+    "Experience": 332600,
+    "Items": [
+      {
+        "Id": 199000249,
+        "Name": "摩多武器",
+        "Count": 1
+      }
+    ]
+  },
+  "110039": {
+    "DungeonId": 45,
+    "Locations": [
+      {
+        "Id": 45,
+        "Name": "幕山"
+      }
+    ],
+    "TaskName": "幕山",
+    "RewardId": 73039,
+    "Group": "side",
+    "Souls": 1128000,
+    "Experience": 360200,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119400017,
+        "Name": "摩多饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110043": {
+    "DungeonId": 2112,
+    "Locations": [
+      {
+        "Id": 2112,
+        "Name": "桃花林"
+      }
+    ],
+    "TaskName": "桃花林",
+    "RewardId": 73044,
+    "Group": "side",
+    "Souls": 137522,
+    "Experience": 70402,
+    "Items": [
+      {
+        "Id": 180400004,
+        "Name": "魔猿皮",
+        "Count": 3
+      }
+    ]
+  },
+  "110044": {
+    "DungeonId": 2113,
+    "Locations": [
+      {
+        "Id": 2113,
+        "Name": "雷云台"
+      }
+    ],
+    "TaskName": "雷云台",
+    "RewardId": 73045,
+    "Group": "side",
+    "Souls": 159170,
+    "Experience": 106711,
+    "Items": [
+      {
+        "Id": 180400003,
+        "Name": "魔猿爪",
+        "Count": 3
+      }
+    ]
+  },
+  "110045": {
+    "DungeonId": 2114,
+    "Locations": [
+      {
+        "Id": 2114,
+        "Name": "盘根窟"
+      }
+    ],
+    "TaskName": "盘根窟",
+    "RewardId": 73046,
+    "Group": "side",
+    "Souls": 182402,
+    "Experience": 161744,
+    "Items": [
+      {
+        "Id": 180400002,
+        "Name": "魔猿骨",
+        "Count": 3
+      }
+    ]
+  },
+  "110046": {
+    "DungeonId": 2115,
+    "Locations": [
+      {
+        "Id": 2115,
+        "Name": "流萤森"
+      }
+    ],
+    "TaskName": "流萤森",
+    "RewardId": 73047,
+    "Group": "side",
+    "Souls": 207218,
+    "Experience": 245158,
+    "Items": [
+      {
+        "Id": 180400001,
+        "Name": "魔猿鬃",
+        "Count": 3
+      }
+    ]
+  },
+  "110047": {
+    "DungeonId": 2122,
+    "Locations": [
+      {
+        "Id": 2122,
+        "Name": "炼狱海"
+      }
+    ],
+    "TaskName": "炼狱海",
+    "RewardId": 73048,
+    "Group": "side",
+    "Souls": 226056,
+    "Experience": 267445,
+    "Items": [
+      {
+        "Id": 180500003,
+        "Name": "魔猪爪",
+        "Count": 3
+      }
+    ]
+  },
+  "110049": {
+    "DungeonId": 2123,
+    "Locations": [
+      {
+        "Id": 2123,
+        "Name": "幽野林"
+      }
+    ],
+    "TaskName": "幽野林",
+    "RewardId": 73049,
+    "Group": "side",
+    "Souls": 235464,
+    "Experience": 307214,
+    "Items": [
+      {
+        "Id": 180500001,
+        "Name": "魔猪鬃",
+        "Count": 3
+      }
+    ]
+  },
+  "110052": {
+    "DungeonId": 2124,
+    "Locations": [
+      {
+        "Id": 2124,
+        "Name": "风雪原"
+      }
+    ],
+    "TaskName": "风雪原",
+    "RewardId": 73050,
+    "Group": "side",
+    "Souls": 352897,
+    "Experience": 245064,
+    "Items": [
+      {
+        "Id": 180500004,
+        "Name": "魔猪皮",
+        "Count": 3
+      }
+    ]
+  },
+  "110053": {
+    "DungeonId": 2125,
+    "Locations": [
+      {
+        "Id": 2125,
+        "Name": "碧水潭"
+      }
+    ],
+    "TaskName": "碧水潭",
+    "RewardId": 73051,
+    "Group": "side",
+    "Souls": 405373,
+    "Experience": 254856,
+    "Items": [
+      {
+        "Id": 180500002,
+        "Name": "魔猪骨",
+        "Count": 3
+      }
+    ]
+  },
+  "110057": {
+    "DungeonId": 2142,
+    "Locations": [
+      {
+        "Id": 2142,
+        "Name": "云武台"
+      }
+    ],
+    "TaskName": "云武台",
+    "RewardId": 73058,
+    "Group": "side",
+    "Souls": 465653,
+    "Experience": 264840,
+    "Items": [
+      {
+        "Id": 180600003,
+        "Name": "魔虎爪",
+        "Count": 3
+      }
+    ]
+  },
+  "110058": {
+    "DungeonId": 2143,
+    "Locations": [
+      {
+        "Id": 2143,
+        "Name": "熔心廊"
+      }
+    ],
+    "TaskName": "熔心廊",
+    "RewardId": 73059,
+    "Group": "side",
+    "Souls": 534895,
+    "Experience": 275016,
+    "Items": [
+      {
+        "Id": 180600001,
+        "Name": "魔虎鬃",
+        "Count": 3
+      }
+    ]
+  },
+  "110059": {
+    "DungeonId": 2144,
+    "Locations": [
+      {
+        "Id": 2144,
+        "Name": "咒石岭"
+      }
+    ],
+    "TaskName": "咒石岭",
+    "RewardId": 73060,
+    "Group": "side",
+    "Souls": 614434,
+    "Experience": 285384,
+    "Items": [
+      {
+        "Id": 180600002,
+        "Name": "魔虎骨",
+        "Count": 3
+      }
+    ]
+  },
+  "110062": {
+    "DungeonId": 2145,
+    "Locations": [
+      {
+        "Id": 2145,
+        "Name": "罡风崖"
+      }
+    ],
+    "TaskName": "罡风崖",
+    "RewardId": 73061,
+    "Group": "side",
+    "Souls": 705799,
+    "Experience": 295944,
+    "Items": [
+      {
+        "Id": 180600004,
+        "Name": "魔虎皮",
+        "Count": 3
+      }
+    ]
+  },
+  "110040": {
+    "DungeonId": 47,
+    "Locations": [
+      {
+        "Id": 47,
+        "Name": "孤魂岭"
+      }
+    ],
+    "TaskName": "孤魂岭",
+    "RewardId": 73041,
+    "Group": "side",
+    "Souls": 1560000,
+    "Experience": 650000,
+    "Items": [
+      {
+        "Id": 199000564,
+        "Name": "防具宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "110041": {
+    "DungeonId": 48,
+    "Locations": [
+      {
+        "Id": 48,
+        "Name": "通冥铁索"
+      }
+    ],
+    "TaskName": "通冥铁索",
+    "RewardId": 73042,
+    "Group": "side",
+    "Souls": 1842000,
+    "Experience": 697500,
+    "Items": [
+      {
+        "Id": 199000567,
+        "Name": "武器宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "110042": {
+    "DungeonId": 49,
+    "Locations": [
+      {
+        "Id": 49,
+        "Name": "播冢山巅"
+      }
+    ],
+    "TaskName": "播冢山巅",
+    "RewardId": 73043,
+    "Group": "side",
+    "Souls": 2172000,
+    "Experience": 745000,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119400020,
+        "Name": "无冥饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110048": {
+    "DungeonId": 50,
+    "Locations": [
+      {
+        "Id": 50,
+        "Name": "罗浮山"
+      }
+    ],
+    "TaskName": "罗浮山",
+    "RewardId": 73052,
+    "Group": "side",
+    "Souls": 2562000,
+    "Experience": 797500,
+    "Items": [
+      {
+        "Id": 199000583,
+        "Name": "防具宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "110050": {
+    "DungeonId": 51,
+    "Locations": [
+      {
+        "Id": 51,
+        "Name": "岁暮荒园"
+      }
+    ],
+    "TaskName": "岁暮荒园",
+    "RewardId": 73053,
+    "Group": "side",
+    "Souls": 3012000,
+    "Experience": 850000,
+    "Items": [
+      {
+        "Id": 199000586,
+        "Name": "武器宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "110051": {
+    "DungeonId": 52,
+    "Locations": [
+      {
+        "Id": 52,
+        "Name": "梦影寺"
+      }
+    ],
+    "TaskName": "梦影寺",
+    "RewardId": 73054,
+    "Group": "side",
+    "Souls": 3546000,
+    "Experience": 905000,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119400023,
+        "Name": "间忏饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110054": {
+    "DungeonId": 53,
+    "Locations": [
+      {
+        "Id": 53,
+        "Name": "抱犊山"
+      }
+    ],
+    "TaskName": "抱犊山",
+    "RewardId": 73055,
+    "Group": "side",
+    "Souls": 4170000,
+    "Experience": 962500,
+    "Items": [
+      {
+        "Id": 199000597,
+        "Name": "防具宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "110055": {
+    "DungeonId": 54,
+    "Locations": [
+      {
+        "Id": 54,
+        "Name": "彼岸花海"
+      }
+    ],
+    "TaskName": "彼岸花海",
+    "RewardId": 73056,
+    "Group": "side",
+    "Souls": 4860000,
+    "Experience": 1012500,
+    "Items": [
+      {
+        "Id": 199000598,
+        "Name": "武器宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "110056": {
+    "DungeonId": 55,
+    "Locations": [
+      {
+        "Id": 55,
+        "Name": "往生路"
+      }
+    ],
+    "TaskName": "往生路",
+    "RewardId": 73057,
+    "Group": "side",
+    "Souls": 5520000,
+    "Experience": 1040000,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119400026,
+        "Name": "那刹饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110060": {
+    "DungeonId": 56,
+    "Locations": [
+      {
+        "Id": 56,
+        "Name": "罗酆谷"
+      }
+    ],
+    "TaskName": "罗酆谷",
+    "RewardId": 73062,
+    "Group": "side",
+    "Souls": 6264000,
+    "Experience": 1065000,
+    "Items": [
+      {
+        "Id": 199000603,
+        "Name": "防具宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "110061": {
+    "DungeonId": 57,
+    "Locations": [
+      {
+        "Id": 57,
+        "Name": "九泉"
+      }
+    ],
+    "TaskName": "九泉",
+    "RewardId": 73063,
+    "Group": "side",
+    "Souls": 7134000,
+    "Experience": 1095000,
+    "Items": [
+      {
+        "Id": 199000604,
+        "Name": "武器宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "110063": {
+    "DungeonId": 58,
+    "Locations": [
+      {
+        "Id": 58,
+        "Name": "业火莲台"
+      }
+    ],
+    "TaskName": "业火莲台",
+    "RewardId": 73064,
+    "Group": "side",
+    "Souls": 8196000,
+    "Experience": 1132500,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119400029,
+        "Name": "洛湮饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110064": {
+    "DungeonId": 59,
+    "Locations": [
+      {
+        "Id": 59,
+        "Name": "桃止山"
+      }
+    ],
+    "TaskName": "桃止山",
+    "RewardId": 73065,
+    "Group": "side",
+    "Souls": 9414000,
+    "Experience": 1172500,
+    "Items": [
+      {
+        "Id": 199000617,
+        "Name": "防具宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "110065": {
+    "DungeonId": 60,
+    "Locations": [
+      {
+        "Id": 60,
+        "Name": "幽都鬼城"
+      }
+    ],
+    "TaskName": "幽都鬼城",
+    "RewardId": 73066,
+    "Group": "side",
+    "Souls": 10818000,
+    "Experience": 1212500,
+    "Items": [
+      {
+        "Id": 199000618,
+        "Name": "武器宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "110066": {
+    "DungeonId": 61,
+    "Locations": [
+      {
+        "Id": 61,
+        "Name": "万世冥阁"
+      }
+    ],
+    "TaskName": "万世冥阁",
+    "RewardId": 73067,
+    "Group": "side",
+    "Souls": 12426000,
+    "Experience": 1255000,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119400032,
+        "Name": "伽岚饰品制作书",
+        "Count": 1
+      }
+    ]
+  },
+  "110067": {
+    "DungeonId": 62,
+    "Locations": [
+      {
+        "Id": 62,
+        "Name": "血河池"
+      }
+    ],
+    "TaskName": "血河池",
+    "RewardId": 73068,
+    "Group": "side",
+    "Souls": 13320000,
+    "Experience": 1020000,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 185300002,
+        "Name": "暗影血核",
+        "Count": 5
+      }
+    ]
+  },
+  "110068": {
+    "DungeonId": 63,
+    "Locations": [
+      {
+        "Id": 63,
+        "Name": "天禄金山"
+      }
+    ],
+    "TaskName": "天禄金山",
+    "RewardId": 73069,
+    "Group": "side",
+    "Souls": 15300000,
+    "Experience": 1317500,
+    "Items": [
+      {
+        "Id": 199000633,
+        "Name": "防具宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "110069": {
+    "DungeonId": 64,
+    "Locations": [
+      {
+        "Id": 64,
+        "Name": "伏龙宝树"
+      }
+    ],
+    "TaskName": "伏龙宝树",
+    "RewardId": 73070,
+    "Group": "side",
+    "Souls": 17574000,
+    "Experience": 1360000,
+    "Items": [
+      {
+        "Id": 199000634,
+        "Name": "武器宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "110070": {
+    "DungeonId": 65,
+    "Locations": [
+      {
+        "Id": 65,
+        "Name": "金蟾宝宫"
+      }
+    ],
+    "TaskName": "金蟾宝宫",
+    "RewardId": 73071,
+    "Group": "side",
+    "Souls": 20190000,
+    "Experience": 1402500,
+    "Items": [
+      {
+        "Id": 106200003,
+        "Name": "3级强化石",
+        "Count": 1
+      },
+      {
+        "Id": 119400036,
+        "Name": "贪妄饰品制作书",
+        "Count": 1
+      }
+    ]
+  }
+}

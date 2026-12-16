@@ -1,0 +1,90 @@
+[
+  {
+    "controlId": 369433209,
+    "mapId": 2008,
+    "name": "蟾之地狱",
+    "bossNotices": 5,
+    "requiresPrevious": 2007,
+    "quotaId": 2007,
+    "quotaLimit": 5,
+    "quotaPool": "quota:2007",
+    "ownQuotaLimit": 0,
+    "specialReward": true,
+    "omitCompleted": true
+  },
+  {
+    "controlId": 369433210,
+    "mapId": 2009,
+    "name": "蛛之地狱",
+    "bossNotices": 5,
+    "requiresPrevious": 2007,
+    "quotaId": 2007,
+    "quotaLimit": 5,
+    "quotaPool": "quota:2007",
+    "ownQuotaLimit": 0,
+    "specialReward": true,
+    "omitCompleted": true
+  },
+  {
+    "controlId": 369433211,
+    "mapId": 2010,
+    "name": "蝎之地狱",
+    "bossNotices": 5,
+    "requiresPrevious": 2007,
+    "quotaId": 2007,
+    "quotaLimit": 5,
+    "quotaPool": "quota:2007",
+    "ownQuotaLimit": 0,
+    "specialReward": true,
+    "omitCompleted": true
+  },
+  {
+    "controlId": 369433212,
+    "mapId": 2011,
+    "name": "蚣之地狱",
+    "bossNotices": 5,
+    "requiresPrevious": 2007,
+    "quotaId": 2007,
+    "quotaLimit": 5,
+    "quotaPool": "quota:2007",
+    "ownQuotaLimit": 0,
+    "specialReward": true,
+    "omitCompleted": true
+  },
+  {
+    "controlId": 369433213,
+    "mapId": 2012,
+    "name": "蛇之地狱",
+    "bossNotices": 5,
+    "requiresPrevious": 2007,
+    "quotaId": 2007,
+    "quotaLimit": 5,
+    "quotaPool": "quota:2007",
+    "ownQuotaLimit": 0,
+    "specialReward": true,
+    "omitCompleted": true
+  },
+  {
+    "controlId": 369433306,
+    "mapId": 2023,
+    "name": "转轮地域+转轮王",
+    "bossNotices": 0,
+    "requiresPrevious": 2007,
+    "quotaId": 2007,
+    "quotaLimit": 5,
+    "quotaPool": "quota:2007",
+    "ownQuotaLimit": 1,
+    "specialReward": true,
+    "omitCompleted": true
+  },
+  {
+    "controlId": 0,
+    "mapId": 2007,
+    "name": "螺旋地狱前置关",
+    "bossNotices": 0,
+    "quotaId": 2007,
+    "quotaLimit": 5,
+    "quotaPool": "quota:2007",
+    "internalPreparation": true
+  }
+]

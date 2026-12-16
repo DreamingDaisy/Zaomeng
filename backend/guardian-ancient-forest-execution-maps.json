@@ -1,0 +1,173 @@
+[
+  {
+    "mapId": 2034,
+    "name": "须弥山",
+    "bossNotices": 11,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2034",
+    "quotaId": 2034
+  },
+  {
+    "mapId": 2054,
+    "name": "须弥山",
+    "bossNotices": 11,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2054",
+    "quotaId": 2054
+  },
+  {
+    "mapId": 2067,
+    "name": "须弥山",
+    "bossNotices": 7,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2067",
+    "quotaId": 2067
+  },
+  {
+    "mapId": 2080,
+    "name": "三才祖巫",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2126,
+    "name": "须弥山",
+    "bossNotices": 5,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2146,
+    "name": "凤凰祭坛·鸿鹄",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+    "quotaId": 2146
+  },
+  {
+    "mapId": 2160,
+    "name": "凤凰祭坛·紫凤",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+    "quotaId": 2160
+  },
+  {
+    "mapId": 2147,
+    "name": "蛟龙祭坛·赢鱼",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+    "quotaId": 2147
+  },
+  {
+    "mapId": 2162,
+    "name": "蛟龙祭坛·虺蛇",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+    "quotaId": 2162
+  },
+  {
+    "mapId": 2155,
+    "name": "麒麟祭坛·当康",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+    "quotaId": 2155
+  },
+  {
+    "mapId": 2163,
+    "name": "麒麟祭坛·驺吾",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+    "quotaId": 2163
+  },
+  {
+    "mapId": 2158,
+    "name": "白泽祭坛·巫咸",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+    "quotaId": 2158
+  },
+  {
+    "mapId": 2167,
+    "name": "白泽祭坛·仓颉",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+    "quotaId": 2167
+  },
+  {
+    "mapId": 2150,
+    "name": "灵龟祭坛",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+    "quotaId": 2150
+  },
+  {
+    "mapId": 2168,
+    "name": "灵龟祭坛-龙龟",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+    "quotaId": 2168
+  },
+  {
+    "mapId": 2024,
+    "name": "森林水底",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2036,
+    "name": "赤鲤巢穴",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2037,
+    "name": "黄尝巢穴",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2038,
+    "name": "白鳝巢穴",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2043,
+    "name": "乌鲳巢穴",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2025,
+    "name": "水底棋室",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2049,
+    "name": "森林火洞",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  }
+]

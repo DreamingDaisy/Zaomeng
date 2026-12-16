@@ -1,0 +1,44 @@
+﻿{
+  "date": "2026-10-27",
+  "offlineTestsPassed": 22,
+  "publicCredentialFreeProbe": {
+    "pinMatched": true,
+    "handshakeAccepted": true,
+    "routeCount": 0,
+    "clientSchemaCount": 26,
+    "serverSchemaCount": 76,
+    "error": null,
+    "uidSent": false,
+    "tokenSent": false,
+    "gameRpcSent": false
+  },
+  "realAccountLoginVerified": true,
+  "realSaveSelectionVerified": true,
+  "routingCompatibilityFix": {
+    "usesRealAccount": false,
+    "tokenSent": false,
+    "syntheticUid": 1,
+    "stage": "complete-without-auth",
+    "gateHandshake": true,
+    "gateResponseCode": 200,
+    "connectorHandshake": true,
+    "connectorClientSchemas": {
+      "scene.playerHandler.enterScene": false,
+      "connector.entryHandler.auth": false,
+      "connector.entryHandler.entry": false,
+      "gate.gateHandler.queryEntry": true
+    },
+    "connectorServerSchemas": {
+      "scene.playerHandler.enterScene": true,
+      "connector.entryHandler.auth": true,
+      "connector.entryHandler.entry": false,
+      "gate.gateHandler.queryEntry": true
+    },
+    "realGameAuthorizationSent": false
+  },
+  "realSaveCount": 4,
+  "userPerformedOfficialLoginAndSelection": true,
+  "sceneIdentityConfirmed": true,
+  "packagedRuntimeStrictSslContextVerified": true,
+  "packagedRuntimeRoutingAndConnectorHandshakeVerified": true
+}

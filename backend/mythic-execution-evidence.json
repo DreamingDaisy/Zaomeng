@@ -1,0 +1,426 @@
+{
+  "revision": "0.14",
+  "rdataSha256": "801d65edf859e2945db14d4cce91276fcb14bf6d462f49bcc5e0065b980b3a9d",
+  "entries": [
+    {
+      "controlId": 370391366,
+      "name": "镜域 · 逆星台[神域石]",
+      "region": "镜域",
+      "mapId": 90001,
+      "phases": [
+        90001
+      ],
+      "staminaCost": 0,
+      "sourceFunction": "0x486933",
+      "sourceCall": "0x486a0b",
+      "sourceWrapper": "0x43cb6e",
+      "quotaId": 90001,
+      "quotaLimit": 10,
+      "quotaPool": "quota:90001,90002,90003,90004,90005,90006,90007,90008,90009,90010,90011,90012",
+      "quotaPeriod": "weekly"
+    },
+    {
+      "controlId": 370391385,
+      "name": "镜域 · 厄夜地宫[神域石]",
+      "region": "镜域",
+      "mapId": 90008,
+      "phases": [
+        90008
+      ],
+      "staminaCost": 0,
+      "sourceFunction": "0x4f22db",
+      "sourceCall": "0x4f23b3",
+      "sourceWrapper": "0x43cb6e",
+      "quotaId": 90008,
+      "quotaLimit": 10,
+      "quotaPool": "quota:90001,90002,90003,90004,90005,90006,90007,90008,90009,90010,90011,90012",
+      "quotaPeriod": "weekly"
+    },
+    {
+      "controlId": 370391365,
+      "name": "镜域 · 云水镜[高级神域石]",
+      "region": "镜域",
+      "mapId": 90012,
+      "phases": [
+        90012
+      ],
+      "staminaCost": 0,
+      "sourceFunction": "0x446bf5",
+      "sourceCall": "0x446ccd",
+      "sourceWrapper": "0x43cb6e",
+      "quotaId": 90012,
+      "quotaLimit": 10,
+      "quotaPool": "quota:90001,90002,90003,90004,90005,90006,90007,90008,90009,90010,90011,90012",
+      "quotaPeriod": "weekly"
+    },
+    {
+      "controlId": 369431322,
+      "name": "九佑 · 逆星台[魂珏]",
+      "region": "九佑",
+      "mapId": 9001,
+      "phases": [
+        9001
+      ],
+      "staminaCost": 120,
+      "sourceFunction": "0x4c2172",
+      "sourceCall": "0x4c224a",
+      "sourceWrapper": "0x43cb6e"
+    },
+    {
+      "controlId": 369431321,
+      "name": "九佑 · 碧落海[魂锥+魂环]",
+      "region": "九佑",
+      "mapId": 9002,
+      "phases": [
+        9002,
+        9003
+      ],
+      "staminaCost": 120,
+      "sourceFunction": "0x47cdf3",
+      "sourceCall": "0x47cece",
+      "sourceWrapper": "0x4258d5"
+    },
+    {
+      "controlId": 369431320,
+      "name": "九佑 · 浩瀚舍沙[魂铃]",
+      "region": "九佑",
+      "mapId": 9004,
+      "phases": [
+        9004
+      ],
+      "staminaCost": 120,
+      "sourceFunction": "0x488c1f",
+      "sourceCall": "0x488cf7",
+      "sourceWrapper": "0x43cb6e"
+    },
+    {
+      "controlId": 369431326,
+      "name": "湮灭 · 曼陀罗崖[魂珏]",
+      "region": "湮灭",
+      "mapId": 9005,
+      "phases": [
+        9005,
+        9006
+      ],
+      "staminaCost": 120,
+      "sourceFunction": "0x48e53f",
+      "sourceCall": "0x48e61a",
+      "sourceWrapper": "0x4258d5"
+    },
+    {
+      "controlId": 369431325,
+      "name": "湮灭 · 无极深渊[魂锥+魂环]",
+      "region": "湮灭",
+      "mapId": 9007,
+      "phases": [
+        9007,
+        9008
+      ],
+      "staminaCost": 120,
+      "sourceFunction": "0x494ad1",
+      "sourceCall": "0x494bac",
+      "sourceWrapper": "0x4258d5"
+    },
+    {
+      "controlId": 369431324,
+      "name": "湮灭 · 厄夜地宫[魂铃]",
+      "region": "湮灭",
+      "mapId": 9009,
+      "phases": [
+        9009,
+        9011
+      ],
+      "staminaCost": 120,
+      "sourceFunction": "0x4b8fc6",
+      "sourceCall": "0x4b90a1",
+      "sourceWrapper": "0x4258d5"
+    },
+    {
+      "controlId": 369431332,
+      "name": "永生 · 神域金木[魂珏]",
+      "region": "永生",
+      "mapId": 9012,
+      "phases": [
+        9012,
+        9013
+      ],
+      "staminaCost": 120,
+      "sourceFunction": "0x494be5",
+      "sourceCall": "0x494cc0",
+      "sourceWrapper": "0x4258d5"
+    },
+    {
+      "controlId": 369431331,
+      "name": "永生 · 永生泉[魂锥]",
+      "region": "永生",
+      "mapId": 9014,
+      "phases": [
+        9014,
+        9015
+      ],
+      "staminaCost": 120,
+      "sourceFunction": "0x488fb1",
+      "sourceCall": "0x48908c",
+      "sourceWrapper": "0x4258d5"
+    },
+    {
+      "controlId": 369431328,
+      "name": "永生 · 永生泉[魂环]",
+      "region": "永生",
+      "mapId": 9014,
+      "phases": [
+        9014,
+        9016
+      ],
+      "staminaCost": 120,
+      "sourceFunction": "0x4d526a",
+      "sourceCall": "0x4d5345",
+      "sourceWrapper": "0x4258d5"
+    },
+    {
+      "controlId": 369431330,
+      "name": "永生 · 云水镜[魂铃]",
+      "region": "永生",
+      "mapId": 9017,
+      "phases": [
+        9017,
+        9018
+      ],
+      "staminaCost": 120,
+      "sourceFunction": "0x48681f",
+      "sourceCall": "0x4868fa",
+      "sourceWrapper": "0x4258d5"
+    }
+  ],
+  "mapNotices": [
+    {
+      "mapId": 90001,
+      "noticeSources": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 199,
+          "sha256": "24ef6e61d50e819a8a63b5f1f3bf1b0483ebb420bfefa83c21a5e09bd828175c"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 90008,
+      "noticeSources": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 189,
+          "sha256": "93b065670f5c2d0119d7e4aa6d77067839326a3aa9ca2fcccd776b7371e88322"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 90012,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 832,
+          "sha256": "a5d5e32dd8f038607e31f200eaa28f6424a5c3b08c40cd7c0e6117303539ae38"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9001,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 2152,
+          "sha256": "1ac1bf6e052c28d8a0be794643605dfebafceb318aa36809dfab6dee535cdb9d"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9002,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 2818,
+          "sha256": "901f9c6a8e72d0434adbc35c836d37525c6f208238bb61b3d72e746f386fe2de"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9003,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 2818,
+          "sha256": "901f9c6a8e72d0434adbc35c836d37525c6f208238bb61b3d72e746f386fe2de"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9004,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 2241,
+          "sha256": "f47885165660292dcbfeedb534b6bb3a84fa4ec1e944aa1b4fe7e2cf64091c15"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9005,
+      "noticeSources": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 2804,
+          "sha256": "5e71ced9b63b7da6f252046d7e2d4c9bbe83c17dfa59fd8f568c205751c6b335"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9006,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 2804,
+          "sha256": "5e71ced9b63b7da6f252046d7e2d4c9bbe83c17dfa59fd8f568c205751c6b335"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9007,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 3056,
+          "sha256": "734fe00b79cc1895f4b98a53e00b26b495445656df457c5488b404e8d9487735"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9008,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 3056,
+          "sha256": "734fe00b79cc1895f4b98a53e00b26b495445656df457c5488b404e8d9487735"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9009,
+      "noticeSources": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 3021,
+          "sha256": "7a11518a0173d63b9674ecf52b0523e4f4e3fe982fac750443aab2fc2993c429"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9011,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 3021,
+          "sha256": "7a11518a0173d63b9674ecf52b0523e4f4e3fe982fac750443aab2fc2993c429"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9012,
+      "noticeSources": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 2680,
+          "sha256": "dcf69bc0fda0d0d07cbd74c870f71c105dc209dd4f1fb8972389f037f87d3648"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9013,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 2680,
+          "sha256": "dcf69bc0fda0d0d07cbd74c870f71c105dc209dd4f1fb8972389f037f87d3648"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9014,
+      "noticeSources": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 2496,
+          "sha256": "abaa9639b13a5b36500b69a2ff8897a9d893b802077e35e2cb70fdc93aa1d4ba"
+        },
+        {
+          "bossNotices": 0,
+          "constantBytes": 2574,
+          "sha256": "4bfd0ece1f552b8a007ee14f08c6a6693ec3d6f2d0b8832051b6cc0a0625993f"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9015,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 2496,
+          "sha256": "abaa9639b13a5b36500b69a2ff8897a9d893b802077e35e2cb70fdc93aa1d4ba"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9016,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 2574,
+          "sha256": "4bfd0ece1f552b8a007ee14f08c6a6693ec3d6f2d0b8832051b6cc0a0625993f"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9017,
+      "noticeSources": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 3001,
+          "sha256": "b23033131fa0ac1bafe14aebc6a4be32aeee1b2d41d8ac2f82f6389171f784b5"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 9018,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 3001,
+          "sha256": "b23033131fa0ac1bafe14aebc6a4be32aeee1b2d41d8ac2f82f6389171f784b5"
+        }
+      ],
+      "zeroInitializedIfMissing": false
+    }
+  ],
+  "mirrorCounter": "Public ABC methods3352 assigns copyHistory.num to dailyCount. Method1249 sums shareDungeonID counts and selects dailyCountMax when positive, otherwise weekCountMax. Method1162 additionally checks existing IDs90001..90020; this config contains90001..90012. They share10 weekly, not10 for each entrance.",
+  "continuations": "Original explicit pairs, including9009->9011 (not9010) and separate9014->9015/9016 selections. No arbitrary nextId=2 map entry.",
+  "specialProtocol": "All audited maps use existing generic worker; no matching specialized completed-removal or extra-reward branch in42f684. costGem remains0.",
+  "liveVerified": false
+}

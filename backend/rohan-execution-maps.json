@@ -1,0 +1,272 @@
+[
+  {
+    "controlId": 369432858,
+    "mapId": 6002,
+    "name": "坐鹿罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432859,
+    "mapId": 6003,
+    "name": "欢喜罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432861,
+    "mapId": 6004,
+    "name": "举钵罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432860,
+    "mapId": 6005,
+    "name": "托塔罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432862,
+    "mapId": 6006,
+    "name": "静坐罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432863,
+    "mapId": 6007,
+    "name": "过江罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432864,
+    "mapId": 6008,
+    "name": "布袋罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432865,
+    "mapId": 6009,
+    "name": "骑象罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432866,
+    "mapId": 6010,
+    "name": "芭蕉罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432867,
+    "mapId": 6011,
+    "name": "看门罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432868,
+    "mapId": 6012,
+    "name": "降龙罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432869,
+    "mapId": 6013,
+    "name": "伏虎罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432870,
+    "mapId": 6014,
+    "name": "探手罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432871,
+    "mapId": 6015,
+    "name": "长眉罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432872,
+    "mapId": 6016,
+    "name": "沉思罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432873,
+    "mapId": 6017,
+    "name": "笑狮罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432874,
+    "mapId": 6018,
+    "name": "挖耳罗汉",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432875,
+    "mapId": 6102,
+    "name": "坐鹿罗汉2阶",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432876,
+    "mapId": 6103,
+    "name": "欢喜罗汉2阶",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432879,
+    "mapId": 6104,
+    "name": "举钵罗汉2阶",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432880,
+    "mapId": 6105,
+    "name": "托塔罗汉2阶",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432881,
+    "mapId": 6106,
+    "name": "静坐罗汉2阶",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432882,
+    "mapId": 6107,
+    "name": "过江罗汉2阶",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432883,
+    "mapId": 6108,
+    "name": "布袋罗汉2阶",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432884,
+    "mapId": 6111,
+    "name": "看门罗汉2阶",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432885,
+    "mapId": 6113,
+    "name": "伏虎罗汉2阶",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  },
+  {
+    "controlId": 369432886,
+    "mapId": 6213,
+    "name": "伏虎罗汉3阶",
+    "bossNotices": 1,
+    "preEntryId": 6001,
+    "quotaId": 6001,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6001"
+  }
+]

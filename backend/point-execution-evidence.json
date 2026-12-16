@@ -1,0 +1,736 @@
+{
+  "revision": "0.19",
+  "source": "Original EXE 42f684:42fb58..42fbbe checkbox->costGem=1,42fbca..42fc24 free-only quota;4258d5:425c80..425d10 also maps checkbox. Public client GameOverMediator29622 and AgainFightCmd35979/35983 gate challengeAgainByTicket=1 and use Dungeon.ticket as fixed per-repeat YB. CreateBattleCmd25565:0929..093c sends costGem=1 only type=-1;onC25570:00a4..00ca reads top-level gem including zero as resulting wallet.",
+  "rules": [
+    {
+      "mapId": 1014,
+      "quotaId": 1014,
+      "poolId": "quota:1014",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "圣诞跑酷"
+    },
+    {
+      "mapId": 2007,
+      "quotaId": 2007,
+      "poolId": "quota:2007",
+      "limit": 5,
+      "period": "daily",
+      "cost": 200,
+      "name": "螺旋地狱"
+    },
+    {
+      "mapId": 2033,
+      "quotaId": 2033,
+      "poolId": "quota:2033",
+      "limit": 2,
+      "period": "daily",
+      "cost": 100,
+      "name": "广寒宫"
+    },
+    {
+      "mapId": 2035,
+      "quotaId": 2035,
+      "poolId": "quota:2035",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "万圣节"
+    },
+    {
+      "mapId": 2052,
+      "quotaId": 2052,
+      "poolId": "quota:2052",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "打田鼠"
+    },
+    {
+      "mapId": 2057,
+      "quotaId": 2057,
+      "poolId": "quota:2057",
+      "limit": 2,
+      "period": "daily",
+      "cost": 100,
+      "name": "广寒宫"
+    },
+    {
+      "mapId": 2068,
+      "quotaId": 2068,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "两只老虎"
+    },
+    {
+      "mapId": 2069,
+      "quotaId": 2069,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "天河双鱼"
+    },
+    {
+      "mapId": 2070,
+      "quotaId": 2070,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "千年守望"
+    },
+    {
+      "mapId": 2071,
+      "quotaId": 2071,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "水火不容"
+    },
+    {
+      "mapId": 2072,
+      "quotaId": 2072,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "兄妹齐心"
+    },
+    {
+      "mapId": 2073,
+      "quotaId": 2073,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "九死一生"
+    },
+    {
+      "mapId": 2074,
+      "quotaId": 2074,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "阴魂不散"
+    },
+    {
+      "mapId": 2075,
+      "quotaId": 2075,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "怒目邪猴"
+    },
+    {
+      "mapId": 2076,
+      "quotaId": 2076,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "手足情深"
+    },
+    {
+      "mapId": 2077,
+      "quotaId": 2077,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "妖僧父子"
+    },
+    {
+      "mapId": 2078,
+      "quotaId": 2078,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "坠道仙童"
+    },
+    {
+      "mapId": 2079,
+      "quotaId": 2079,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "千丝百眼"
+    },
+    {
+      "mapId": 2083,
+      "quotaId": 2083,
+      "poolId": "quota:2083,2084",
+      "limit": 3,
+      "period": "daily",
+      "cost": 100,
+      "name": "造梦花园"
+    },
+    {
+      "mapId": 2084,
+      "quotaId": 2084,
+      "poolId": "quota:2083,2084",
+      "limit": 3,
+      "period": "daily",
+      "cost": 100,
+      "name": "造梦花园"
+    },
+    {
+      "mapId": 2085,
+      "quotaId": 2085,
+      "poolId": "quota:2061,2062,2085",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "年兽"
+    },
+    {
+      "mapId": 2087,
+      "quotaId": 2087,
+      "poolId": "quota:2086,2087",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "造梦玄女"
+    },
+    {
+      "mapId": 2089,
+      "quotaId": 2089,
+      "poolId": "quota:2053,2089",
+      "limit": 3,
+      "period": "daily",
+      "cost": 100,
+      "name": "GM威廉"
+    },
+    {
+      "mapId": 2090,
+      "quotaId": 2090,
+      "poolId": "quota:2063,2090",
+      "limit": 3,
+      "period": "daily",
+      "cost": 100,
+      "name": "GM威廉"
+    },
+    {
+      "mapId": 2092,
+      "quotaId": 2092,
+      "poolId": "quota:2091,2092",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "金甲战猿"
+    },
+    {
+      "mapId": 2112,
+      "quotaId": 2112,
+      "poolId": "quota:2112,2113,2114,2115",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "桃花林"
+    },
+    {
+      "mapId": 2113,
+      "quotaId": 2113,
+      "poolId": "quota:2112,2113,2114,2115",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "雷云台"
+    },
+    {
+      "mapId": 2114,
+      "quotaId": 2114,
+      "poolId": "quota:2112,2113,2114,2115",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "盘根窟"
+    },
+    {
+      "mapId": 2115,
+      "quotaId": 2115,
+      "poolId": "quota:2112,2113,2114,2115",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "流萤森"
+    },
+    {
+      "mapId": 2116,
+      "quotaId": 2116,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "千年守望"
+    },
+    {
+      "mapId": 2117,
+      "quotaId": 2117,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "九死一生"
+    },
+    {
+      "mapId": 2118,
+      "quotaId": 2118,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "手足情深"
+    },
+    {
+      "mapId": 2119,
+      "quotaId": 2119,
+      "poolId": "quota:2068,2069,2070,2071,2072,2073,2074,2075,2076,2077,2078,2079,2116,2117,2118,2119",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "千丝百眼"
+    },
+    {
+      "mapId": 2121,
+      "quotaId": 2121,
+      "poolId": "quota:2064,2065,2066,2121",
+      "limit": 1,
+      "period": "daily",
+      "cost": 200,
+      "name": "地狱锁云阁"
+    },
+    {
+      "mapId": 2122,
+      "quotaId": 2122,
+      "poolId": "quota:2122,2123,2124,2125",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "炼狱海"
+    },
+    {
+      "mapId": 2123,
+      "quotaId": 2123,
+      "poolId": "quota:2122,2123,2124,2125",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "幽野林"
+    },
+    {
+      "mapId": 2124,
+      "quotaId": 2124,
+      "poolId": "quota:2122,2123,2124,2125",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "风雪原"
+    },
+    {
+      "mapId": 2125,
+      "quotaId": 2125,
+      "poolId": "quota:2122,2123,2124,2125",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "碧水潭"
+    },
+    {
+      "mapId": 2128,
+      "quotaId": 2128,
+      "poolId": "quota:2128,2129,2130,2131",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "丰草层"
+    },
+    {
+      "mapId": 2129,
+      "quotaId": 2129,
+      "poolId": "quota:2128,2129,2130,2131",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "繁花层"
+    },
+    {
+      "mapId": 2130,
+      "quotaId": 2130,
+      "poolId": "quota:2128,2129,2130,2131",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "河谷层"
+    },
+    {
+      "mapId": 2131,
+      "quotaId": 2131,
+      "poolId": "quota:2128,2129,2130,2131",
+      "limit": 3,
+      "period": "daily",
+      "cost": 200,
+      "name": "云顶层"
+    },
+    {
+      "mapId": 2135,
+      "quotaId": 2135,
+      "poolId": "quota:2135",
+      "limit": 2,
+      "period": "daily",
+      "cost": 100,
+      "name": "地藏之愿"
+    },
+    {
+      "mapId": 2136,
+      "quotaId": 2136,
+      "poolId": "quota:2136",
+      "limit": 2,
+      "period": "daily",
+      "cost": 100,
+      "name": "夏日冲浪"
+    },
+    {
+      "mapId": 2139,
+      "quotaId": 2139,
+      "poolId": "quota:2138,2139",
+      "limit": 1,
+      "period": "daily",
+      "cost": 150,
+      "name": "仙境危机"
+    },
+    {
+      "mapId": 2140,
+      "quotaId": 2140,
+      "poolId": "quota:2140,2141,2174,2175",
+      "limit": 1,
+      "period": "daily",
+      "cost": 200,
+      "name": "突发事件"
+    },
+    {
+      "mapId": 2141,
+      "quotaId": 2141,
+      "poolId": "quota:2140,2141,2174,2175",
+      "limit": 1,
+      "period": "daily",
+      "cost": 200,
+      "name": "突发事件"
+    },
+    {
+      "mapId": 2142,
+      "quotaId": 2142,
+      "poolId": "quota:2142,2143,2144,2145",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "云武台"
+    },
+    {
+      "mapId": 2143,
+      "quotaId": 2143,
+      "poolId": "quota:2142,2143,2144,2145",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "熔心廊"
+    },
+    {
+      "mapId": 2144,
+      "quotaId": 2144,
+      "poolId": "quota:2142,2143,2144,2145",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "咒石岭"
+    },
+    {
+      "mapId": 2145,
+      "quotaId": 2145,
+      "poolId": "quota:2142,2143,2144,2145",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "罡风崖"
+    },
+    {
+      "mapId": 2146,
+      "quotaId": 2146,
+      "poolId": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "凤凰祭坛·鸿鹄"
+    },
+    {
+      "mapId": 2147,
+      "quotaId": 2147,
+      "poolId": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "蛟龙祭坛·赢鱼"
+    },
+    {
+      "mapId": 2150,
+      "quotaId": 2150,
+      "poolId": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "灵龟祭坛"
+    },
+    {
+      "mapId": 2152,
+      "quotaId": 2152,
+      "poolId": "quota:2151,2152,2153",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "谷仓鼠患"
+    },
+    {
+      "mapId": 2155,
+      "quotaId": 2155,
+      "poolId": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "麒麟祭坛·当康"
+    },
+    {
+      "mapId": 2156,
+      "quotaId": 2156,
+      "poolId": "quota:2156,2157",
+      "limit": 1,
+      "period": "daily",
+      "cost": 200,
+      "name": "蛛洞伏妖"
+    },
+    {
+      "mapId": 2157,
+      "quotaId": 2157,
+      "poolId": "quota:2156,2157",
+      "limit": 1,
+      "period": "daily",
+      "cost": 200,
+      "name": "蛛洞伏妖"
+    },
+    {
+      "mapId": 2158,
+      "quotaId": 2158,
+      "poolId": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "白泽祭坛·巫咸"
+    },
+    {
+      "mapId": 2160,
+      "quotaId": 2160,
+      "poolId": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "凤凰祭坛·紫凤"
+    },
+    {
+      "mapId": 2161,
+      "quotaId": 2161,
+      "poolId": "quota:2161",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "玉兔逐月"
+    },
+    {
+      "mapId": 2162,
+      "quotaId": 2162,
+      "poolId": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "蛟龙祭坛·虺蛇"
+    },
+    {
+      "mapId": 2163,
+      "quotaId": 2163,
+      "poolId": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "麒麟祭坛·驺吾"
+    },
+    {
+      "mapId": 2164,
+      "quotaId": 2164,
+      "poolId": "quota:2164,2165",
+      "limit": 1,
+      "period": "daily",
+      "cost": 200,
+      "name": "千年蟹精"
+    },
+    {
+      "mapId": 2165,
+      "quotaId": 2165,
+      "poolId": "quota:2164,2165",
+      "limit": 1,
+      "period": "daily",
+      "cost": 200,
+      "name": "千年蟹精"
+    },
+    {
+      "mapId": 2166,
+      "quotaId": 2166,
+      "poolId": "quota:2166",
+      "limit": 1,
+      "period": "daily",
+      "cost": 300,
+      "name": "福果来"
+    },
+    {
+      "mapId": 2167,
+      "quotaId": 2167,
+      "poolId": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "白泽祭坛·仓颉"
+    },
+    {
+      "mapId": 2168,
+      "quotaId": 2168,
+      "poolId": "quota:2146,2147,2150,2155,2158,2160,2162,2163,2167,2168",
+      "limit": 2,
+      "period": "daily",
+      "cost": 200,
+      "name": "灵龟祭坛-龙龟"
+    },
+    {
+      "mapId": 2174,
+      "quotaId": 2174,
+      "poolId": "quota:2140,2141,2174,2175",
+      "limit": 1,
+      "period": "daily",
+      "cost": 200,
+      "name": "突发事件"
+    },
+    {
+      "mapId": 2175,
+      "quotaId": 2175,
+      "poolId": "quota:2140,2141,2174,2175",
+      "limit": 1,
+      "period": "daily",
+      "cost": 200,
+      "name": "突发事件"
+    },
+    {
+      "mapId": 6021,
+      "quotaId": 6021,
+      "poolId": "quota:6021,6022,6023,6024,6025",
+      "limit": 3,
+      "period": "daily",
+      "cost": 100,
+      "name": "宝珠地藏"
+    },
+    {
+      "mapId": 6022,
+      "quotaId": 6022,
+      "poolId": "quota:6021,6022,6023,6024,6025",
+      "limit": 3,
+      "period": "daily",
+      "cost": 100,
+      "name": "宝印地藏"
+    },
+    {
+      "mapId": 6023,
+      "quotaId": 6023,
+      "poolId": "quota:6021,6022,6023,6024,6025",
+      "limit": 3,
+      "period": "daily",
+      "cost": 100,
+      "name": "日光地藏"
+    },
+    {
+      "mapId": 6024,
+      "quotaId": 6024,
+      "poolId": "quota:6021,6022,6023,6024,6025",
+      "limit": 3,
+      "period": "daily",
+      "cost": 100,
+      "name": "檀陀地藏"
+    },
+    {
+      "mapId": 6025,
+      "quotaId": 6025,
+      "poolId": "quota:6021,6022,6023,6024,6025",
+      "limit": 3,
+      "period": "daily",
+      "cost": 100,
+      "name": "持地地藏"
+    },
+    {
+      "mapId": 6026,
+      "quotaId": 6026,
+      "poolId": "quota:6026",
+      "limit": 3,
+      "period": "daily",
+      "cost": 100,
+      "name": "金刚虚空藏"
+    },
+    {
+      "mapId": 90001,
+      "quotaId": 90001,
+      "poolId": "quota:90001,90002,90003,90004,90005,90006,90007,90008,90009,90010,90011,90012",
+      "limit": 10,
+      "period": "weekly",
+      "cost": 200,
+      "name": "逆星台"
+    },
+    {
+      "mapId": 90008,
+      "quotaId": 90008,
+      "poolId": "quota:90001,90002,90003,90004,90005,90006,90007,90008,90009,90010,90011,90012",
+      "limit": 10,
+      "period": "weekly",
+      "cost": 200,
+      "name": "厄夜地宫"
+    },
+    {
+      "mapId": 90012,
+      "quotaId": 90012,
+      "poolId": "quota:90001,90002,90003,90004,90005,90006,90007,90008,90009,90010,90011,90012",
+      "limit": 10,
+      "period": "weekly",
+      "cost": 200,
+      "name": "云水镜"
+    }
+  ],
+  "policy": [
+    "Prefer verified free quota. costGem1 only when quota exhausted, switch enabled, positive task budget, fresh balance and rule match.",
+    "All supported maps have consumePointTicket=0, so no mandatory entry charge is synthesized.",
+    "No fee escalation is present in this verified ticket path. Do not infer a price from a nonempty ticket field when challengeAgainByTicket is0.",
+    "No point-for-stamina conversion, sweep purchase, resurrection, shop purchase or ninth ZhuXie challenge is implemented.",
+    "Paid entry fee accounting uses top-level gem reply, not expected cost as actual spend. Finish an entered round once, stop before any next round if wallet is missing or deduction mismatches."
+  ],
+  "livePointConsumptionTested": false,
+  "verifiedFeeCounts": {
+    "200": 63,
+    "100": 14,
+    "150": 1,
+    "300": 1
+  },
+  "verification": {
+    "coreAndPrivateProcessChecks": 207,
+    "pythonTests": 132,
+    "realPointSpending": false
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "version": "0.21.3-preview1",
+  "source": "legacy read-only native .text/.rdata snapshots",
+  "textSha256": "7ffba1d1f45c16064ba12a7b9fc1e3483b0d7e96e5e49e5bac5ea584ec6b2ff8",
+  "rdataSha256": "f1d17e7c546a3d4d9e1735fc584ed8729af29204ccd6bbdcf9cd429d3c6b8983",
+  "fixedMapButtons": [
+    {
+      "controlId": 369431643,
+      "callback": "0x48ed84",
+      "worker": "0x43f246",
+      "mapId": 2068,
+      "nativeName": "两只老虎"
+    },
+    {
+      "controlId": 369431644,
+      "callback": "0x4479df",
+      "worker": "0x43f246",
+      "mapId": 2069,
+      "nativeName": "天河双鱼"
+    },
+    {
+      "controlId": 369431645,
+      "callback": "0x4873a0",
+      "worker": "0x43f246",
+      "mapId": 2070,
+      "nativeName": "千年守望"
+    },
+    {
+      "controlId": 369431646,
+      "callback": "0x4c657f",
+      "worker": "0x43f246",
+      "mapId": 2116,
+      "nativeName": "千年守望"
+    },
+    {
+      "controlId": 369431647,
+      "callback": "0x4487b8",
+      "worker": "0x43f246",
+      "mapId": 2071,
+      "nativeName": "水火不容"
+    },
+    {
+      "controlId": 369431648,
+      "callback": "0x4db213",
+      "worker": "0x43f246",
+      "mapId": 2072,
+      "nativeName": "兄妹齐心"
+    },
+    {
+      "controlId": 369431649,
+      "callback": "0x47bf53",
+      "worker": "0x43f246",
+      "mapId": 2073,
+      "nativeName": "九死一生"
+    },
+    {
+      "controlId": 369431650,
+      "callback": "0x4968d7",
+      "worker": "0x43f246",
+      "mapId": 2117,
+      "nativeName": "九死一生"
+    },
+    {
+      "controlId": 369431651,
+      "callback": "0x4c58c2",
+      "worker": "0x43f246",
+      "mapId": 2074,
+      "nativeName": "阴魂不散"
+    },
+    {
+      "controlId": 369431652,
+      "callback": "0x4adf44",
+      "worker": "0x43f246",
+      "mapId": 2075,
+      "nativeName": "怒目邪猴"
+    },
+    {
+      "controlId": 369431653,
+      "callback": "0x49f408",
+      "worker": "0x43f246",
+      "mapId": 2076,
+      "nativeName": "手足情深"
+    },
+    {
+      "controlId": 369431654,
+      "callback": "0x469b23",
+      "worker": "0x43f246",
+      "mapId": 2118,
+      "nativeName": "手足情深"
+    },
+    {
+      "controlId": 369431655,
+      "callback": "0x489098",
+      "worker": "0x43f246",
+      "mapId": 2077,
+      "nativeName": "妖僧父子"
+    },
+    {
+      "controlId": 369431656,
+      "callback": "0x47cb59",
+      "worker": "0x43f246",
+      "mapId": 2078,
+      "nativeName": "坠道仙童"
+    },
+    {
+      "controlId": 369431657,
+      "callback": "0x49a3a2",
+      "worker": "0x43f246",
+      "mapId": 2079,
+      "nativeName": "千丝百眼"
+    },
+    {
+      "controlId": 369431658,
+      "callback": "0x48811b",
+      "worker": "0x43f246",
+      "mapId": 2119,
+      "nativeName": "千丝百眼"
+    }
+  ],
+  "rotations": [
+    {
+      "id": "1",
+      "dungeon": "2071;2072;2073;2117",
+      "dungeonLevel": "1;2;3;4",
+      "icon": "2071V432.png;2072V432.png;2073V432.png;2073V432.png",
+      "rewardId": "91002;91006;91010;91014",
+      "isLock": "1;1;1;0",
+      "dungeonAll": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119"
+    },
+    {
+      "id": "2",
+      "dungeon": "2068;2069;2070;2116",
+      "dungeonLevel": "1;2;3;4",
+      "icon": "2068V432.png;2069V432.png;2070V432.png;2070V432.png",
+      "rewardId": "91001;91005;91009;91013",
+      "isLock": "1;1;1;0",
+      "dungeonAll": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119"
+    },
+    {
+      "id": "3",
+      "dungeon": "2077;2078;2079;2119",
+      "dungeonLevel": "1;2;3;4",
+      "icon": "2077V432.png;2078V432.png;2079V432.png;2079V432.png",
+      "rewardId": "91004;91008;91012;91016",
+      "isLock": "1;1;1;0",
+      "dungeonAll": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119"
+    },
+    {
+      "id": "4",
+      "dungeon": "2074;2075;2076;2118",
+      "dungeonLevel": "1;2;3;4",
+      "icon": "2074V432.png;2075V432.png;2076V432.png;2076V432.png",
+      "rewardId": "91003;91007;91011;91015",
+      "isLock": "1;1;1;0",
+      "dungeonAll": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119"
+    }
+  ],
+  "distinction": "Fixed-map buttons pass literal IDs. RCP-014 queries getDungeonThemeList and selects index0..3 of that rotation. The fourth entry is the separate theme-coin map. Rotation IDs are not display-group ordinals.",
+  "realGameOperationsPerformed": false,
+  "dailySelector": {
+    "dispatcherBranch": "0x4e1362",
+    "helper": {
+      "start": "0x4eb57f",
+      "end": "0x4ebaf9",
+      "calls": [
+        "0x401c50",
+        "0x41e546",
+        "0x434644",
+        "0x43657a",
+        "0x43cc80",
+        "0x4e6a85",
+        "0x581bd9",
+        "0x581bdf",
+        "0x581bf1",
+        "0x581c09"
+      ],
+      "strings": [
+        {
+          "at": "0x4eb5b5",
+          "text": "vlQ"
+        },
+        {
+          "at": "0x4eb5eb",
+          "text": "{}"
+        },
+        {
+          "at": "0x4eb626",
+          "text": "scene.copyHandler.getDungeonThemeList"
+        },
+        {
+          "at": "0x4eb6d3",
+          "text": "id"
+        },
+        {
+          "at": "0x4eb765",
+          "text": "第一个"
+        },
+        {
+          "at": "0x4eb84c",
+          "text": "第二个"
+        },
+        {
+          "at": "0x4eb933",
+          "text": "第三个"
+        },
+        {
+          "at": "0x4eba1a",
+          "text": "第四个"
+        }
+      ]
+    }
+  }
+}

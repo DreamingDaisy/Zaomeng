@@ -1,0 +1,33 @@
+{
+  "version": "0.21.5-preview1",
+  "nativeVersion": "12.6",
+  "textSha256": "7ffba1d1f45c16064ba12a7b9fc1e3483b0d7e96e5e49e5bac5ea584ec6b2ff8",
+  "nativeWorker": "0x426a0b",
+  "recordHelper": "0x431dc8",
+  "orderedRecordRoutes": [
+    [
+      "0x431ee9",
+      "connector.entryHandler.recordLeave"
+    ],
+    [
+      "0x432190",
+      "connector.entryHandler.entry"
+    ],
+    [
+      "0x43225d",
+      "scene.playerHandler.enterScene"
+    ]
+  ],
+  "postRecordWaitMs": 1000,
+  "waitInstructions": [
+    "0x426dad",
+    "0x42723b"
+  ],
+  "previousImplementation": "Context.refresh -> read_resources(True) -> full gate/authentication on a new connector",
+  "correctedImplementation": "Context.reenter_phase -> recordLeave -> entry same RID -> enterScene on the same live connector; verify same record identity",
+  "rejectedLeaveOrIdentityChange": "disconnect and stop without retry/fallback",
+  "diagnostic": "Fixed classifications of error/message/msg; raw server text and identifiers are never persisted",
+  "nativeAcceptanceStatus": "exact RPC order verified statically and with synthetic connectors; live game acceptance pending",
+  "realGameOperationsPerformed": false,
+  "interpretationSupersededBy": "spiral-runtime-legacy-review.json"
+}

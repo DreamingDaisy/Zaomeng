@@ -1,0 +1,225 @@
+{
+  "scope": "Bounded offline emulation of original arithmetic/conditional instructions only; no original application, worker or network calls. The separate nextId=2 sentinel precedes these snippets.",
+  "textSha256": "dc67ef0f6d56bc4b7a70b12dd0748f1d9d0c4afad9eaf266c58bd1ca9efa50ac",
+  "rdataSha256": "801d65edf859e2945db14d4cce91276fcb14bf6d462f49bcc5e0065b980b3a9d",
+  "constants": {
+    "0x6c269f": 1.0,
+    "0x6c290c": 10.0,
+    "0x6c1eba": 1e-07
+  },
+  "branches": {
+    "A": "0x43e075..0x43e131",
+    "B": "0x4403d7..0x44043c"
+  },
+  "passed": 26,
+  "cases": [
+    {
+      "wrapper": "A",
+      "mapId": 300,
+      "nextId": 310,
+      "follow": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "wrapper": "A",
+      "mapId": 310,
+      "nextId": 320,
+      "follow": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "wrapper": "A",
+      "mapId": 320,
+      "nextId": 330,
+      "follow": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "wrapper": "A",
+      "mapId": 330,
+      "nextId": 340,
+      "follow": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "wrapper": "A",
+      "mapId": 340,
+      "nextId": 350,
+      "follow": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "wrapper": "A",
+      "mapId": 350,
+      "nextId": 360,
+      "follow": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "wrapper": "A",
+      "mapId": 360,
+      "nextId": 370,
+      "follow": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "wrapper": "A",
+      "mapId": 370,
+      "nextId": 380,
+      "follow": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "wrapper": "A",
+      "mapId": 380,
+      "nextId": -1,
+      "follow": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "wrapper": "A",
+      "mapId": 300,
+      "nextId": 301,
+      "follow": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "wrapper": "A",
+      "mapId": 300,
+      "nextId": 302,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "wrapper": "A",
+      "mapId": 510,
+      "nextId": 10360,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "wrapper": "A",
+      "mapId": 601,
+      "nextId": 10400,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "wrapper": "B",
+      "mapId": 300,
+      "nextId": 310,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "wrapper": "B",
+      "mapId": 310,
+      "nextId": 320,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "wrapper": "B",
+      "mapId": 320,
+      "nextId": 330,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "wrapper": "B",
+      "mapId": 330,
+      "nextId": 340,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "wrapper": "B",
+      "mapId": 340,
+      "nextId": 350,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "wrapper": "B",
+      "mapId": 350,
+      "nextId": 360,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "wrapper": "B",
+      "mapId": 360,
+      "nextId": 370,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "wrapper": "B",
+      "mapId": 370,
+      "nextId": 380,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "wrapper": "B",
+      "mapId": 380,
+      "nextId": -1,
+      "follow": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "wrapper": "B",
+      "mapId": 300,
+      "nextId": 301,
+      "follow": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "wrapper": "B",
+      "mapId": 300,
+      "nextId": 302,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "wrapper": "B",
+      "mapId": 510,
+      "nextId": 10360,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "wrapper": "B",
+      "mapId": 601,
+      "nextId": 10400,
+      "follow": true,
+      "expected": true,
+      "passed": true
+    }
+  ]
+}

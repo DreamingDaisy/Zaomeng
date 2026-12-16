@@ -1,0 +1,151 @@
+<Window x:Class="DreamAssistant.Desktop.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:DreamAssistant.Desktop"
+    xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+    Icon="pack://application:,,,/Assets/app.ico" Title="造梦行囊" Width="1440" Height="900" MinWidth="1220" MinHeight="760"
+    WindowStartupLocation="CenterScreen" WindowStyle="None" ResizeMode="CanResize"
+    Background="{DynamicResource CanvasBrush}" Foreground="{DynamicResource TextBrush}"
+    FontFamily="Microsoft YaHei UI, Segoe UI" UseLayoutRounding="True" SnapsToDevicePixels="True">
+  <shell:WindowChrome.WindowChrome>
+    <shell:WindowChrome CaptionHeight="0" ResizeBorderThickness="6" CornerRadius="10" GlassFrameThickness="0"/>
+  </shell:WindowChrome.WindowChrome>
+  <Window.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="WorkbenchTemplates.xaml"/>
+      </ResourceDictionary.MergedDictionaries>
+      <Style x:Key="NavGroup" TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
+        <Setter Property="Margin" Value="23,23,0,8"/>
+        <Setter Property="FontSize" Value="11"/>
+        <Setter Property="Foreground" Value="{DynamicResource DimBrush}"/>
+      </Style>
+      <Style x:Key="Compact" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+        <Setter Property="Height" Value="28"/>
+        <Setter Property="Padding" Value="10,0"/>
+        <Setter Property="FontSize" Value="12"/>
+      </Style>
+      <Style x:Key="Divider" TargetType="Border">
+        <Setter Property="Width" Value="1"/>
+        <Setter Property="Height" Value="16"/>
+        <Setter Property="Margin" Value="11,0"/>
+        <Setter Property="Background" Value="{DynamicResource StrongLineBrush}"/>
+      </Style>
+    </ResourceDictionary>
+  </Window.Resources>
+  <Border BorderBrush="{DynamicResource LineBrush}" BorderThickness="1" ClipToBounds="True">
+    <Grid>
+      <Grid.RowDefinitions>
+        <RowDefinition Height="44"/>
+        <RowDefinition Height="*"/>
+        <RowDefinition Height="38"/>
+      </Grid.RowDefinitions>
+      <Border Background="{DynamicResource TitleBarBrush}" BorderBrush="{DynamicResource LineBrush}" BorderThickness="0,0,0,1" MouseLeftButtonDown="HeaderDrag">
+        <DockPanel Margin="16,0,6,0" LastChildFill="False">
+          <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+            <ContentControl Template="{StaticResource BrandSeal}" Focusable="False"/>
+            <TextBlock Text="造梦行囊" FontWeight="SemiBold" FontSize="15" Margin="9,0,10,0" VerticalAlignment="Center"/>
+            <Border Background="{DynamicResource TintBrush}" BorderBrush="{DynamicResource TintBorderBrush}" BorderThickness="1" CornerRadius="9" Padding="7,1">
+              <TextBlock x:Name="BuildLabel" Text="任务管理" Foreground="{DynamicResource AccentBrush}" FontSize="10"/>
+            </Border>
+          </StackPanel>
+          <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+            <Button x:Name="ResourcePill" Click="OpenResources" Style="{StaticResource Compact}" MaxWidth="382"
+                    FontFamily="{StaticResource MonoFont}" ToolTip="查看资源详情" AutomationProperties.Name="查看资源详情">
+              <TextBlock MaxWidth="360" TextTrimming="CharacterEllipsis" Foreground="{DynamicResource MutedBrush}">灵魂 <Run x:Name="SoulValue" Foreground="{DynamicResource AccentBrush}">—</Run>   /   体力 <Run x:Name="StaminaValue" Foreground="{DynamicResource AccentBrush}">—</Run>   /   点券 <Run x:Name="PointValue" Foreground="{DynamicResource AccentBrush}">—</Run></TextBlock>
+            </Button>
+            <Grid Margin="9,0">
+              <Button x:Name="AccountButton" Content="登录游戏" Click="OpenAccount" Style="{StaticResource Compact}" Padding="24,0,10,0"/>
+              <Ellipse x:Name="AccountDot" Width="7" Height="7" HorizontalAlignment="Left" Margin="10,0,0,0" IsHitTestVisible="False"/>
+            </Grid>
+            <ComboBox x:Name="ProfilePicker" Width="136" Height="28" MinHeight="28" FontSize="12" DisplayMemberPath="Name"
+                      SelectionChanged="ProfileChanged" ToolTip="切换档案可查看各自的方案和设置。" AutomationProperties.Name="本地档案"/>
+            <Button Content="＋" Style="{StaticResource WindowControlButton}" Margin="4,0,6,0" Width="28" Height="28" Click="NewProfile" ToolTip="新建本地档案"
+                    AutomationProperties.Name="新建本地档案" local:UiProps.IconData="M1 8 H15 M8 1 V15"/>
+            <Button x:Name="ThemeToggle" Style="{StaticResource GhostButton}" Width="30" Height="28" Padding="0" Click="ToggleTheme" AutomationProperties.Name="切换主题"/>
+            <Border Style="{StaticResource Divider}"/>
+            <Button Content="—" Style="{StaticResource WindowControlButton}" local:UiProps.IconData="M1 6 H11" Click="Minimize" ToolTip="最小化" AutomationProperties.Name="最小化"/>
+            <Button Content="□" Click="Maximize" ToolTip="最大化 / 还原" AutomationProperties.Name="最大化 / 还原">
+              <Button.Style>
+                <Style TargetType="Button" BasedOn="{StaticResource WindowControlButton}">
+                  <Setter Property="local:UiProps.IconData" Value="M1 1 H11 V11 H1 Z"/>
+                  <Style.Triggers>
+                    <DataTrigger Binding="{Binding WindowState, RelativeSource={RelativeSource AncestorType=Window}}" Value="Maximized">
+                      <Setter Property="local:UiProps.IconData" Value="M1 4 H9 V12 H1 Z M4 4 V1 H12 V9 H9"/>
+                    </DataTrigger>
+                  </Style.Triggers>
+                </Style>
+              </Button.Style>
+            </Button>
+            <Button Content="×" Style="{StaticResource WindowCloseButton}" Click="CloseWindow" ToolTip="关闭" AutomationProperties.Name="关闭"/>
+          </StackPanel>
+        </DockPanel>
+      </Border>
+      <Grid Grid.Row="1">
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="196"/>
+          <ColumnDefinition Width="*"/>
+          <ColumnDefinition Width="Auto"/>
+        </Grid.ColumnDefinitions>
+        <Border Background="{DynamicResource NavBrush}" BorderBrush="{DynamicResource LineBrush}" BorderThickness="0,0,1,0">
+          <DockPanel>
+            <StackPanel DockPanel.Dock="Bottom" Margin="0,0,0,10">
+              <Border Height="1" Background="{DynamicResource LineBrush}" Margin="15,0,15,8"/>
+              <Button x:Name="SettingsNav" Content="设置" Tag="settings" Style="{StaticResource NavButton}" Click="Navigate"
+                      local:UiProps.IconData="M8 1 H12 L13 3.5 15 4.5 18 4 20 8 18 10 18 11 20 13 18 17 15 16.5 13 17.5 12 20 8 20 7 17.5 5 16.5 2 17 0 13 2 11 2 10 0 8 2 4 5 4.5 7 3.5 Z M13.5 10.5 A3.5 3.5 0 1 1 6.5 10.5 A3.5 3.5 0 1 1 13.5 10.5"/>
+            </StackPanel>
+            <StackPanel>
+              <TextBlock Text="行囊与物资" Style="{StaticResource NavGroup}"/>
+              <Button x:Name="InventoryNav" Content="物资管理" Tag="inventory" Style="{StaticResource NavButton}" Click="Navigate"
+                      local:UiProps.IconData="M3 6 H17 L19 18 Q19 20 17 20 H3 Q1 20 1 18 Z M6 8 V5 A4 4 0 0 1 14 5 V8 M7 13 H13"/>
+              <Button x:Name="CompanionsNav" Content="宠物坐骑" Tag="companions" Style="{StaticResource NavButton}" Click="Navigate"
+                      local:UiProps.IconData="M4 16 Q10 4 16 16 Q19 22 10 19 Q1 22 4 16Z M4 8 A1.7 2.4 0 1 1 .6 8 A1.7 2.4 0 1 1 4 8 M9 4 A1.7 2.5 0 1 1 5.6 4 A1.7 2.5 0 1 1 9 4 M14.4 4 A1.7 2.5 0 1 1 11 4 A1.7 2.5 0 1 1 14.4 4 M19.4 8 A1.7 2.4 0 1 1 16 8 A1.7 2.4 0 1 1 19.4 8"/>
+              <TextBlock Text="历练与推衍" Style="{StaticResource NavGroup}"/>
+              <Button x:Name="DailyNav" Content="执行方案" Tag="daily" Style="{StaticResource NavButton}" Click="Navigate"
+                      local:UiProps.IconData="M1 3 L3 5 6 1 M9 3 H19 M1 10 L3 12 6 8 M9 10 H19 M1 17 L3 19 6 15 M9 17 H19"/>
+              <Button x:Name="RoutineNav" Content="日常任务" Tag="routine" Style="{StaticResource NavButton}" Click="Navigate"
+                      local:UiProps.IconData="M15 10 A5 5 0 1 1 5 10 A5 5 0 1 1 15 10 M10 0 V2 M10 18 V20 M0 10 H2 M18 10 H20 M3 3 L4.5 4.5 M15.5 15.5 L17 17 M3 17 L4.5 15.5 M15.5 4.5 L17 3"/>
+              <Button x:Name="FarmingNav" Content="副本刷取" Tag="farming" Style="{StaticResource NavButton}" Click="Navigate"
+                      local:UiProps.IconData="M19 10 A9 9 0 1 1 1 10 A9 9 0 1 1 19 10 M14 6 L11.5 11.5 6 14 8.5 8.5 Z"/>
+              <TextBlock Text="档案与记录" Style="{StaticResource NavGroup}"/>
+              <Button x:Name="CatalogNav" Content="账号存档" Tag="account" Style="{StaticResource NavButton}" Click="Navigate"
+                      local:UiProps.IconData="M14 6 A4 4 0 1 1 6 6 A4 4 0 1 1 14 6 M2 19 C2 11 18 11 18 19 Z"/>
+              <Button x:Name="HistoryNav" Content="运行记录" Tag="history" Style="{StaticResource NavButton}" Click="Navigate"
+                      local:UiProps.IconData="M19 10 A9 9 0 1 1 1 10 A9 9 0 1 1 19 10 M10 5 V10 L14 12"/>
+            </StackPanel>
+          </DockPanel>
+        </Border>
+        <Grid x:Name="PageHost" Grid.Column="1" Margin="24,20,24,16">
+          <Grid.Resources>
+            <!-- Reserve solid emphasis for Save in the shell and the primary choice in dialogs. -->
+            <Style x:Key="EmphasisButton" TargetType="Button" BasedOn="{StaticResource AccentTintButton}"/>
+          </Grid.Resources>
+        </Grid>
+        <Border x:Name="MonitorDrawer" Grid.Column="2" Width="288" Visibility="Collapsed" Background="{DynamicResource CardBrush}"
+                BorderBrush="{DynamicResource LineBrush}" BorderThickness="1,0,0,0" Padding="16,12,14,12">
+          <DockPanel x:Name="MonitorHost"/>
+        </Border>
+      </Grid>
+      <Border Grid.Row="2" Background="{DynamicResource TitleBarBrush}" BorderBrush="{DynamicResource LineBrush}" BorderThickness="0,1,0,0">
+        <DockPanel Margin="16,0,10,0">
+          <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center" Margin="14,0,0,0">
+            <Button Content="检查方案" Style="{StaticResource Compact}" Margin="0,0,7,0" Click="CheckPlan"/>
+            <Button x:Name="SaveButton" Content="保存方案" Style="{StaticResource PrimaryButton}" local:UiProps.KeycapText="Ctrl+S"
+                    Height="28" Padding="11,0" FontSize="12" Margin="0,0,7,0" Click="SaveClicked"/>
+            <Button x:Name="StartPlanButton" Content="开始方案" Style="{StaticResource Compact}" Click="StartPlanClicked"
+                    IsEnabled="False" ToolTipService.ShowOnDisabled="True" local:UiProps.IconData="M4 2 L14 8 4 14 Z"/>
+            <Border Style="{StaticResource Divider}"/>
+            <Button x:Name="MonitorToggle" Content="运行监视" Click="ToggleMonitor" Style="{StaticResource GhostButton}" Height="28" Padding="8,0"
+                    ToolTipService.ShowOnDisabled="True" FontSize="12" local:UiProps.IconData="M0 10 H5 L8 2 12 17 15 10 H20"/>
+          </StackPanel>
+          <DockPanel VerticalAlignment="Center">
+            <Ellipse Width="7" Height="7" Fill="{Binding Fill, ElementName=AccountDot}" Margin="0,0,9,0"/>
+            <TextBlock x:Name="FooterSummary" MaxWidth="360" FontSize="12" FontFamily="{StaticResource MonoFont}" TextTrimming="CharacterEllipsis"/>
+            <Ellipse Width="3" Height="3" Fill="{DynamicResource DimBrush}" Margin="12,0"/>
+            <TextBlock x:Name="FooterStatus" Text="游戏未连接" FontSize="12" Foreground="{DynamicResource MutedBrush}" TextTrimming="CharacterEllipsis"/>
+          </DockPanel>
+        </DockPanel>
+      </Border>
+    </Grid>
+  </Border>
+</Window>

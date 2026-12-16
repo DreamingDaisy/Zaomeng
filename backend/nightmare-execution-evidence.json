@@ -1,0 +1,363 @@
+{
+  "rdataSha256": "801d65edf859e2945db14d4cce91276fcb14bf6d462f49bcc5e0065b980b3a9d",
+  "pairedWrappers": {
+    "460/461": "0x453d44..0x453d4e",
+    "515/516": "0x453e48..0x453e52"
+  },
+  "sequence": "wrapper 0x426114 settles first map; 0x42640c then runs second map with same non-clear option. All IDs below special branches >=2000.",
+  "maps": [
+    {
+      "mapId": 300,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1030,
+          "constantSha256": "11ef20c29c27a798f18c0847afd58f18a75b37553e90c0cbb9eb3f3cb63c333d"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 310,
+      "source": [
+        {
+          "bossNotices": 2,
+          "constantBytes": 1109,
+          "constantSha256": "13cd3465ab5b24ff7a4a7f5170d7cf21272133e5922abcc5ffd19499581aa436"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 320,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1030,
+          "constantSha256": "aaf26c5547f97acdba393880a31b540cc40b54b63787e73cb5a4182739826490"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 330,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 986,
+          "constantSha256": "dc075a2af946f26935d61c4b248a52c3ccf4798a09c544b8b72ab692ab18aa84"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 340,
+      "source": [],
+      "zeroInitializedNoticeList": true
+    },
+    {
+      "mapId": 350,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1010,
+          "constantSha256": "2d854650c1c40debe7c4adbc746d399faf13e13e19f68ecbf9dd4f24ebdc6a15"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 360,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1070,
+          "constantSha256": "d8ee61d9a5b44940fb2b22d2baf0a2f7da0434cb5541cc594883632a5c747ed4"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 370,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1030,
+          "constantSha256": "566f524a32ba87634c97518e5dbe947401c5c7fb2ac7a7489f8cbf02ea06d6f3"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 380,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1011,
+          "constantSha256": "850f53b874c6093ff1b88dde38583f36235d98a30495299c72ac8a718a38fc04"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 400,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1071,
+          "constantSha256": "8751e7ddef509965093c81a48909f859b5c15b37b1d7e26f1c7f19f401256619"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 410,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1051,
+          "constantSha256": "253d47a4b366959e6f01ea5db22b1e8d96391aea128ce700950360c639b0a5ea"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 420,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1051,
+          "constantSha256": "df79f89bfd97c2acd71a6d804dea12dde510f5dc7f1b02dcf8b77edc693f9104"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 430,
+      "source": [
+        {
+          "bossNotices": 3,
+          "constantBytes": 1609,
+          "constantSha256": "81618b10b7e97c8ee0a782e9bd44a96b19448fa2670a162ea2b863edddd44cd4"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 440,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1071,
+          "constantSha256": "0e143ca9a2e14b00b190c8043d9fbaae364e18d0509c249a4ea8babde75e78ea"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 450,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1031,
+          "constantSha256": "f92a2baa8c2dbbf128d18c083b844f77c981d67c01d09176b4ae51aae9f962ad"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 460,
+      "source": [
+        {
+          "bossNotices": 4,
+          "constantBytes": 2109,
+          "constantSha256": "18e0d5f77ef1eeee25224020070b4894f0b98aa35bfe5324fc91eaee1b627f85"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 461,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 2109,
+          "constantSha256": "18e0d5f77ef1eeee25224020070b4894f0b98aa35bfe5324fc91eaee1b627f85"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 500,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1826,
+          "constantSha256": "ed9e8eda213b5fea3c7bc3d38029a3b459439818a5a4cc0eebee44853ceb4a7a"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 501,
+      "source": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 1721,
+          "constantSha256": "987888e8422ce83134c027fe23b7656e88a1f08f91b15d7037c10d5931ed6a80"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 502,
+      "source": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 2571,
+          "constantSha256": "a4e2ff3f8382a27809282981cb16eadcbf4eefcaede7dc32f4db983d3bb0fb39"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 503,
+      "source": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 2421,
+          "constantSha256": "ccd7cfcbe2b94bb587bfde41cf55d8623c9897adc170f823e9bf8e9aa057ca9f"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 504,
+      "source": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 1741,
+          "constantSha256": "37861692e57dba6c0a75dd10281e480f3d7746f83bb7ceac8dee8bcabf459513"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 505,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1019,
+          "constantSha256": "de483f8f5a96972cafd3eb78ce777b0cc6b1bf8c9971ad1b192209cfd9e12711"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 506,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1059,
+          "constantSha256": "d81047f780559b6ae5c3fefd8f79831a0462ed68f29d6e99ad728297cb4f790c"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 507,
+      "source": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 1744,
+          "constantSha256": "4c7d8b60a757a200c73f0e4b18a922866dcfc0d47c6df6d32acc56cbb7501e5d"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 508,
+      "source": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 960,
+          "constantSha256": "cea95a865b7b7357fc1ba491b5ccc7d569880c537a3d3ef4d3fb222e0fc7253d"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 509,
+      "source": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 315,
+          "constantSha256": "c0114f34379e2f6e080de76c482f55050d64a18a31e99d2d7c907b681b830612"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 510,
+      "source": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 517,
+          "constantSha256": "faa090a6ef48b7362ad9b09996e1509a0a2d094cc43ba51cda51d6f08e6db1b6"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 511,
+      "source": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1013,
+          "constantSha256": "852145e997b1917150f7181010aa046a74cedf09b0cbf0c7e4dadf04b6c9267a"
+        }
+      ],
+      "zeroInitializedNoticeList": false
+    },
+    {
+      "mapId": 512,
+      "source": [],
+      "zeroInitializedNoticeList": true
+    },
+    {
+      "mapId": 513,
+      "source": [],
+      "zeroInitializedNoticeList": true
+    },
+    {
+      "mapId": 514,
+      "source": [],
+      "zeroInitializedNoticeList": true
+    },
+    {
+      "mapId": 515,
+      "source": [],
+      "zeroInitializedNoticeList": true
+    },
+    {
+      "mapId": 516,
+      "source": [],
+      "zeroInitializedNoticeList": true
+    },
+    {
+      "mapId": 600,
+      "source": [],
+      "zeroInitializedNoticeList": true
+    },
+    {
+      "mapId": 601,
+      "source": [],
+      "zeroInitializedNoticeList": true
+    },
+    {
+      "mapId": 602,
+      "source": [],
+      "zeroInitializedNoticeList": true
+    }
+  ]
+}

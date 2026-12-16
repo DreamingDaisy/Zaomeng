@@ -1,0 +1,147 @@
+{
+  "version": "0.21.8-preview1",
+  "nativeVersion": "12.6",
+  "textSha256": "7ffba1d1f45c16064ba12a7b9fc1e3483b0d7e96e5e49e5bac5ea584ec6b2ff8",
+  "rdataSha256": "f1d17e7c546a3d4d9e1735fc584ed8729af29204ccd6bbdcf9cd429d3c6b8983",
+  "nativeWorker": "0x426a0b",
+  "nativeLinkedWrapper": "0x441b8e",
+  "nativeDailyWrapper": "0x4ebafa",
+  "mid": {
+    "type": "integer",
+    "argumentPush": "0x427135",
+    "jsonSetterCall": "0x427157",
+    "vtable": "0x6c3269",
+    "slot": "0xf8",
+    "integerSetter": "0x50ea76",
+    "integerWriter": "0x50e94a",
+    "signedIntegerLoad": "0x50e986",
+    "signExtend": "0x50e989",
+    "jsonNumberTagWrite": "0x50e999",
+    "costGemType": "integer",
+    "legacyEmbeddedStringTranscriptsAreRuntimeContract": false
+  },
+  "connectionGuard": {
+    "connectedFlagCompare": "0x426d1b",
+    "healthyJump": "0x426d22",
+    "healthyJumpTo": "0x426db7",
+    "offlineRecoveryCall": "0x426d82",
+    "reentryRequiredBetweenHealthyPhases": false
+  },
+  "wrapperGuards": [
+    {
+      "wrapper": "0x441b8e",
+      "branch": "0x44220d",
+      "healthyJumpTo": "0x44225d",
+      "offlineReentryCall": "0x442234",
+      "condition": "exact offline error match; healthy path skips recordLeave/entry/enterScene"
+    },
+    {
+      "wrapper": "0x441b8e",
+      "branch": "0x4425b8",
+      "healthyJumpTo": "0x442608",
+      "offlineReentryCall": "0x4425df",
+      "condition": "exact offline error match; healthy path skips recordLeave/entry/enterScene"
+    },
+    {
+      "wrapper": "0x4ebafa",
+      "branch": "0x4ec142",
+      "healthyJumpTo": "0x4ec192",
+      "offlineReentryCall": "0x4ec169",
+      "condition": "exact offline error match; healthy path skips recordLeave/entry/enterScene"
+    }
+  ],
+  "frontMode": {
+    "forcedClear": false,
+    "sourceCheckboxRead": "0x42ce7f",
+    "uncheckedSkipsReplacement": "0x42cea2",
+    "replacementFrom": "0x42cf52",
+    "replacementTo": "0x42cf40",
+    "configuredDelayRestored": true,
+    "minimumDelayMs": 0
+  },
+  "targets": [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2023
+  ],
+  "healthySequence": [
+    "create2007 numeric mid",
+    "finishDungeon2007",
+    "configured delay",
+    "syncDropInfoNew2007 with selected nonclear mode",
+    "create selected target numeric mid without record reentry",
+    "native boss notices",
+    "finishDungeon target",
+    "configured delay",
+    "syncDropInfoNew target without completed",
+    "getSpecialDrop target id",
+    "aggregate confirmed rewards"
+  ],
+  "liveGameAcceptanceTested": false,
+  "verifiedFrontTargetCallSites": [
+    {
+      "callVA": "0x442b90",
+      "frontMapId": 2007,
+      "targetMapId": 2011
+    },
+    {
+      "callVA": "0x44769c",
+      "frontMapId": 2007,
+      "targetMapId": 2023
+    },
+    {
+      "callVA": "0x494d45",
+      "frontMapId": 2007,
+      "targetMapId": 2012
+    },
+    {
+      "callVA": "0x4a4e55",
+      "frontMapId": 2007,
+      "targetMapId": 2008
+    },
+    {
+      "callVA": "0x4c675a",
+      "frontMapId": 2007,
+      "targetMapId": 2009
+    },
+    {
+      "callVA": "0x4d5370",
+      "frontMapId": 2007,
+      "targetMapId": 2010
+    },
+    {
+      "callVA": "0x4dd951",
+      "frontMapId": 2007,
+      "targetMapId": 2008
+    },
+    {
+      "callVA": "0x4dd9b6",
+      "frontMapId": 2007,
+      "targetMapId": 2009
+    },
+    {
+      "callVA": "0x4dda1b",
+      "frontMapId": 2007,
+      "targetMapId": 2010
+    },
+    {
+      "callVA": "0x4dda80",
+      "frontMapId": 2007,
+      "targetMapId": 2011
+    },
+    {
+      "callVA": "0x4ddae5",
+      "frontMapId": 2007,
+      "targetMapId": 2012
+    }
+  ],
+  "specialRewardArgument": {
+    "integerMapIdPush": "0x42d5f9",
+    "keyId": "0x42d5fe",
+    "integerSetterCall": "0x42d61b",
+    "route": "0x42d6f0"
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "nativeVersion": "12.6",
+  "formControls": 104,
+  "checkboxes": 35,
+  "legacyBranches": 34,
+  "newCheckbox": {
+    "controlId": 372553732,
+    "name": "周末双倍",
+    "sourceBranch": {
+      "controlId": 372553732,
+      "name": "选择框_自动周末双倍",
+      "start": 5110080,
+      "end": 5110259
+    }
+  },
+  "branches": [
+    {
+      "controlId": 370062102,
+      "name": "选择框_自动福禄寿",
+      "oldStart": "0x4da378",
+      "newStart": "0x4df779",
+      "differences": []
+    },
+    {
+      "controlId": 370062103,
+      "name": "选择框_自动学艺",
+      "oldStart": "0x4da455",
+      "newStart": "0x4df856",
+      "differences": []
+    },
+    {
+      "controlId": 370062104,
+      "name": "选择框_自动登录签到",
+      "oldStart": "0x4da4dd",
+      "newStart": "0x4df8de",
+      "differences": []
+    },
+    {
+      "controlId": 370182282,
+      "name": "选择框_自动竞技场",
+      "oldStart": "0x4da53f",
+      "newStart": "0x4dfa01",
+      "differences": []
+    },
+    {
+      "controlId": 370182288,
+      "name": "选择框_自动斗宠",
+      "oldStart": "0x4da588",
+      "newStart": "0x4dfa4a",
+      "differences": []
+    },
+    {
+      "controlId": 370062105,
+      "name": "选择框_自动联盟贡献",
+      "oldStart": "0x4da5d1",
+      "newStart": "0x4dfa93",
+      "differences": []
+    },
+    {
+      "controlId": 370062106,
+      "name": "选择框_自动神秘商店",
+      "oldStart": "0x4da7b4",
+      "newStart": "0x4dfc76",
+      "differences": []
+    },
+    {
+      "controlId": 370062108,
+      "name": "选择框_自动生存冒险",
+      "oldStart": "0x4daa79",
+      "newStart": "0x4dff3b",
+      "differences": []
+    },
+    {
+      "controlId": 370062109,
+      "name": "选择框_自动4399冒险",
+      "oldStart": "0x4daabd",
+      "newStart": "0x4dff7f",
+      "differences": []
+    },
+    {
+      "controlId": 370062110,
+      "name": "选择框_自动造梦寻宝",
+      "oldStart": "0x4daca0",
+      "newStart": "0x4e0162",
+      "differences": []
+    },
+    {
+      "controlId": 370062111,
+      "name": "选择框_自动航海寻宝",
+      "oldStart": "0x4db3fd",
+      "newStart": "0x4e08bf",
+      "differences": []
+    },
+    {
+      "controlId": 370062112,
+      "name": "选择框_自动每日点赞",
+      "oldStart": "0x4db9e7",
+      "newStart": "0x4e0ea9",
+      "differences": []
+    },
+    {
+      "controlId": 370062257,
+      "name": "选择框_自动主题挑战",
+      "oldStart": "0x4dbea0",
+      "newStart": "0x4e1362",
+      "differences": []
+    },
+    {
+      "controlId": 370062261,
+      "name": "选择框_自动地藏冥殿",
+      "oldStart": "0x4dbee4",
+      "newStart": "0x4e13a6",
+      "differences": []
+    },
+    {
+      "controlId": 370062265,
+      "name": "选择框_自动螺旋地域",
+      "oldStart": "0x4dc379",
+      "newStart": "0x4e183b",
+      "differences": []
+    },
+    {
+      "controlId": 370062299,
+      "name": "选择框_自动罗汉堂",
+      "oldStart": "0x4dca11",
+      "newStart": "0x4e1ed3",
+      "differences": []
+    },
+    {
+      "controlId": 370062269,
+      "name": "选择框_自动悲鸣冰川",
+      "oldStart": "0x4dca55",
+      "newStart": "0x4e1f17",
+      "differences": []
+    },
+    {
+      "controlId": 370062273,
+      "name": "选择框_自动枯焰流沙",
+      "oldStart": "0x4dca99",
+      "newStart": "0x4e1f5b",
+      "differences": []
+    },
+    {
+      "controlId": 370062277,
+      "name": "选择框_自动迷雾沮泽",
+      "oldStart": "0x4dcadd",
+      "newStart": "0x4e1f9f",
+      "differences": []
+    },
+    {
+      "controlId": 370062281,
+      "name": "选择框_自动丰花原野",
+      "oldStart": "0x4dcb21",
+      "newStart": "0x4e1fe3",
+      "differences": []
+    },
+    {
+      "controlId": 370062285,
+      "name": "选择框_自动万灵馆",
+      "oldStart": "0x4dcb65",
+      "newStart": "0x4e2027",
+      "differences": []
+    },
+    {
+      "controlId": 370062289,
+      "name": "选择框_自动空桑谷",
+      "oldStart": "0x4dcba9",
+      "newStart": "0x4e206b",
+      "differences": []
+    },
+    {
+      "controlId": 370062293,
+      "name": "选择框_自动月华镜",
+      "oldStart": "0x4dcbed",
+      "newStart": "0x4e20af",
+      "differences": []
+    },
+    {
+      "controlId": 371180210,
+      "name": "选择框_自动云隐渊",
+      "oldStart": "0x4dcc31",
+      "newStart": "0x4e20f3",
+      "differences": []
+    },
+    {
+      "controlId": 370182090,
+      "name": "选择框_自动守卫须弥山",
+      "oldStart": "0x4dcc75",
+      "newStart": "0x4e2137",
+      "differences": []
+    },
+    {
+      "controlId": 370062304,
+      "name": "选择框_自动普通悬赏",
+      "oldStart": "0x4dccb9",
+      "newStart": "0x4e217b",
+      "differences": []
+    },
+    {
+      "controlId": 370062307,
+      "name": "选择框_自动神域悬赏",
+      "oldStart": "0x4dccfd",
+      "newStart": "0x4e21bf",
+      "differences": []
+    },
+    {
+      "controlId": 371303957,
+      "name": "选择框_自动太古秘境",
+      "oldStart": "0x4dcd41",
+      "newStart": "0x4e2203",
+      "differences": []
+    },
+    {
+      "controlId": 372506526,
+      "name": "选择框_自动虚空藏院",
+      "oldStart": "0x4dd710",
+      "newStart": "0x4e2bd2",
+      "differences": []
+    },
+    {
+      "controlId": 371653447,
+      "name": "选择框_自动噩梦副本",
+      "oldStart": "0x4dd828",
+      "newStart": "0x4e2cea",
+      "differences": []
+    },
+    {
+      "controlId": 371653598,
+      "name": "选择框_自动弥天神域",
+      "oldStart": "0x4df69a",
+      "newStart": "0x4e4b5c",
+      "differences": []
+    },
+    {
+      "controlId": 371653628,
+      "name": "选择框_自动弥天镜域",
+      "oldStart": "0x4e018d",
+      "newStart": "0x4e564f",
+      "differences": []
+    },
+    {
+      "controlId": 372052736,
+      "name": "选择框_自动神兽森林",
+      "oldStart": "0x4e037e",
+      "newStart": "0x4e5840",
+      "differences": []
+    },
+    {
+      "controlId": 370062107,
+      "name": "选择框_自动活跃宝箱",
+      "oldStart": "0x4e090f",
+      "newStart": "0x4e5dd1",
+      "differences": []
+    }
+  ],
+  "helpers": [
+    {
+      "old": "0x4e15c3",
+      "new": "0x4e6a85",
+      "oldInstructions": 408,
+      "newInstructions": 408,
+      "differences": []
+    },
+    {
+      "old": "0x49939a",
+      "new": "0x48927d",
+      "oldInstructions": 724,
+      "newInstructions": 724,
+      "differences": []
+    },
+    {
+      "old": "0x4e1ae8",
+      "new": "0x4e6faa",
+      "oldInstructions": 511,
+      "newInstructions": 511,
+      "differences": []
+    },
+    {
+      "old": "0x4e2752",
+      "new": "0x4e7c14",
+      "oldInstructions": 1286,
+      "newInstructions": 1286,
+      "differences": []
+    },
+    {
+      "old": "0x4e3643",
+      "new": "0x4e8b05",
+      "oldInstructions": 1307,
+      "newInstructions": 1307,
+      "differences": []
+    },
+    {
+      "old": "0x4e5204",
+      "new": "0x4ea6c6",
+      "oldInstructions": 635,
+      "newInstructions": 635,
+      "differences": []
+    },
+    {
+      "old": "0x4e60bd",
+      "new": "0x4eb57f",
+      "oldInstructions": 423,
+      "newInstructions": 423,
+      "differences": []
+    },
+    {
+      "old": "0x4e6638",
+      "new": "0x4ebafa",
+      "oldInstructions": 1044,
+      "newInstructions": 1044,
+      "differences": []
+    },
+    {
+      "old": "0x4e7298",
+      "new": "0x4ec75a",
+      "oldInstructions": 671,
+      "newInstructions": 671,
+      "differences": []
+    },
+    {
+      "old": "0x4e7a91",
+      "new": "0x4ecf53",
+      "oldInstructions": 2289,
+      "newInstructions": 2289,
+      "differences": []
+    },
+    {
+      "old": "0x4e9a1d",
+      "new": "0x4eeedf",
+      "oldInstructions": 272,
+      "newInstructions": 272,
+      "differences": []
+    },
+    {
+      "old": "0x4ea9a9",
+      "new": "0x4efe6b",
+      "oldInstructions": 522,
+      "newInstructions": 522,
+      "differences": []
+    },
+    {
+      "old": "0x4eb111",
+      "new": "0x4f05d3",
+      "oldInstructions": 522,
+      "newInstructions": 522,
+      "differences": []
+    },
+    {
+      "old": "0x4eb879",
+      "new": "0x4f0d3b",
+      "oldInstructions": 473,
+      "newInstructions": 473,
+      "differences": []
+    },
+    {
+      "old": "0x4ebf10",
+      "new": "0x4f13d2",
+      "oldInstructions": 564,
+      "newInstructions": 564,
+      "differences": []
+    },
+    {
+      "old": "0x4ec6eb",
+      "new": "0x4f1bad",
+      "oldInstructions": 474,
+      "newInstructions": 474,
+      "differences": []
+    },
+    {
+      "old": "0x4ecd87",
+      "new": "0x4f2249",
+      "oldInstructions": 474,
+      "newInstructions": 474,
+      "differences": []
+    },
+    {
+      "old": "0x4ed423",
+      "new": "0x4f28e5",
+      "oldInstructions": 474,
+      "newInstructions": 474,
+      "differences": []
+    },
+    {
+      "old": "0x4edabf",
+      "new": "0x4f2f81",
+      "oldInstructions": 604,
+      "newInstructions": 604,
+      "differences": []
+    },
+    {
+      "old": "0x4ee2a6",
+      "new": "0x4f3768",
+      "oldInstructions": 1620,
+      "newInstructions": 1620,
+      "differences": []
+    },
+    {
+      "old": "0x4ef6ad",
+      "new": "0x4f4b6f",
+      "oldInstructions": 767,
+      "newInstructions": 767,
+      "differences": []
+    }
+  ],
+  "interpretation": "Instruction relocation normalization checks code structure, string/payload and scalar constants; it does not prove runtime session state or real server acceptance",
+  "liveGameOperations": false,
+  "entryChain": {
+    "batch": {
+      "controlId": 370091795,
+      "event": "0x4df5ce",
+      "thread": "0x4f544a",
+      "dispatcher": "0x4df653",
+      "arena": "0x4e7c14",
+      "petArena": "0x4e8b05"
+    },
+    "singleArena": {
+      "controlId": 370062311,
+      "event": "0x4ba787",
+      "worker": "0x4ba96b"
+    },
+    "singlePet": {
+      "controlId": 370062317,
+      "event": "0x4c1ce3",
+      "worker": "0x4c1ec7"
+    }
+  },
+  "petFailureObserved": {
+    "status": "rejected",
+    "code": 0,
+    "outcome": "SelectionUnavailable",
+    "steps": 10,
+    "battleRequestSent": false,
+    "finding": "Unselected or unavailable team was retried and mislabeled; fixed with preparation check and explicit team outcomes"
+  },
+  "newTemplateTasks": 35,
+  "v125DefinitionsPreserved": 34,
+  "arena150CauseResolved": false
+}

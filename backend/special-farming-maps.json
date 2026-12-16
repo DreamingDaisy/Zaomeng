@@ -1,0 +1,56 @@
+[
+  {
+    "mapId": 1016,
+    "name": "寒山隐藏",
+    "bossNotices": 3,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 1017,
+    "name": "幻境阁隐藏",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 1019,
+    "name": "太虚星河隐藏",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 1027,
+    "name": "通冥铁索隐藏-BOSS",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 1031,
+    "name": "岁暮荒园隐藏-BOSS",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 1036,
+    "name": "叶妖沙华-BOSS",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 1041,
+    "name": "九渊鬼王-BOSS",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 1045,
+    "name": "幽冥鬼子-BOSS",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 1050,
+    "name": "魔将百臂-BOSS",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true
+  }
+]

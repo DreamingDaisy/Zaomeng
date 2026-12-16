@@ -1,0 +1,575 @@
+[
+  {
+    "key": "time-gift",
+    "name": "领取时光之礼",
+    "bindings": [
+      {
+        "kind": "action",
+        "definitionId": "BTN-370062313"
+      }
+    ],
+    "steps": [
+      {
+        "name": "领取免费时光之礼",
+        "route": "scene.playerThirdHandler.timeGift",
+        "body": {
+          "isGem": 0
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      }
+    ]
+  },
+  {
+    "key": "vip-daily",
+    "name": "VIP日常礼包",
+    "bindings": [
+      {
+        "kind": "action",
+        "definitionId": "BTN-370062322"
+      }
+    ],
+    "steps": [
+      {
+        "name": "领取VIP日常礼包",
+        "route": "scene.vipHandler.getDailyReward",
+        "body": {},
+        "projection": "reward",
+        "delayAfterMs": 0
+      }
+    ]
+  },
+  {
+    "key": "weekend-buff",
+    "name": "周末双倍加成",
+    "bindings": [
+      {
+        "kind": "action",
+        "definitionId": "BTN-370062323"
+      }
+    ],
+    "steps": [
+      {
+        "name": "领取周末双倍加成",
+        "route": "scene.playerHandler.rewardGiftByFree",
+        "body": {
+          "type": 19,
+          "pNum": 1,
+          "activeId": 451,
+          "cdkey": ""
+        },
+        "projection": "buff",
+        "delayAfterMs": 0
+      }
+    ]
+  },
+  {
+    "key": "grid-dice",
+    "name": "冒险领取骰子",
+    "bindings": [
+      {
+        "kind": "action",
+        "definitionId": "BTN-370062314"
+      },
+      {
+        "kind": "daily",
+        "definitionId": "RCP-008"
+      }
+    ],
+    "steps": [
+      {
+        "name": "领取当前可领的冒险骰子",
+        "route": "scene.holidayHandler.getGridActiveItemNew",
+        "body": {
+          "isAll": 0
+        },
+        "projection": "dice",
+        "delayAfterMs": 0
+      }
+    ]
+  },
+  {
+    "key": "liveness-recipe",
+    "name": "活跃宝箱",
+    "bindings": [
+      {
+        "kind": "daily",
+        "definitionId": "RCP-006"
+      }
+    ],
+    "steps": [
+      {
+        "name": "提交日常活跃度 1",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 1,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 2",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 2,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 3",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 3,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 4",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 4,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 5",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 5,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 1000
+      },
+      {
+        "name": "提交日常活跃度 6",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 6,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 7",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 7,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 8",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 8,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 9",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 9,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 10",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 10,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 1000
+      },
+      {
+        "name": "提交日常活跃度 11",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 11,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 12",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 12,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 13",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 13,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 14",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 14,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 15",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 15,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 1000
+      },
+      {
+        "name": "领取活跃度 30 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 30,
+          "type": 0
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "领取活跃度 60 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 60,
+          "type": 0
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "领取活跃度 90 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 90,
+          "type": 0
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "领取活跃度 120 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 120,
+          "type": 0
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "领取活跃度 150 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 150,
+          "type": 0
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "领取活跃度 450 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 450,
+          "type": 1
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "领取活跃度 1050 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 1050,
+          "type": 1
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      }
+    ]
+  },
+  {
+    "key": "liveness-shortcut",
+    "name": "领取活跃奖励",
+    "bindings": [
+      {
+        "kind": "action",
+        "definitionId": "BTN-370062326"
+      }
+    ],
+    "steps": [
+      {
+        "name": "提交日常活跃度 1",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 1,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 2",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 2,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 3",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 3,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 4",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 4,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 5",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 5,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 1000
+      },
+      {
+        "name": "提交日常活跃度 6",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 6,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 7",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 7,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 8",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 8,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 9",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 9,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 10",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 10,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 1000
+      },
+      {
+        "name": "提交日常活跃度 11",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 11,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 12",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 12,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 13",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 13,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 14",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 14,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 15",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 15,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 1000
+      },
+      {
+        "name": "提交日常活跃度 17",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 17,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "提交日常活跃度 16",
+        "route": "scene.livenessHandler.getLivenessPoint",
+        "body": {
+          "id": 16,
+          "type": 0
+        },
+        "projection": "liveness",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "领取活跃度 30 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 30,
+          "type": 0
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "领取活跃度 60 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 60,
+          "type": 0
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "领取活跃度 90 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 90,
+          "type": 0
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "领取活跃度 120 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 120,
+          "type": 0
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "领取活跃度 150 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 150,
+          "type": 0
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "领取活跃度 450 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 450,
+          "type": 1
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      },
+      {
+        "name": "领取活跃度 1050 奖励",
+        "route": "scene.livenessHandler.getReward",
+        "body": {
+          "id": 1050,
+          "type": 1
+        },
+        "projection": "reward",
+        "delayAfterMs": 0
+      }
+    ]
+  }
+]

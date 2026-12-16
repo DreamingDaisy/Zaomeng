@@ -1,0 +1,62 @@
+[
+  {
+    "controlId": 369413932,
+    "mapId": 6021,
+    "name": "宝珠地藏",
+    "bossNotices": 0,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6021,6022,6023,6024,6025",
+    "specialReward": true,
+    "omitCompleted": true
+  },
+  {
+    "controlId": 369413933,
+    "mapId": 6022,
+    "name": "宝印地藏",
+    "bossNotices": 1,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6021,6022,6023,6024,6025",
+    "specialReward": true,
+    "omitCompleted": true
+  },
+  {
+    "controlId": 371026611,
+    "mapId": 6023,
+    "name": "日光地藏",
+    "bossNotices": 1,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6021,6022,6023,6024,6025",
+    "specialReward": true,
+    "omitCompleted": true
+  },
+  {
+    "controlId": 371303693,
+    "mapId": 6024,
+    "name": "檀陀地藏",
+    "bossNotices": 1,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6021,6022,6023,6024,6025",
+    "specialReward": true,
+    "omitCompleted": true
+  },
+  {
+    "controlId": 371843663,
+    "mapId": 6025,
+    "name": "持地地藏",
+    "bossNotices": 0,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6021,6022,6023,6024,6025",
+    "specialReward": true,
+    "omitCompleted": true
+  },
+  {
+    "controlId": 372506493,
+    "mapId": 6026,
+    "name": "金刚虚空藏",
+    "bossNotices": 0,
+    "quotaLimit": 3,
+    "quotaPool": "quota:6026",
+    "specialReward": true,
+    "omitCompleted": true
+  }
+]

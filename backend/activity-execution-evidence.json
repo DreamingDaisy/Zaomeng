@@ -1,0 +1,896 @@
+{
+  "revision": "0.18",
+  "bindings": [
+    {
+      "controlId": 369433449,
+      "name": "年兽",
+      "function": "0x4d300e",
+      "recordRva": "0x8c04ac",
+      "eventFieldOffset": 108,
+      "storedOffset": "0xd200a"
+    },
+    {
+      "controlId": 371119356,
+      "name": "广寒宫",
+      "function": "0x44e1dd",
+      "recordRva": "0x8b5980",
+      "eventFieldOffset": 108,
+      "storedOffset": "0x4d1d9"
+    },
+    {
+      "controlId": 369540338,
+      "name": "造梦花园",
+      "function": "0x449d40",
+      "recordRva": "0x8bf97a",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x48d3c"
+    },
+    {
+      "controlId": 369575154,
+      "name": "挑战刑天",
+      "function": "0x44e08b",
+      "recordRva": "0x8bf8ce",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x4d087"
+    },
+    {
+      "controlId": 369703727,
+      "name": "解救牛郎",
+      "function": "0x4799a8",
+      "recordRva": "0x8bf77a",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x789a4"
+    },
+    {
+      "controlId": 369703744,
+      "name": "解救织女",
+      "function": "0x4c74fc",
+      "recordRva": "0x8bf6ce",
+      "eventFieldOffset": 112,
+      "storedOffset": "0xc64f8"
+    },
+    {
+      "controlId": 369762882,
+      "name": "造梦玄女",
+      "function": "0x489f5b",
+      "recordRva": "0x8bef3f",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x88f57"
+    },
+    {
+      "controlId": 369762899,
+      "name": "消灭田鼠",
+      "function": "0x4b8839",
+      "recordRva": "0x8bee93",
+      "eventFieldOffset": 112,
+      "storedOffset": "0xb7835"
+    },
+    {
+      "controlId": 369762913,
+      "name": "金甲战猿",
+      "function": "0x489c24",
+      "recordRva": "0x8bede7",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x88c20"
+    },
+    {
+      "controlId": 369433508,
+      "name": "造梦GM威廉",
+      "function": "0x48db3c",
+      "recordRva": "0x8c01f1",
+      "eventFieldOffset": 114,
+      "storedOffset": "0x8cb38"
+    },
+    {
+      "controlId": 370598923,
+      "name": "疯玩暑假GM",
+      "function": "0x4b7f78",
+      "recordRva": "0x8b8eb5",
+      "eventFieldOffset": 110,
+      "storedOffset": "0xb6f74"
+    },
+    {
+      "controlId": 370777550,
+      "name": "地藏之愿",
+      "function": "0x480d6a",
+      "recordRva": "0x8b7316",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x7fd66"
+    },
+    {
+      "controlId": 371088642,
+      "name": "浪里个浪",
+      "function": "0x4c6646",
+      "recordRva": "0x8b5ad2",
+      "eventFieldOffset": 104,
+      "storedOffset": "0xc5642"
+    },
+    {
+      "controlId": 369433509,
+      "name": "挑战屏翳",
+      "function": "0x49e13a",
+      "recordRva": "0x8c0145",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x9d136"
+    },
+    {
+      "controlId": 371149055,
+      "name": "蟠桃盛会",
+      "function": "0x456c01",
+      "recordRva": "0x8b58dc",
+      "eventFieldOffset": 104,
+      "storedOffset": "0x55bfd"
+    },
+    {
+      "controlId": 371149108,
+      "name": "仙境危机",
+      "function": "0x45767b",
+      "recordRva": "0x8b578c",
+      "eventFieldOffset": 104,
+      "storedOffset": "0x56677"
+    },
+    {
+      "controlId": 371179537,
+      "name": "疯狂万圣节",
+      "function": "0x442abb",
+      "recordRva": "0x8b56e4",
+      "eventFieldOffset": 106,
+      "storedOffset": "0x41ab7"
+    },
+    {
+      "controlId": 371299709,
+      "name": "热闹圣诞节",
+      "function": "0x4c22a4",
+      "recordRva": "0x8b4fa4",
+      "eventFieldOffset": 106,
+      "storedOffset": "0xc12a0"
+    },
+    {
+      "controlId": 371333512,
+      "name": "谷仓鼠患",
+      "function": "0x4d323e",
+      "recordRva": "0x8b3669",
+      "eventFieldOffset": 104,
+      "storedOffset": "0xd223a"
+    },
+    {
+      "controlId": 371392572,
+      "name": "缉妖令-螃蟹",
+      "function": "0x489140",
+      "recordRva": "0x8b350a",
+      "eventFieldOffset": 106,
+      "storedOffset": "0x8813c"
+    },
+    {
+      "controlId": 372052359,
+      "name": "缉妖令-蜘蛛",
+      "function": "0x4ce2b0",
+      "recordRva": "0x8b18ee",
+      "eventFieldOffset": 106,
+      "storedOffset": "0xcd2ac"
+    },
+    {
+      "controlId": 371932642,
+      "name": "玉兔逐月",
+      "function": "0x4c6eb9",
+      "recordRva": "0x8b24fe",
+      "eventFieldOffset": 104,
+      "storedOffset": "0xc5eb5"
+    },
+    {
+      "controlId": 371992399,
+      "name": "福果来",
+      "function": "0x46e56e",
+      "recordRva": "0x8b1b03",
+      "eventFieldOffset": 102,
+      "storedOffset": "0x6d56a"
+    },
+    {
+      "controlId": 372070188,
+      "name": "魔渊诛邪",
+      "function": "0x48e653",
+      "recordRva": "0x8b15a3",
+      "eventFieldOffset": 104,
+      "storedOffset": "0x8d64f"
+    },
+    {
+      "controlId": 372263364,
+      "name": "极乐试炼",
+      "function": "0x457218",
+      "recordRva": "0x8b070a",
+      "eventFieldOffset": 104,
+      "storedOffset": "0x56214"
+    }
+  ],
+  "entries": [
+    {
+      "controlId": 369433449,
+      "name": "年兽",
+      "function": "0x4d300e",
+      "recordRva": "0x8c04ac",
+      "eventFieldOffset": 108,
+      "storedOffset": "0xd200a",
+      "kind": "activity",
+      "phases": [
+        2085
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 371119356,
+      "name": "广寒宫",
+      "function": "0x44e1dd",
+      "recordRva": "0x8b5980",
+      "eventFieldOffset": 108,
+      "storedOffset": "0x4d1d9",
+      "kind": "activity",
+      "phases": [
+        2033,
+        2057
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 369540338,
+      "name": "造梦花园",
+      "function": "0x449d40",
+      "recordRva": "0x8bf97a",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x48d3c",
+      "kind": "activity",
+      "phases": [
+        2083,
+        2084
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 369575154,
+      "name": "挑战刑天",
+      "function": "0x44e08b",
+      "recordRva": "0x8bf8ce",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x4d087",
+      "kind": "activity",
+      "phases": [
+        2081
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 369703727,
+      "name": "解救牛郎",
+      "function": "0x4799a8",
+      "recordRva": "0x8bf77a",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x789a4",
+      "kind": "activity",
+      "phases": [
+        2029
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 369703744,
+      "name": "解救织女",
+      "function": "0x4c74fc",
+      "recordRva": "0x8bf6ce",
+      "eventFieldOffset": 112,
+      "storedOffset": "0xc64f8",
+      "kind": "activity",
+      "phases": [
+        2055
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 369762882,
+      "name": "造梦玄女",
+      "function": "0x489f5b",
+      "recordRva": "0x8bef3f",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x88f57",
+      "kind": "activity",
+      "phases": [
+        2087
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 369762899,
+      "name": "消灭田鼠",
+      "function": "0x4b8839",
+      "recordRva": "0x8bee93",
+      "eventFieldOffset": 112,
+      "storedOffset": "0xb7835",
+      "kind": "activity",
+      "phases": [
+        2052
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 369762913,
+      "name": "金甲战猿",
+      "function": "0x489c24",
+      "recordRva": "0x8bede7",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x88c20",
+      "kind": "activity",
+      "phases": [
+        2092
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 369433508,
+      "name": "造梦GM威廉",
+      "function": "0x48db3c",
+      "recordRva": "0x8c01f1",
+      "eventFieldOffset": 114,
+      "storedOffset": "0x8cb38",
+      "kind": "activity",
+      "phases": [
+        2090
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 370598923,
+      "name": "疯玩暑假GM",
+      "function": "0x4b7f78",
+      "recordRva": "0x8b8eb5",
+      "eventFieldOffset": 110,
+      "storedOffset": "0xb6f74",
+      "kind": "activity",
+      "phases": [
+        2089
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 370777550,
+      "name": "地藏之愿",
+      "function": "0x480d6a",
+      "recordRva": "0x8b7316",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x7fd66",
+      "kind": "activity",
+      "phases": [
+        2135
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 371088642,
+      "name": "浪里个浪",
+      "function": "0x4c6646",
+      "recordRva": "0x8b5ad2",
+      "eventFieldOffset": 104,
+      "storedOffset": "0xc5642",
+      "kind": "activity",
+      "phases": [
+        2136
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 369433509,
+      "name": "挑战屏翳",
+      "function": "0x49e13a",
+      "recordRva": "0x8c0145",
+      "eventFieldOffset": 112,
+      "storedOffset": "0x9d136",
+      "kind": "activity",
+      "phases": [
+        2121
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 371149055,
+      "name": "蟠桃盛会",
+      "function": "0x456c01",
+      "recordRva": "0x8b58dc",
+      "eventFieldOffset": 104,
+      "storedOffset": "0x55bfd",
+      "kind": "activity",
+      "phases": [
+        2140,
+        2141,
+        2174,
+        2175
+      ],
+      "alternatives": true,
+      "dynamic": true
+    },
+    {
+      "controlId": 371149108,
+      "name": "仙境危机",
+      "function": "0x45767b",
+      "recordRva": "0x8b578c",
+      "eventFieldOffset": 104,
+      "storedOffset": "0x56677",
+      "kind": "activity",
+      "phases": [
+        2139
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 371179537,
+      "name": "疯狂万圣节",
+      "function": "0x442abb",
+      "recordRva": "0x8b56e4",
+      "eventFieldOffset": 106,
+      "storedOffset": "0x41ab7",
+      "kind": "activity",
+      "phases": [
+        2035
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 371299709,
+      "name": "热闹圣诞节",
+      "function": "0x4c22a4",
+      "recordRva": "0x8b4fa4",
+      "eventFieldOffset": 106,
+      "storedOffset": "0xc12a0",
+      "kind": "activity",
+      "phases": [
+        1014
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 371333512,
+      "name": "谷仓鼠患",
+      "function": "0x4d323e",
+      "recordRva": "0x8b3669",
+      "eventFieldOffset": 104,
+      "storedOffset": "0xd223a",
+      "kind": "activity",
+      "phases": [
+        2152
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 371392572,
+      "name": "缉妖令-螃蟹",
+      "function": "0x489140",
+      "recordRva": "0x8b350a",
+      "eventFieldOffset": 106,
+      "storedOffset": "0x8813c",
+      "kind": "activity",
+      "phases": [
+        2164,
+        2165
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 372052359,
+      "name": "缉妖令-蜘蛛",
+      "function": "0x4ce2b0",
+      "recordRva": "0x8b18ee",
+      "eventFieldOffset": 106,
+      "storedOffset": "0xcd2ac",
+      "kind": "activity",
+      "phases": [
+        2156,
+        2157
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 371932642,
+      "name": "玉兔逐月",
+      "function": "0x4c6eb9",
+      "recordRva": "0x8b24fe",
+      "eventFieldOffset": 104,
+      "storedOffset": "0xc5eb5",
+      "kind": "activity",
+      "phases": [
+        2161
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 371992399,
+      "name": "福果来",
+      "function": "0x46e56e",
+      "recordRva": "0x8b1b03",
+      "eventFieldOffset": 102,
+      "storedOffset": "0x6d56a",
+      "kind": "activity",
+      "phases": [
+        2166
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 372070188,
+      "name": "魔渊诛邪",
+      "function": "0x48e653",
+      "recordRva": "0x8b15a3",
+      "eventFieldOffset": 104,
+      "storedOffset": "0x8d64f",
+      "kind": "activity",
+      "phases": [
+        0
+      ],
+      "alternatives": true,
+      "dynamic": false
+    },
+    {
+      "controlId": 372263364,
+      "name": "极乐试炼",
+      "function": "0x457218",
+      "recordRva": "0x8b070a",
+      "eventFieldOffset": 104,
+      "storedOffset": "0x56214",
+      "kind": "activity",
+      "phases": [
+        2173
+      ],
+      "alternatives": true,
+      "dynamic": false
+    }
+  ],
+  "maps": [
+    {
+      "mapId": 2085,
+      "name": "年兽",
+      "bossNotices": 1,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2061,2062,2085",
+      "quotaId": 2085
+    },
+    {
+      "mapId": 2033,
+      "name": "广寒宫",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2033",
+      "quotaId": 2033
+    },
+    {
+      "mapId": 2057,
+      "name": "广寒宫",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2057",
+      "quotaId": 2057
+    },
+    {
+      "mapId": 2083,
+      "name": "造梦花园",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2083,2084",
+      "quotaId": 2083
+    },
+    {
+      "mapId": 2084,
+      "name": "造梦花园",
+      "bossNotices": 2,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2083,2084",
+      "quotaId": 2084
+    },
+    {
+      "mapId": 2081,
+      "name": "刑天",
+      "bossNotices": 2,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 1,
+      "quotaPool": "quota:2050,2051,2081",
+      "quotaId": 2081
+    },
+    {
+      "mapId": 2029,
+      "name": "解救牛郎",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2029",
+      "quotaId": 2029
+    },
+    {
+      "mapId": 2055,
+      "name": "解救织女",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2055",
+      "quotaId": 2055
+    },
+    {
+      "mapId": 2087,
+      "name": "造梦玄女",
+      "bossNotices": 1,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2086,2087",
+      "quotaId": 2087
+    },
+    {
+      "mapId": 2052,
+      "name": "打田鼠",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2052",
+      "quotaId": 2052
+    },
+    {
+      "mapId": 2092,
+      "name": "金甲战猿",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2091,2092",
+      "quotaId": 2092
+    },
+    {
+      "mapId": 2090,
+      "name": "GM威廉",
+      "bossNotices": 1,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2063,2090",
+      "quotaId": 2090
+    },
+    {
+      "mapId": 2089,
+      "name": "GM威廉",
+      "bossNotices": 1,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2053,2089",
+      "quotaId": 2089
+    },
+    {
+      "mapId": 2135,
+      "name": "地藏之愿",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2135",
+      "quotaId": 2135,
+      "scoreRange": [
+        468,
+        468
+      ]
+    },
+    {
+      "mapId": 2136,
+      "name": "夏日冲浪",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2136",
+      "quotaId": 2136,
+      "scoreRange": [
+        11000,
+        12888
+      ],
+      "minimumDelayMs": 10000
+    },
+    {
+      "mapId": 2121,
+      "name": "地狱锁云阁",
+      "bossNotices": 1,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 1,
+      "quotaPool": "quota:2064,2065,2066,2121",
+      "quotaId": 2121
+    },
+    {
+      "mapId": 2140,
+      "name": "突发事件",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 1,
+      "quotaPool": "quota:2140,2141,2174,2175",
+      "quotaId": 2140,
+      "activityReward": "xian-jin",
+      "dynamicActivity": true
+    },
+    {
+      "mapId": 2141,
+      "name": "突发事件",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 1,
+      "quotaPool": "quota:2140,2141,2174,2175",
+      "quotaId": 2141,
+      "activityReward": "xian-jin",
+      "dynamicActivity": true
+    },
+    {
+      "mapId": 2174,
+      "name": "突发事件",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 1,
+      "quotaPool": "quota:2140,2141,2174,2175",
+      "quotaId": 2174,
+      "activityReward": "xian-jin",
+      "dynamicActivity": true
+    },
+    {
+      "mapId": 2175,
+      "name": "突发事件",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 1,
+      "quotaPool": "quota:2140,2141,2174,2175",
+      "quotaId": 2175,
+      "activityReward": "xian-jin",
+      "dynamicActivity": true
+    },
+    {
+      "mapId": 2139,
+      "name": "仙境危机",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 1,
+      "quotaPool": "quota:2138,2139",
+      "quotaId": 2139,
+      "activityReward": "xian-jin"
+    },
+    {
+      "mapId": 2035,
+      "name": "万圣节",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2035",
+      "quotaId": 2035
+    },
+    {
+      "mapId": 1014,
+      "name": "圣诞跑酷",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 3,
+      "quotaPool": "quota:1014",
+      "quotaId": 1014
+    },
+    {
+      "mapId": 2152,
+      "name": "谷仓鼠患",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2151,2152,2153",
+      "quotaId": 2152,
+      "scoreRange": [
+        11000,
+        12888
+      ],
+      "activityReward": "gu-cang"
+    },
+    {
+      "mapId": 2164,
+      "name": "千年蟹精",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 1,
+      "quotaPool": "quota:2164,2165",
+      "quotaId": 2164
+    },
+    {
+      "mapId": 2165,
+      "name": "千年蟹精",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 1,
+      "quotaPool": "quota:2164,2165",
+      "quotaId": 2165
+    },
+    {
+      "mapId": 2156,
+      "name": "蛛洞伏妖",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 1,
+      "quotaPool": "quota:2156,2157",
+      "quotaId": 2156
+    },
+    {
+      "mapId": 2157,
+      "name": "蛛洞伏妖",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 1,
+      "quotaPool": "quota:2156,2157",
+      "quotaId": 2157
+    },
+    {
+      "mapId": 2161,
+      "name": "玉兔逐月",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2161",
+      "quotaId": 2161,
+      "scoreRange": [
+        4100,
+        4299
+      ],
+      "activityReward": "dump"
+    },
+    {
+      "mapId": 2166,
+      "name": "福果来",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "quotaLimit": 1,
+      "quotaPool": "quota:2166",
+      "quotaId": 2166,
+      "scoreRange": [
+        605,
+        752
+      ],
+      "activityReward": "dump"
+    },
+    {
+      "mapId": 0,
+      "name": "魔渊诛邪",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "workflow": "zhu-xie"
+    },
+    {
+      "mapId": 2173,
+      "name": "曼陀罗华",
+      "bossNotices": 0,
+      "requiresSpecialEntrance": true,
+      "activityReward": "treasure"
+    }
+  ],
+  "notes": [
+    "All 25 bindings come from original UI event callback offset + 0x401004.",
+    "GM威廉 UI maps2090; 暑假GM UI maps2089.",
+    "GuangHan option1=2033,default2=2057; flower/crab/spider defaultnightmare.",
+    "PanTao getPanTaoActInfo(clear=1), panTaoAct.event[0] two map IDs; allow only pairs2140/2141 or2174/2175, query for each complete original single execution.",
+    "XianJin2139 optional useItem1(169000001,1), fallback20x143300021; successful use adds143400004; count only actual returned items.",
+    "GuCang original post-loop claim executed after each original single execution (one configured round).",
+    "ZhuXie native48e653 open->map.exit->bossDead->end(bossHp=0); public StartGameCmd25042.curRecord->ZhuXProxy6680.zhuXie proves progress source; hard stop at8.",
+    "No points branches. No live game actions during verification.",
+    "Public ZhuXieModule34380 displays cur+1 as next challenge, confirming cur>=8 must block starting challenge9."
+  ],
+  "liveVerifiedPerEntrance": false,
+  "uiEventBindingsRechecked": true
+}

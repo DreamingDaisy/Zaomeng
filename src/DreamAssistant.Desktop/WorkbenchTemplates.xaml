@@ -1,0 +1,260 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:local="clr-namespace:DreamAssistant.Desktop"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Style x:Key="TagPill" TargetType="Border">
+    <Setter Property="CornerRadius" Value="4"/>
+    <Setter Property="Padding" Value="7,2"/>
+    <Setter Property="Background" Value="{DynamicResource ElevatedBrush}"/>
+    <Setter Property="VerticalAlignment" Value="Center"/>
+    <Setter Property="HorizontalAlignment" Value="Left"/>
+  </Style>
+  <Style x:Key="RowName" TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
+    <Setter Property="FontSize" Value="13"/>
+    <Setter Property="FontWeight" Value="SemiBold"/>
+    <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
+    <Setter Property="VerticalAlignment" Value="Center"/>
+  </Style>
+  <Style x:Key="RowMeta" TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
+    <Setter Property="FontSize" Value="12"/>
+    <Setter Property="Foreground" Value="{DynamicResource MutedBrush}"/>
+    <Setter Property="VerticalAlignment" Value="Center"/>
+  </Style>
+
+  <DataTemplate x:Key="InventoryRow">
+    <DockPanel Margin="10,9">
+      <Image DockPanel.Dock="Left" Source="{Binding Picture}" Width="32" Height="32" Margin="0,0,10,0">
+        <Image.Style>
+          <Style TargetType="Image">
+            <Style.Triggers>
+              <Trigger Property="Source" Value="{x:Null}"><Setter Property="Visibility" Value="Collapsed"/></Trigger>
+            </Style.Triggers>
+          </Style>
+        </Image.Style>
+      </Image>
+      <Border DockPanel.Dock="Right" Style="{StaticResource TagPill}" Background="{DynamicResource TintBrush}" Margin="8,0,0,0">
+        <TextBlock Text="{Binding Item.Quantity, StringFormat=× {0:N0}}" FontFamily="{DynamicResource MonoFont}"
+                   FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}"/>
+      </Border>
+      <Grid HorizontalAlignment="Left">
+        <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+        <TextBlock Text="{Binding Item.Name}" Style="{StaticResource RowName}"/>
+        <Border Grid.Column="1" Margin="9,0,0,0" Style="{StaticResource TagPill}">
+          <TextBlock Text="{Binding Item.Category}" Style="{StaticResource RowMeta}"/>
+        </Border>
+      </Grid>
+    </DockPanel>
+  </DataTemplate>
+
+  <DataTemplate x:Key="OrganizerRow">
+    <Grid Height="42" Margin="0,0,10,0">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="34"/><ColumnDefinition/><ColumnDefinition Width="96"/>
+        <ColumnDefinition Width="86"/><ColumnDefinition Width="90"/>
+      </Grid.ColumnDefinitions>
+      <CheckBox Margin="9,0,0,0" VerticalAlignment="Center" AutomationProperties.Name="{Binding SelectLabel}"
+                IsChecked="{Binding Included, Mode=TwoWay}" IsEnabled="{Binding CanInclude}"/>
+      <Grid Grid.Column="1" HorizontalAlignment="Left" Margin="0,0,6,0">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+        <StackPanel Orientation="Horizontal">
+          <Ellipse Width="7" Height="7" Fill="{Binding RarityDotBrush}" Margin="0,0,7,0"/>
+          <Image Source="{Binding GearPicture}" Width="26" Height="26" Margin="0,0,6,0">
+            <Image.Style><Style TargetType="Image"><Style.Triggers>
+              <DataTrigger Binding="{Binding GearPicture}" Value="{x:Null}"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger>
+            </Style.Triggers></Style></Image.Style>
+          </Image>
+        </StackPanel>
+        <TextBlock Grid.Column="1" Style="{StaticResource RowName}" Text="{Binding Item.Name}" ToolTip="{Binding Label}"/>
+        <TextBlock Grid.Column="2" Style="{StaticResource RowMeta}" Margin="6,0,0,0" FontFamily="{DynamicResource MonoFont}" Text="{Binding LevelLabel}"/>
+      </Grid>
+      <Border Grid.Column="2" Style="{StaticResource TagPill}" Background="{Binding RarityBgBrush}">
+        <TextBlock FontSize="12" Foreground="{Binding RarityFgBrush}" Text="{Binding Quality}"/>
+      </Border>
+      <TextBlock Grid.Column="3" x:Name="Part" Style="{StaticResource RowMeta}" Text="{Binding PartLabel}"/>
+      <StackPanel Grid.Column="4" Orientation="Horizontal" HorizontalAlignment="Right">
+        <Path x:Name="Lock" Width="11" Height="11" Stretch="Uniform" Visibility="Collapsed" Margin="0,0,5,0"
+              Stroke="{DynamicResource MutedBrush}" StrokeThickness="1.25" StrokeLineJoin="Round"
+              Data="M2 6H12V14H2Z M4 6V4 A3 3 0 0 1 10 4V6 M7 9V11"/>
+        <TextBlock x:Name="Status" Style="{StaticResource RowMeta}" Text="{Binding LockLabel}" Foreground="{DynamicResource DimBrush}"/>
+      </StackPanel>
+    </Grid>
+    <DataTemplate.Triggers>
+      <DataTrigger Binding="{Binding Feathers}" Value="True">
+        <Setter TargetName="Part" Property="FontFamily" Value="{DynamicResource MonoFont}"/>
+      </DataTrigger>
+      <DataTrigger Binding="{Binding Item.Locked}" Value="True">
+        <Setter TargetName="Lock" Property="Visibility" Value="Visible"/>
+        <Setter TargetName="Status" Property="Foreground" Value="{DynamicResource MutedBrush}"/>
+      </DataTrigger>
+      <DataTrigger Binding="{Binding Item.Locked}" Value="{x:Null}">
+        <Setter TargetName="Status" Property="Foreground" Value="{DynamicResource ErrorBrush}"/>
+      </DataTrigger>
+    </DataTemplate.Triggers>
+  </DataTemplate>
+  <DataTemplate x:Key="ChecklistRow">
+    <TextBlock Text="{Binding}" Margin="6,5" FontSize="12" FontFamily="{DynamicResource MonoFont}" TextTrimming="CharacterEllipsis"/>
+  </DataTemplate>
+
+  <local:ShopPictureConverter x:Key="ShopPicture"/>
+  <DataTemplate x:Key="OfferRow">
+    <DockPanel ToolTip="{Binding Description}">
+      <Image x:Name="OfferIcon" Width="30" Height="30" Margin="6,0,0,0" AutomationProperties.Name="商城道具图">
+        <Image.Source>
+          <MultiBinding Converter="{StaticResource ShopPicture}" Mode="OneWay">
+            <Binding/>
+            <Binding Path="Tag" RelativeSource="{RelativeSource AncestorType=ListBox}"/>
+          </MultiBinding>
+        </Image.Source>
+      </Image>
+    <StackPanel Margin="9,8">
+      <DockPanel>
+        <TextBlock DockPanel.Dock="Right" Text="{Binding Price, StringFormat={}{0:N0}}" FontFamily="{DynamicResource MonoFont}"
+                   Margin="8,0,0,0" Foreground="{DynamicResource AccentBrush}" FontWeight="SemiBold"/>
+        <TextBlock Text="{Binding Name}" Style="{StaticResource RowName}"/>
+      </DockPanel>
+      <StackPanel Orientation="Horizontal" Margin="0,4,0,0">
+        <TextBlock Style="{StaticResource RowMeta}" FontFamily="{DynamicResource MonoFont}" Text="{Binding Id, StringFormat='#{0}'}"/>
+        <TextBlock x:Name="WeeklyLimit" Style="{StaticResource RowMeta}" Text="{Binding WeeklyLimit, StringFormat='  ·  每周限购 {0:N0} 份'}"/>
+        <TextBlock x:Name="PurchaseLimit" Style="{StaticResource RowMeta}" Text="{Binding PurchaseLimit, StringFormat='  ·  限购 {0:N0} 份'}"/>
+      </StackPanel>
+    </StackPanel>
+    </DockPanel>
+    <DataTemplate.Triggers>
+      <DataTrigger Binding="{Binding Source, ElementName=OfferIcon}" Value="{x:Null}"><Setter TargetName="OfferIcon" Property="Visibility" Value="Collapsed"/></DataTrigger>
+      <DataTrigger Binding="{Binding WeeklyLimit}" Value="{x:Null}"><Setter TargetName="WeeklyLimit" Property="Visibility" Value="Collapsed"/></DataTrigger>
+      <DataTrigger Binding="{Binding PurchaseLimit}" Value="{x:Null}"><Setter TargetName="PurchaseLimit" Property="Visibility" Value="Collapsed"/></DataTrigger>
+    </DataTemplate.Triggers>
+  </DataTemplate>
+  <DataTemplate x:Key="RecipeRow">
+    <StackPanel Margin="9,7">
+      <TextBlock Text="{Binding Name}" Style="{StaticResource RowName}"/>
+      <Border Style="{StaticResource TagPill}" Margin="0,4,0,0">
+        <StackPanel Orientation="Horizontal">
+          <TextBlock Style="{StaticResource RowMeta}" Text="{Binding Role}"/>
+          <TextBlock x:Name="Slot" Style="{StaticResource RowMeta}"/>
+          <TextBlock x:Name="Suite" Style="{StaticResource RowMeta}" Text="{Binding Suite, StringFormat=' · {0}'}"/>
+        </StackPanel>
+      </Border>
+    </StackPanel>
+    <DataTemplate.Triggers>
+      <DataTrigger Binding="{Binding Suite}" Value="{x:Null}"><Setter TargetName="Suite" Property="Visibility" Value="Collapsed"/></DataTrigger>
+      <DataTrigger Binding="{Binding Slot}" Value="weapon"><Setter TargetName="Slot" Property="Text" Value=" · 第一心法武器"/></DataTrigger>
+      <DataTrigger Binding="{Binding Slot}" Value="weaponTwo"><Setter TargetName="Slot" Property="Text" Value=" · 第二心法武器"/></DataTrigger>
+      <DataTrigger Binding="{Binding Slot}" Value="armor"><Setter TargetName="Slot" Property="Text" Value=" · 防具"/></DataTrigger>
+      <DataTrigger Binding="{Binding Slot}" Value="ornament"><Setter TargetName="Slot" Property="Text" Value=" · 饰品"/></DataTrigger>
+      <DataTrigger Binding="{Binding Kind}" Value="treasure"><Setter TargetName="Slot" Property="Text" Value="{Binding Variants.Count, StringFormat='法宝 · {0} 种配方'}"/></DataTrigger>
+    </DataTemplate.Triggers>
+  </DataTemplate>
+
+  <DataTemplate x:Key="ThemeSwatch">
+    <StackPanel Orientation="Horizontal">
+      <Border DataContext="{Binding Tag, RelativeSource={RelativeSource AncestorType=Button}}" Width="100" Height="58"
+              Background="{Binding [CanvasBrush]}" BorderBrush="{Binding [StrongLineBrush]}" BorderThickness="1" CornerRadius="5">
+        <Grid>
+          <Grid.ColumnDefinitions><ColumnDefinition Width="25"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+          <Border Background="{Binding [NavBrush]}" CornerRadius="4,0,0,4">
+            <StackPanel Margin="5,8">
+              <Border Height="7" Width="7" CornerRadius="2" Background="{Binding [AccentBrush]}" HorizontalAlignment="Left"/>
+              <Border Height="3" Margin="0,7,0,5" CornerRadius="1" Background="{Binding [AccentBrush]}"/>
+              <Border Height="3" CornerRadius="1" Background="{Binding [DimBrush]}"/>
+            </StackPanel>
+          </Border>
+          <StackPanel Grid.Column="1" Margin="7,8">
+            <Border Width="28" Height="4" CornerRadius="1" HorizontalAlignment="Left" Background="{Binding [TextBrush]}"/>
+            <Border Margin="0,6,0,5" Height="14" CornerRadius="2" Background="{Binding [CardBrush]}"
+                    BorderBrush="{Binding [LineBrush]}" BorderThickness="1"/>
+            <Border Width="21" Height="9" CornerRadius="2" HorizontalAlignment="Right" Background="{Binding [AccentBrush]}"/>
+          </StackPanel>
+        </Grid>
+      </Border>
+      <TextBlock Text="{Binding}" VerticalAlignment="Center" Margin="14,0,12,0" FontWeight="SemiBold"/>
+      <Path x:Name="Check" Style="{StaticResource Glyph}" Data="M1 7L6 12 15 2" Margin="0,0,4,0"
+            Visibility="Hidden" Stroke="{DynamicResource AccentBrush}" StrokeThickness="2"/>
+    </StackPanel>
+    <DataTemplate.Triggers>
+      <DataTrigger Binding="{Binding (local:UiProps.IsActive), RelativeSource={RelativeSource AncestorType=Button}}" Value="True">
+        <Setter TargetName="Check" Property="Visibility" Value="Visible"/>
+      </DataTrigger>
+    </DataTemplate.Triggers>
+  </DataTemplate>
+
+  <local:ComparisonFieldsConverter x:Key="ComparisonFields"/>
+  <DataTemplate x:Key="ComparisonRow">
+    <DockPanel DataContext="{Binding Converter={StaticResource ComparisonFields}}" Margin="6,6">
+      <Border DockPanel.Dock="Right" x:Name="Delta" Style="{StaticResource TagPill}" Margin="12,0,0,0" MinWidth="54">
+        <TextBlock x:Name="Amount" Text="{Binding Amount}" FontSize="13" FontWeight="Bold"
+                   FontFamily="{DynamicResource MonoFont}" TextAlignment="Center"/>
+      </Border>
+      <TextBlock Text="{Binding Label}" FontFamily="{DynamicResource MonoFont}" FontSize="12"
+                 TextWrapping="Wrap" VerticalAlignment="Center"/>
+    </DockPanel>
+    <DataTemplate.Triggers>
+      <DataTrigger Binding="{Binding DataContext.Sign, ElementName=Delta}" Value="+">
+        <Setter TargetName="Delta" Property="Background" Value="{DynamicResource SuccessTintBrush}"/>
+        <Setter TargetName="Amount" Property="Foreground" Value="{DynamicResource SuccessBrush}"/>
+      </DataTrigger>
+      <DataTrigger Binding="{Binding DataContext.Sign, ElementName=Delta}" Value="-">
+        <Setter TargetName="Delta" Property="Background" Value="{DynamicResource ErrorTintBrush}"/>
+        <Setter TargetName="Amount" Property="Foreground" Value="{DynamicResource ErrorBrush}"/>
+      </DataTrigger>
+    </DataTemplate.Triggers>
+  </DataTemplate>
+
+  <local:AuditFieldsConverter x:Key="AuditFields"/>
+  <DataTemplate x:Key="AuditRow">
+    <DockPanel DataContext="{Binding Converter={StaticResource AuditFields}}" Margin="6,7">
+      <Border x:Name="Result" Style="{StaticResource TagPill}" Background="{DynamicResource TintBrush}" Margin="0,0,10,0">
+        <TextBlock x:Name="Status" Text="{Binding [1]}" FontSize="12" Foreground="{DynamicResource WarningBrush}"/>
+      </Border>
+      <TextBlock TextWrapping="Wrap" VerticalAlignment="Center" FontFamily="{DynamicResource MonoFont}">
+        <Run Text="{Binding [0], Mode=OneWay}" Foreground="{DynamicResource MutedBrush}"/> · <Run Text="{Binding [2], Mode=OneWay}"/>
+      </TextBlock>
+    </DockPanel>
+    <DataTemplate.Triggers>
+      <DataTrigger Binding="{Binding Text, ElementName=Status}" Value="可迁移">
+        <Setter TargetName="Result" Property="Background" Value="{DynamicResource SuccessTintBrush}"/>
+        <Setter TargetName="Status" Property="Foreground" Value="{DynamicResource SuccessBrush}"/>
+      </DataTrigger>
+      <DataTrigger Binding="{Binding Text, ElementName=Status}" Value="键值冲突">
+        <Setter TargetName="Result" Property="Background" Value="{DynamicResource ErrorTintBrush}"/>
+        <Setter TargetName="Status" Property="Foreground" Value="{DynamicResource ErrorBrush}"/>
+      </DataTrigger>
+      <DataTrigger Binding="{Binding Text, ElementName=Status}" Value="值无效">
+        <Setter TargetName="Result" Property="Background" Value="{DynamicResource ErrorTintBrush}"/>
+        <Setter TargetName="Status" Property="Foreground" Value="{DynamicResource ErrorBrush}"/>
+      </DataTrigger>
+      <DataTrigger Binding="{Binding Text, ElementName=Status}" Value="达标">
+        <Setter TargetName="Result" Property="Background" Value="{DynamicResource SuccessTintBrush}"/>
+        <Setter TargetName="Status" Property="Foreground" Value="{DynamicResource SuccessBrush}"/>
+      </DataTrigger>
+      <DataTrigger Binding="{Binding Text, ElementName=Status}" Value="未达标">
+        <Setter TargetName="Result" Property="Background" Value="{DynamicResource ErrorTintBrush}"/>
+        <Setter TargetName="Status" Property="Foreground" Value="{DynamicResource ErrorBrush}"/>
+      </DataTrigger>
+    </DataTemplate.Triggers>
+  </DataTemplate>
+
+  <DataTemplate x:Key="CompanionName">
+    <DockPanel Margin="8,0,4,0">
+      <Image x:Name="Portrait" Width="28" Height="28" Margin="0,0,6,0" Source="{Binding Portrait}" />
+      <TextBlock Text="{Binding Companion.Name}" ToolTip="{Binding Companion.Name}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+    </DockPanel>
+    <DataTemplate.Triggers>
+      <DataTrigger Binding="{Binding Portrait}" Value="{x:Null}"><Setter TargetName="Portrait" Property="Visibility" Value="Collapsed"/></DataTrigger>
+    </DataTemplate.Triggers>
+  </DataTemplate>
+  <DataTemplate x:Key="CompanionStatus">
+    <Border x:Name="Badge" Style="{StaticResource TagPill}" Margin="8,0,0,0" Background="Transparent">
+      <TextBlock x:Name="Label" Text="{Binding Status}" Style="{StaticResource RowMeta}"/>
+    </Border>
+    <DataTemplate.Triggers>
+      <DataTrigger Binding="{Binding Status}" Value="达标">
+        <Setter TargetName="Badge" Property="Background" Value="{DynamicResource SuccessTintBrush}"/>
+        <Setter TargetName="Label" Property="Foreground" Value="{DynamicResource SuccessBrush}"/>
+      </DataTrigger>
+      <DataTrigger Binding="{Binding Status}" Value="资质缺失">
+        <Setter TargetName="Badge" Property="Background" Value="{DynamicResource TintBrush}"/>
+        <Setter TargetName="Label" Property="Foreground" Value="{DynamicResource WarningBrush}"/>
+      </DataTrigger>
+    </DataTemplate.Triggers>
+  </DataTemplate>
+</ResourceDictionary>

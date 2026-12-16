@@ -1,0 +1,93 @@
+{
+  "revision": "0.13.1",
+  "rdataSha256": "801d65edf859e2945db14d4cce91276fcb14bf6d462f49bcc5e0065b980b3a9d",
+  "cause": "Entry-only nightmare execution omitted the separate reward-bearing boss room. This is an execution omission, not a zero-drop projection.",
+  "scope": "Six active boss-room chains; preserve 460/461 and 515/516. Do not add deprecated 10250/10280/10290 daily-wrapper alternatives to manual maps whose nextId=-1.",
+  "genericNextField": "/nextId -> model+0x14 at 0x463578..0x46365a; 0x43f23d -> 0x43f8cd -> 0x4404f6. Only the two audited hidden boss doors are added, never neighbouring overworld maps.",
+  "chains": [
+    {
+      "root": 501,
+      "boss": 10260,
+      "call": "0x483ab5",
+      "name": "噩梦通冥铁索-BOSS",
+      "bossNotices": 1,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1721,
+          "sha256": "987888e8422ce83134c027fe23b7656e88a1f08f91b15d7037c10d5931ed6a80"
+        }
+      ],
+      "entryCost": 60,
+      "continuationCost": 0
+    },
+    {
+      "root": 504,
+      "boss": 10300,
+      "call": "0x480d31",
+      "name": "噩梦岁暮荒园-BOSS",
+      "bossNotices": 1,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1741,
+          "sha256": "37861692e57dba6c0a75dd10281e480f3d7746f83bb7ceac8dee8bcabf459513"
+        }
+      ],
+      "entryCost": 60,
+      "continuationCost": 0
+    },
+    {
+      "root": 507,
+      "boss": 10350,
+      "call": "0x44c3ac",
+      "name": "噩梦叶妖沙华-BOSS",
+      "bossNotices": 1,
+      "noticeSources": [
+        {
+          "bossNotices": 1,
+          "constantBytes": 1744,
+          "sha256": "4c7d8b60a757a200c73f0e4b18a922866dcfc0d47c6df6d32acc56cbb7501e5d"
+        }
+      ],
+      "entryCost": 60,
+      "continuationCost": 0
+    },
+    {
+      "root": 510,
+      "boss": 10360,
+      "call": "0x44a04e -> 0x4404f6",
+      "name": "噩梦摆渡冥将-BOSS",
+      "bossNotices": 0,
+      "noticeSources": [
+        {
+          "bossNotices": 0,
+          "constantBytes": 517,
+          "sha256": "faa090a6ef48b7362ad9b09996e1509a0a2d094cc43ba51cda51d6f08e6db1b6"
+        }
+      ],
+      "entryCost": 60,
+      "continuationCost": 0
+    },
+    {
+      "root": 513,
+      "boss": 10390,
+      "call": "0x48e3ab",
+      "name": "噩梦幽冥鬼子-BOSS",
+      "bossNotices": 0,
+      "noticeSources": [],
+      "entryCost": 60,
+      "continuationCost": 0
+    },
+    {
+      "root": 601,
+      "boss": 10400,
+      "call": "0x4f48af -> 0x4404f6",
+      "name": "噩梦伏藏龙-BOSS",
+      "bossNotices": 0,
+      "noticeSources": [],
+      "entryCost": 60,
+      "continuationCost": 0
+    }
+  ]
+}

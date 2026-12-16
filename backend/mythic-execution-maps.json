@@ -1,0 +1,150 @@
+[
+  {
+    "mapId": 90001,
+    "name": "逆星台",
+    "bossNotices": 0,
+    "staminaCost": 0,
+    "quotaId": 90001,
+    "quotaLimit": 10,
+    "quotaPool": "quota:90001,90002,90003,90004,90005,90006,90007,90008,90009,90010,90011,90012",
+    "quotaPeriod": "weekly"
+  },
+  {
+    "mapId": 90008,
+    "name": "厄夜地宫",
+    "bossNotices": 0,
+    "staminaCost": 0,
+    "quotaId": 90008,
+    "quotaLimit": 10,
+    "quotaPool": "quota:90001,90002,90003,90004,90005,90006,90007,90008,90009,90010,90011,90012",
+    "quotaPeriod": "weekly"
+  },
+  {
+    "mapId": 90012,
+    "name": "云水镜",
+    "bossNotices": 1,
+    "staminaCost": 0,
+    "quotaId": 90012,
+    "quotaLimit": 10,
+    "quotaPool": "quota:90001,90002,90003,90004,90005,90006,90007,90008,90009,90010,90011,90012",
+    "quotaPeriod": "weekly"
+  },
+  {
+    "mapId": 9001,
+    "name": "逆星台",
+    "bossNotices": 1,
+    "staminaCost": 120
+  },
+  {
+    "mapId": 9002,
+    "name": "碧落海",
+    "bossNotices": 1,
+    "staminaCost": 120
+  },
+  {
+    "mapId": 9003,
+    "name": "碧落海-隐藏",
+    "bossNotices": 1,
+    "staminaCost": 0,
+    "continuation": true,
+    "previousMap": 9002
+  },
+  {
+    "mapId": 9004,
+    "name": "浩瀚舍沙",
+    "bossNotices": 1,
+    "staminaCost": 120
+  },
+  {
+    "mapId": 9005,
+    "name": "曼陀罗崖",
+    "bossNotices": 0,
+    "staminaCost": 120
+  },
+  {
+    "mapId": 9006,
+    "name": "曼陀罗崖BOSS",
+    "bossNotices": 1,
+    "staminaCost": 0,
+    "continuation": true,
+    "previousMap": 9005
+  },
+  {
+    "mapId": 9007,
+    "name": "无极深渊",
+    "bossNotices": 1,
+    "staminaCost": 120
+  },
+  {
+    "mapId": 9008,
+    "name": "无极深渊-隐藏",
+    "bossNotices": 1,
+    "staminaCost": 0,
+    "continuation": true,
+    "previousMap": 9007
+  },
+  {
+    "mapId": 9009,
+    "name": "厄夜地宫",
+    "bossNotices": 0,
+    "staminaCost": 120
+  },
+  {
+    "mapId": 9011,
+    "name": "厄夜地宫BOSS",
+    "bossNotices": 1,
+    "staminaCost": 0,
+    "continuation": true,
+    "previousMap": 9009
+  },
+  {
+    "mapId": 9012,
+    "name": "神域金木",
+    "bossNotices": 0,
+    "staminaCost": 120
+  },
+  {
+    "mapId": 9013,
+    "name": "神域金木BOSS",
+    "bossNotices": 1,
+    "staminaCost": 0,
+    "continuation": true,
+    "previousMap": 9012
+  },
+  {
+    "mapId": 9014,
+    "name": "永生泉",
+    "bossNotices": 0,
+    "staminaCost": 120
+  },
+  {
+    "mapId": 9015,
+    "name": "永生泉BOSS",
+    "bossNotices": 1,
+    "staminaCost": 0,
+    "continuation": true,
+    "previousMap": 9014
+  },
+  {
+    "mapId": 9016,
+    "name": "永生泉-隐藏",
+    "bossNotices": 1,
+    "staminaCost": 0,
+    "continuation": true,
+    "previousMap": 9014
+  },
+  {
+    "mapId": 9017,
+    "name": "云水镜",
+    "bossNotices": 0,
+    "staminaCost": 120
+  },
+  {
+    "mapId": 9018,
+    "name": "云水镜BOSS",
+    "bossNotices": 1,
+    "staminaCost": 0,
+    "continuation": true,
+    "previousMap": 9017
+  }
+]

@@ -1,0 +1,1013 @@
+{
+  "parser": "0x442bca and 0x44302c extract bossDead occurrence count; worker 0x4326d0..0x432928 sends skill/atk then 0x432bae finishDungeon. Per-map override is preferred over old base log: map50 override VA0x888ba0 ->0x4c2068 ->0x424ecd. Missing unparseable record uses original zero-initialized notice list.",
+  "rdataSha256": "801d65edf859e2945db14d4cce91276fcb14bf6d462f49bcc5e0065b980b3a9d",
+  "maps": [
+    {
+      "mapId": 1,
+      "originalCaption": "玄武门",
+      "canonicalName": "玄武门",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": true,
+          "constantBytes": 1511,
+          "constantSha256": "63ba4313fa44ecba715a622da40aaa7e733e905780287e421c49e4ff94b51ed8"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 2,
+      "originalCaption": "朱雀街",
+      "canonicalName": "朱雀街",
+      "bossNotices": 4,
+      "source": [
+        {
+          "bossNotices": 4,
+          "singleMapConstant": false,
+          "constantBytes": 223924,
+          "constantSha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 3,
+      "originalCaption": "未央宫",
+      "canonicalName": "未央宫",
+      "bossNotices": 0,
+      "source": [],
+      "defaultIfNoParseableRecord": true
+    },
+    {
+      "mapId": 4,
+      "originalCaption": "九华山麓",
+      "canonicalName": "九华山麓",
+      "bossNotices": 0,
+      "source": [],
+      "defaultIfNoParseableRecord": true
+    },
+    {
+      "mapId": 5,
+      "originalCaption": "双溪寺",
+      "canonicalName": "双溪寺",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1506,
+          "constantSha256": "0113aab299dead3cc811fddee7210b75651d2a8b162d290ea9b6fb1a3ab87f25"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 6,
+      "originalCaption": "神光金岭",
+      "canonicalName": "神光金岭",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1606,
+          "constantSha256": "05b9ea6691530d26d1331ef8c6253ed3028e701353ca9393c37f05a1ea67e0d8"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 7,
+      "originalCaption": "普陀山脚 ",
+      "canonicalName": "普陀山脚",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1606,
+          "constantSha256": "52da485ca6354310954cc4ac2074d9388391f3b74124735b000d61d8778c27b7"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 8,
+      "originalCaption": "九龙宝殿",
+      "canonicalName": "九龙宝殿",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1586,
+          "constantSha256": "e2219f62a0e98dab3b3ca86d218c4da1a3e1de2c72964e4b09f921f9e5d20f79"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 9,
+      "originalCaption": "法华灵洞",
+      "canonicalName": "法华灵洞",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2217,
+          "constantSha256": "b6ae74477fe876f9b6d512ebdf7139d3d05ad272bcfab65f4cf644e85ce04c4c"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 10,
+      "originalCaption": "峨眉山道 ",
+      "canonicalName": "峨眉山道",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1669,
+          "constantSha256": "d64960a16b99ec993c92b19a1f30da28e1a507645f6e846790bbf080a11ee176"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 11,
+      "originalCaption": "清音阁",
+      "canonicalName": "清音阁",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1709,
+          "constantSha256": "ad541938ef70f5395630d83f61ef54bb1f941e9d52eec2b06541a9bd757d5ebb"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 12,
+      "originalCaption": "金顶云海",
+      "canonicalName": "金顶云海",
+      "bossNotices": 2,
+      "source": [
+        {
+          "bossNotices": 2,
+          "singleMapConstant": false,
+          "constantBytes": 223924,
+          "constantSha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 13,
+      "originalCaption": "五台山口",
+      "canonicalName": "五台山口",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1810,
+          "constantSha256": "4ece88da41f06bef0cc721e349f8b5043403acc5bbc6dbf9d35962678a7859e2"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 14,
+      "originalCaption": "锦绣峰",
+      "canonicalName": "锦绣峰",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1470,
+          "constantSha256": "49ecc2247e6e13e571383732368d5e938342b4eef6cfa20974ed0f5147415a02"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 15,
+      "originalCaption": "万佛朝堂",
+      "canonicalName": "万佛朝阁",
+      "bossNotices": 2,
+      "source": [
+        {
+          "bossNotices": 2,
+          "singleMapConstant": true,
+          "constantBytes": 1915,
+          "constantSha256": "ef550274c963ac81e152b90f38889bef543e7832d66874f61eccbb3d749a7dfb"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 16,
+      "originalCaption": "冥海",
+      "canonicalName": "冥海",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": true,
+          "constantBytes": 540,
+          "constantSha256": "4ff7253feef7955072d9462bddca0e2e5602974303a0a5489201a66ea1676e80"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 17,
+      "originalCaption": "金沙村 ",
+      "canonicalName": "金沙村",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": false,
+          "constantBytes": 223924,
+          "constantSha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 18,
+      "originalCaption": "百仙园",
+      "canonicalName": "百仙园",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1970,
+          "constantSha256": "00bbc79b8c96806ce561690e6112235f978dd26c2b0b9889427b210ad7b05cfe"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 19,
+      "originalCaption": "傲来国",
+      "canonicalName": "傲来国",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2741,
+          "constantSha256": "2f9c2fb60279495cdcbb603e67bc16f1c7f47ba24c2588398e697aec14b93957"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 20,
+      "originalCaption": "花果山",
+      "canonicalName": "花果山",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 2050,
+          "constantSha256": "a1a6e9d9d88b589fbc56c3da344b07cbf9b8e1169f2172e734c445c3d5909932"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 21,
+      "originalCaption": "水帘洞",
+      "canonicalName": "水帘洞",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 2070,
+          "constantSha256": "7fa764ffecbef9d26b4d4e9538bd80e966340d96d7e8d587f546abab1acbcd06"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 22,
+      "originalCaption": "桃花谷",
+      "canonicalName": "桃花谷",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1330,
+          "constantSha256": "1e51e3de53b8a23780e19e4d4f2fb972836e5ddd53cab551e54d6dc9fb969c69"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 23,
+      "originalCaption": "蝙蝠窟 ",
+      "canonicalName": "蝙蝠窟",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 6405,
+          "constantSha256": "403c7885d655346b6477062bf654171db6d41615dbc32bb6bff52ff3d6bcce98"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 24,
+      "originalCaption": "七星洞",
+      "canonicalName": "七星洞",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 2170,
+          "constantSha256": "695ff7465dabbe9999734402f7936d73d3f659d05c444ba3b8ee3b80e70d6ea0"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 25,
+      "originalCaption": "万妖穴",
+      "canonicalName": "万妖穴",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 2172,
+          "constantSha256": "48c7441be6011cf110601754cc06562b702f37e9e40ba67d1f5d036d038304fe"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 26,
+      "originalCaption": "琉璃宫 ",
+      "canonicalName": "琉璃宫",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 2010,
+          "constantSha256": "e4c4f3e94e7e2393ce94a08e56b92fdcf00429c65cca883ba33af08d7088626a"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 27,
+      "originalCaption": "金玉宫",
+      "canonicalName": "金玉宫",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 2050,
+          "constantSha256": "119e25cea32350f0bbd42161bd9443c6b5622663397da9eb79e36a8a7d6a82bf"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 28,
+      "originalCaption": "浮天台",
+      "canonicalName": "浮天台",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 2010,
+          "constantSha256": "79b7533e0234d62b9f379f95185f178e65806099fd2d02277cf066c220b71b49"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 29,
+      "originalCaption": "云川",
+      "canonicalName": "云川",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": true,
+          "constantBytes": 547,
+          "constantSha256": "17a9b2506c4cebbce6faf37eb6f10afe7f09004ad979716c35beb2a01260e879"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 30,
+      "originalCaption": "苍梧渊",
+      "canonicalName": "苍梧渊",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1710,
+          "constantSha256": "ca837bc319ebfd3ce4471f07d040e4d8e52b2fb939892bcd83e0081c6d184993"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 31,
+      "originalCaption": "寒山坡",
+      "canonicalName": "寒山坡",
+      "bossNotices": 2,
+      "source": [
+        {
+          "bossNotices": 2,
+          "singleMapConstant": false,
+          "constantBytes": 2825,
+          "constantSha256": "e32a47eb63ce0065d93e0c54e8bedc6ba2471d103c76d28e5fcdbeff17ec4572"
+        },
+        {
+          "bossNotices": 2,
+          "singleMapConstant": true,
+          "constantBytes": 2096,
+          "constantSha256": "1e1a88a78c703cecffef040e38668c321a317c7635d825f5dff0bb0e1405489f"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 32,
+      "originalCaption": "冻天",
+      "canonicalName": "冻天",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 2111,
+          "constantSha256": "71df08e745d43b84c38c0dd0056c07f95a907c7a36a46d3d3d496a437bd6bf8d"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 33,
+      "originalCaption": "蜃楼城",
+      "canonicalName": "蜃楼城",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1891,
+          "constantSha256": "f982e9f5abb4f8f595269a8340c5abbee35c557d00e01eeb81cbff8fd627f71e"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 34,
+      "originalCaption": "幻境阁",
+      "canonicalName": "幻境阁",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 8172,
+          "constantSha256": "76fa07d85c7249c88230f8168be41539695ad4169835e9183cd2e8ffd1eb3c7b"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 35,
+      "originalCaption": "壶中洞天",
+      "canonicalName": "壶中洞天",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 2351,
+          "constantSha256": "b5278ddb52c527db9d2cfc65e3ab0c1abe5aef6979d3b43a501a631d1f812ec5"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 36,
+      "originalCaption": "夙夜径 ",
+      "canonicalName": "夙夜径",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 2191,
+          "constantSha256": "1af8a950a7b0cde8e4963a497b7156ae604755c104f56ecb924511c2e402c67e"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 37,
+      "originalCaption": "太虚星河",
+      "canonicalName": "太虚星河",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 2230,
+          "constantSha256": "42fe1150cdbfbe227cd71bd2dca9b80d0c4e95d35eee98601c51eb4466d46890"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 38,
+      "originalCaption": "钟暑极地",
+      "canonicalName": "钟晷极地",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 2132,
+          "constantSha256": "c96232a8dbcbed3ce80d20784f49496102712c1edc77b49fd85c80c763bd6aeb"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 39,
+      "originalCaption": "星域",
+      "canonicalName": "星域",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": false,
+          "constantBytes": 223924,
+          "constantSha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        },
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 19143,
+          "constantSha256": "8675584209795ea70c72a375bbb424a450c444f1690834a6392653ffdfeb66b3"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 40,
+      "originalCaption": "凌云渡",
+      "canonicalName": "凌云渡",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2466,
+          "constantSha256": "7c62ac23b25fecefc17ffe977a7e3bf4bf041a03ad5ac5b7361396aca6f71148"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 41,
+      "originalCaption": "蓝毗尼园",
+      "canonicalName": "蓝毗尼园",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1872,
+          "constantSha256": "2371536625ff64e27e7b5e8c92866c5a819720f417e3d4c32b992ffcc5777f91"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 42,
+      "originalCaption": "菩提道场",
+      "canonicalName": "菩提道场",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 2132,
+          "constantSha256": "09e1e33b0b56a0f5d20ec0eb0825d8409c89b7a7df64ef8bf642494e5ce58329"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 43,
+      "originalCaption": "七叶树窟",
+      "canonicalName": "七叶树窟",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2680,
+          "constantSha256": "5b93d72a016086aaacab5a93d9bfcb7853a2d791ff8b669dd35387e88f35f226"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 44,
+      "originalCaption": "寒暑水",
+      "canonicalName": "寒暑水",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 1832,
+          "constantSha256": "19bee4b09ed55ca20cd029d92557812e37463c121c4e579d1c99621f792a1941"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 45,
+      "originalCaption": "幕山",
+      "canonicalName": "幕山",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": true,
+          "constantBytes": 5408,
+          "constantSha256": "55117083841b7be969e7d281710827027dfb60f5e0c35237617398f50a24de08"
+        },
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 6009,
+          "constantSha256": "74947d1370a6ed1081fd2bf4052beea5aa2acb106372a36850d80ce4abb4ebc1"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 46,
+      "originalCaption": "不周山",
+      "canonicalName": "不周山",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": true,
+          "constantBytes": 666,
+          "constantSha256": "0c8f8a4e5bd014d6d8fd4197458da3dfe8c9fad0808d40fcdbc03d3ee1fb7a7c"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 47,
+      "originalCaption": "孤魂岭 ",
+      "canonicalName": "孤魂岭",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2469,
+          "constantSha256": "484de4df0ab3abd63f0ccaa84a863a499aa69b0df685d500ca432ee8ec7c7cbe"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 48,
+      "originalCaption": "通冥铁索",
+      "canonicalName": "通冥铁索",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2817,
+          "constantSha256": "245a2d2eb8949712e386eba3ec63ab3f9a35f113db1a49749ed8a9cb89821ddc"
+        },
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2487,
+          "constantSha256": "be243c9e1258ce3c156403179661287e71f0e62532ba1af2026638a7798b6da0"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 49,
+      "originalCaption": "播冢山巅",
+      "canonicalName": "播冢山巅",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2392,
+          "constantSha256": "eac425d115c9ff40a542fd60cfb4ab91fc47b729211e2f468a6a19a1d2a4ef34"
+        },
+        {
+          "bossNotices": 0,
+          "singleMapConstant": true,
+          "constantBytes": 1834,
+          "constantSha256": "e761bbd6065a5003e856a9f6156a00052c5f9b87527b3b2f51c01485424d1662"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 50,
+      "originalCaption": "罗浮山",
+      "canonicalName": "罗浮山",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": false,
+          "constantBytes": 3093,
+          "constantSha256": "a81090ae665d50ccac8803f8d09cebb423cf045723090855bd19c36b799f9281"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 51,
+      "originalCaption": "岁暮荒园",
+      "canonicalName": "岁暮荒园",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2405,
+          "constantSha256": "efd36e210b83ae95ce14408cacf0bfa4234d506ad9b976b0fc726f28d84c6939"
+        },
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2549,
+          "constantSha256": "8a7f74113859b0c959ed3c39a3e445dbd95b3b4c88545fbb611a518907527f93"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 52,
+      "originalCaption": "梦影寺",
+      "canonicalName": "梦影寺",
+      "bossNotices": 1,
+      "source": [
+        {
+          "bossNotices": 1,
+          "singleMapConstant": true,
+          "constantBytes": 3020,
+          "constantSha256": "82a6a4a38b4ba6c24afeacec4474b407d99b9ab9b175c37c6ac51d6a527a1007"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 53,
+      "originalCaption": "抱犊山",
+      "canonicalName": "抱犊山",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 3443,
+          "constantSha256": "b75c61d7956bffe15c49ec8aca55dc6f2ea751bb187f35d584bc20ca979cd3e9"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 54,
+      "originalCaption": "彼岸花海",
+      "canonicalName": "彼岸花海",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2722,
+          "constantSha256": "115e2255f30f04ec37cfca0bf5d730cb2919472831daee22b59ac0dc4d7eca44"
+        },
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2875,
+          "constantSha256": "18df41183a977972cbcb9d29d368c5097f3758f0a653b280410cfa78ebae7e66"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 55,
+      "originalCaption": "往生路",
+      "canonicalName": "往生路",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": true,
+          "constantBytes": 2183,
+          "constantSha256": "4195605a155076b149ea11118a2942a6118f8f0e40ce42f0d22a85bb0905c058"
+        },
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2935,
+          "constantSha256": "ca4e621750d3aff36c3e28e35865967a7f0320cba237f4b4d3b3832e3249e7dc"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 56,
+      "originalCaption": "罗酆谷",
+      "canonicalName": "罗酆谷",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 1051,
+          "constantSha256": "e85bd50dbe01e62170f176d5ec0bad69a83f5638d26f10020ca52745af2255e2"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 57,
+      "originalCaption": "九泉",
+      "canonicalName": "九泉",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 1101,
+          "constantSha256": "2d3bc2b3a7a49c0933c914e0c8f212ce3269422e6f6635076c0569490a582c62"
+        },
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 1081,
+          "constantSha256": "d25ae1df3b8d220e7bfb76de00acd5d3853ac3f6c6535ac16902fcb712afc48f"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 58,
+      "originalCaption": "业火莲台",
+      "canonicalName": "业火莲台",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": true,
+          "constantBytes": 2081,
+          "constantSha256": "4e5c69f5a85f6087774c19083e0eaab1bc45025423e1722644dd889c07d16d96"
+        },
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 2906,
+          "constantSha256": "c2f0dbbf5723a5e93638459959ad668a37ae2ac021f05fba1ad0d2f1f6ce32fc"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 59,
+      "originalCaption": "桃止山",
+      "canonicalName": "桃止山",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 223924,
+          "constantSha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 60,
+      "originalCaption": "幽都鬼城",
+      "canonicalName": "幽都鬼城",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 223924,
+          "constantSha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 61,
+      "originalCaption": "万世冥阁",
+      "canonicalName": "万世冥阁",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 223924,
+          "constantSha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 62,
+      "originalCaption": "血河池",
+      "canonicalName": "血河池",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 223924,
+          "constantSha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 63,
+      "originalCaption": "天禄金山",
+      "canonicalName": "天禄金山",
+      "bossNotices": 0,
+      "source": [
+        {
+          "bossNotices": 0,
+          "singleMapConstant": false,
+          "constantBytes": 223924,
+          "constantSha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "defaultIfNoParseableRecord": false
+    },
+    {
+      "mapId": 64,
+      "originalCaption": "伏龙宝树",
+      "canonicalName": "伏龙宝树",
+      "bossNotices": 0,
+      "source": [],
+      "defaultIfNoParseableRecord": true
+    },
+    {
+      "mapId": 65,
+      "originalCaption": "金蟾宝宫",
+      "canonicalName": "金蟾宝宫",
+      "bossNotices": 0,
+      "source": [],
+      "defaultIfNoParseableRecord": true
+    }
+  ]
+}

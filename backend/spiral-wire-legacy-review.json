@@ -1,0 +1,158 @@
+{
+  "version": "0.21.6-preview1",
+  "nativeVersion": "12.6",
+  "rdataSha256": "f1d17e7c546a3d4d9e1735fc584ed8729af29204ccd6bbdcf9cd429d3c6b8983",
+  "route": "scene.copyHandler.createSinglePlayerCopy",
+  "samples": [
+    {
+      "sourceVA": "0x6d518f",
+      "body": {
+        "mid": "2007",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x6d544b",
+      "body": {
+        "mid": "2008",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x6d59ac",
+      "body": {
+        "mid": "2009",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x6d5f22",
+      "body": {
+        "mid": "2010",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x6d6483",
+      "body": {
+        "mid": "2011",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x6d6a05",
+      "body": {
+        "mid": "2012",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x6d6f86",
+      "body": {
+        "costGem": 0,
+        "mid": "2023"
+      }
+    },
+    {
+      "sourceVA": "0x704960",
+      "body": {
+        "mid": "2007",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x704c1c",
+      "body": {
+        "mid": "2011",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x70efed",
+      "body": {
+        "mid": "2007",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x70f2a9",
+      "body": {
+        "costGem": 0,
+        "mid": "2023"
+      }
+    },
+    {
+      "sourceVA": "0x869229",
+      "body": {
+        "mid": "2007",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x8694e6",
+      "body": {
+        "mid": "2012",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x877ef8",
+      "body": {
+        "mid": "2007",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x8781b4",
+      "body": {
+        "mid": "2008",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x890882",
+      "body": {
+        "mid": "2007",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x890b56",
+      "body": {
+        "mid": "2009",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x89aebd",
+      "body": {
+        "mid": "2007",
+        "costGem": 0
+      }
+    },
+    {
+      "sourceVA": "0x89b17a",
+      "body": {
+        "mid": "2010",
+        "costGem": 0
+      }
+    }
+  ],
+  "nativeMidType": "string",
+  "previousMidType": "number",
+  "nativeFreeJsonBytes": 26,
+  "previousFreeJsonBytes": 24,
+  "affectedIds": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2023
+  ],
+  "publicTaskMapIdType": "integer, unchanged",
+  "previousLiveObservation": "0.21.5 same-connector recordLeave/entry/enterScene succeeded; child create still returned500 with invalid parameter/state classification",
+  "liveGameAcceptanceTested": false,
+  "interpretationSupersededBy": "spiral-runtime-legacy-review.json"
+}

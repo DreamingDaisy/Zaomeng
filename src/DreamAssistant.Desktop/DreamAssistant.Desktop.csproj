@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>造梦行囊</AssemblyName>
+    <Product>造梦行囊</Product>
+    <Description>造梦西游4日常与物资工具</Description>
+  </PropertyGroup>
+  <ItemGroup><Resource Include="Assets\app.ico" /></ItemGroup>
+  <ItemGroup><ProjectReference Include="../DreamAssistant.Core/DreamAssistant.Core.csproj" /></ItemGroup>
+  <ItemGroup><PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4314.35" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Auth/OfficialPageBridge.js" LogicalName="DreamAssistant.Auth.OfficialPageBridge.js" /></ItemGroup>
+  <ItemGroup>
+    <Content Include="../DreamAssistant.Core/Data/crafting-recipes.json" Link="backend/crafting-recipes.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../backend/*.py" Exclude="../../backend/test_*.py">
+      <Link>backend/%(Filename)%(Extension)</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory><CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="../../backend/*.json;../../backend/*LICENSE*;../../backend/*.md">
+      <Link>backend/%(Filename)%(Extension)</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory><CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+</Project>

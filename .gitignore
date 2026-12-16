@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+**/UserData/
+check-data/
+
+**/__pycache__/
+*.pyc
+backend/runtime/
+
+local-feed/
+.vs/
+*.user

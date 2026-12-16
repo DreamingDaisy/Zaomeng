@@ -1,0 +1,2255 @@
+{
+  "gameVersion": 587,
+  "sourceSha256": "57139ad6c4cac1476f57b165cdd9d6fdc4b4aab61ce0e1905cfa8b253da9e45c",
+  "collectPowerMaximum": 600,
+  "vipSweepMaximum": {
+    "0": 60,
+    "1": 70,
+    "2": 80,
+    "3": 90,
+    "4": 100,
+    "5": 110,
+    "6": 120,
+    "7": 120,
+    "8": 120
+  },
+  "quotas": [
+    {
+      "id": 1008,
+      "name": "雪地跑酷",
+      "family": "副本",
+      "limit": 5,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 1023,
+      "name": "雪地跑酷",
+      "family": "副本",
+      "limit": 5,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 1014,
+      "name": "圣诞跑酷",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2001,
+      "name": "悲鸣冰川",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2001,
+        2132
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2003,
+      "name": "福星",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2004,
+      "name": "悲鸣冰川2",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2005,
+      "name": "悲鸣冰川3",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2006,
+      "name": "悲鸣冰川4",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2132,
+      "name": "悲鸣冰川",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2001,
+        2132
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2026,
+      "name": "悲鸣冰川",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2026,
+        2133
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2028,
+      "name": "悲鸣冰川6",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2031,
+      "name": "悲鸣冰川7",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2032,
+      "name": "悲鸣冰川8",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2133,
+      "name": "悲鸣冰川",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2026,
+        2133
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2044,
+      "name": "悲鸣冰川",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2044,
+        2134
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2045,
+      "name": "悲鸣冰川9-2",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2047,
+      "name": "悲鸣冰川9-3",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2048,
+      "name": "悲鸣冰川9-4",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2134,
+      "name": "悲鸣冰川",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2044,
+        2134
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2020,
+      "name": "禄星",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2046,
+      "name": "寿星",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2007,
+      "name": "螺旋地狱",
+      "family": "副本",
+      "limit": 5,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2008,
+      "name": "蟾之地狱",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2009,
+      "name": "蛛之地狱",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2010,
+      "name": "蝎之地狱",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2011,
+      "name": "蚣之地狱",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2012,
+      "name": "蛇之地狱",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2023,
+      "name": "转轮地狱",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true,
+      "verification": "Audited spiral target 2023 has own daily1 in addition to common2007 daily5; original wrapper0x4ce29d."
+    },
+    {
+      "id": 2027,
+      "name": "转轮王",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2013,
+      "name": "宝箱",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2015,
+      "name": "蟾之地狱",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2016,
+      "name": "蛛之地狱",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2017,
+      "name": "蝎之地狱",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2018,
+      "name": "蚣之地狱",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2019,
+      "name": "蛇之地狱",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2030,
+      "name": "转轮地狱",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2159,
+      "name": "转轮王",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2050,
+      "name": "刑天",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2050,
+        2051,
+        2081
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2051,
+      "name": "刑天",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2050,
+        2051,
+        2081
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2081,
+      "name": "刑天",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2050,
+        2051,
+        2081
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2083,
+      "name": "造梦花园",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2083,
+        2084
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2084,
+      "name": "造梦花园",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2083,
+        2084
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2086,
+      "name": "造梦玄女",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2086,
+        2087
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2087,
+      "name": "造梦玄女",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2086,
+        2087
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2056,
+      "name": "千手观音",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2053,
+      "name": "GM威廉",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2053,
+        2089
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2063,
+      "name": "GM威廉",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2063,
+        2090
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2089,
+      "name": "GM威廉",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2053,
+        2089
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2090,
+      "name": "GM威廉",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2063,
+        2090
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2091,
+      "name": "金甲战猿",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2091,
+        2092
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2092,
+      "name": "金甲战猿",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2091,
+        2092
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2029,
+      "name": "解救牛郎",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2055,
+      "name": "解救织女",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2052,
+      "name": "打田鼠",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2033,
+      "name": "广寒宫",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2057,
+      "name": "广寒宫",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2064,
+      "name": "普通锁云阁",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2064,
+        2065,
+        2066,
+        2121
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2065,
+      "name": "精英锁云阁",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2064,
+        2065,
+        2066,
+        2121
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2066,
+      "name": "噩梦锁云阁",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2064,
+        2065,
+        2066,
+        2121
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2121,
+      "name": "地狱锁云阁",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2064,
+        2065,
+        2066,
+        2121
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2061,
+      "name": "年兽",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2061,
+        2062,
+        2085
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2062,
+      "name": "年兽",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2061,
+        2062,
+        2085
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2085,
+      "name": "年兽",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2061,
+        2062,
+        2085
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2034,
+      "name": "守卫须弥山·城南",
+      "family": "守卫须弥山",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2054,
+      "name": "守卫须弥山·城东",
+      "family": "守卫须弥山",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2067,
+      "name": "守卫须弥山·城北",
+      "family": "守卫须弥山",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2080,
+      "name": "三才祖巫",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2127,
+      "name": "两仪祖巫",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2035,
+      "name": "万圣节",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2068,
+      "name": "两只老虎",
+      "family": "主题挑战",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2069,
+      "name": "天河双鱼",
+      "family": "主题挑战",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2070,
+      "name": "千年守望",
+      "family": "主题挑战",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2116,
+      "name": "千年守望",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2071,
+      "name": "水火不容",
+      "family": "主题挑战",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2072,
+      "name": "兄妹齐心",
+      "family": "主题挑战",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2073,
+      "name": "九死一生",
+      "family": "主题挑战",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2117,
+      "name": "九死一生",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2074,
+      "name": "阴魂不散",
+      "family": "主题挑战",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2075,
+      "name": "怒目邪猴",
+      "family": "主题挑战",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2076,
+      "name": "手足情深",
+      "family": "主题挑战",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2118,
+      "name": "手足情深",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2077,
+      "name": "妖僧父子",
+      "family": "主题挑战",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2078,
+      "name": "坠道仙童",
+      "family": "主题挑战",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2079,
+      "name": "千丝百眼",
+      "family": "主题挑战",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2119,
+      "name": "千丝百眼",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2068,
+        2069,
+        2070,
+        2071,
+        2072,
+        2073,
+        2074,
+        2075,
+        2076,
+        2077,
+        2078,
+        2079,
+        2116,
+        2117,
+        2118,
+        2119
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2094,
+      "name": "沙底层",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2094,
+        2096,
+        2098,
+        2100
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2096,
+      "name": "沙暴层",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2094,
+        2096,
+        2098,
+        2100
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2098,
+      "name": "寒沙层",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2094,
+        2096,
+        2098,
+        2100
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2100,
+      "name": "流沙层",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2094,
+        2096,
+        2098,
+        2100
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2102,
+      "name": "藤蔓层",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2102,
+        2104,
+        2106,
+        2108
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2104,
+      "name": "毒雾层",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2102,
+        2104,
+        2106,
+        2108
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2106,
+      "name": "沼泽层",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2102,
+        2104,
+        2106,
+        2108
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2108,
+      "name": "鬼火层",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2102,
+        2104,
+        2106,
+        2108
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2128,
+      "name": "丰草层",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2128,
+        2129,
+        2130,
+        2131
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2129,
+      "name": "繁花层",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2128,
+        2129,
+        2130,
+        2131
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2130,
+      "name": "河谷层",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2128,
+        2129,
+        2130,
+        2131
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2131,
+      "name": "云顶层",
+      "family": "坐骑副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        2128,
+        2129,
+        2130,
+        2131
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2112,
+      "name": "桃花林",
+      "family": "宠物副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2112,
+        2113,
+        2114,
+        2115
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2113,
+      "name": "雷云台",
+      "family": "宠物副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2112,
+        2113,
+        2114,
+        2115
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2114,
+      "name": "盘根窟",
+      "family": "宠物副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2112,
+        2113,
+        2114,
+        2115
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2115,
+      "name": "流萤森",
+      "family": "宠物副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2112,
+        2113,
+        2114,
+        2115
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2122,
+      "name": "炼狱海",
+      "family": "宠物副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2122,
+        2123,
+        2124,
+        2125
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2123,
+      "name": "幽野林",
+      "family": "宠物副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2122,
+        2123,
+        2124,
+        2125
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2124,
+      "name": "风雪原",
+      "family": "宠物副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2122,
+        2123,
+        2124,
+        2125
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2125,
+      "name": "碧水潭",
+      "family": "宠物副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2122,
+        2123,
+        2124,
+        2125
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2142,
+      "name": "云武台",
+      "family": "宠物副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2142,
+        2143,
+        2144,
+        2145
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2143,
+      "name": "熔心廊",
+      "family": "宠物副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2142,
+        2143,
+        2144,
+        2145
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2144,
+      "name": "咒石岭",
+      "family": "宠物副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2142,
+        2143,
+        2144,
+        2145
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2145,
+      "name": "罡风崖",
+      "family": "宠物副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2142,
+        2143,
+        2144,
+        2145
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2135,
+      "name": "地藏之愿",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2136,
+      "name": "夏日冲浪",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2138,
+      "name": "仙境危机",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2138,
+        2139
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2139,
+      "name": "仙境危机",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2138,
+        2139
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2140,
+      "name": "突发事件",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2140,
+        2141,
+        2174,
+        2175
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2141,
+      "name": "突发事件",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2140,
+        2141,
+        2174,
+        2175
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2146,
+      "name": "凤凰祭坛·地枢",
+      "family": "太古秘境",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2146,
+        2147,
+        2155,
+        2158,
+        2150,
+        2160,
+        2162,
+        2163,
+        2167,
+        2168
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2160,
+      "name": "凤凰祭坛·天穹",
+      "family": "太古秘境",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2146,
+        2147,
+        2155,
+        2158,
+        2150,
+        2160,
+        2162,
+        2163,
+        2167,
+        2168
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2147,
+      "name": "蛟龙祭坛·地枢",
+      "family": "太古秘境",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2146,
+        2147,
+        2155,
+        2158,
+        2150,
+        2160,
+        2162,
+        2163,
+        2167,
+        2168
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2162,
+      "name": "蛟龙祭坛·天穹",
+      "family": "太古秘境",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2146,
+        2147,
+        2155,
+        2158,
+        2150,
+        2160,
+        2162,
+        2163,
+        2167,
+        2168
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2155,
+      "name": "麒麟祭坛·地枢",
+      "family": "太古秘境",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2146,
+        2147,
+        2155,
+        2158,
+        2150,
+        2160,
+        2162,
+        2163,
+        2167,
+        2168
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2163,
+      "name": "麒麟祭坛·天穹",
+      "family": "太古秘境",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2146,
+        2147,
+        2155,
+        2158,
+        2150,
+        2160,
+        2162,
+        2163,
+        2167,
+        2168
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2158,
+      "name": "白泽祭坛·地枢",
+      "family": "太古秘境",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2146,
+        2147,
+        2155,
+        2158,
+        2150,
+        2160,
+        2162,
+        2163,
+        2167,
+        2168
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2167,
+      "name": "白泽祭坛·天穹",
+      "family": "太古秘境",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2146,
+        2147,
+        2155,
+        2158,
+        2150,
+        2160,
+        2162,
+        2163,
+        2167,
+        2168
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2150,
+      "name": "灵龟祭坛·地枢",
+      "family": "太古秘境",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2146,
+        2147,
+        2155,
+        2158,
+        2150,
+        2160,
+        2162,
+        2163,
+        2167,
+        2168
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2151,
+      "name": "谷仓鼠患",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2151,
+        2152,
+        2153
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2152,
+      "name": "谷仓鼠患",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2151,
+        2152,
+        2153
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2153,
+      "name": "谷仓鼠患",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2151,
+        2152,
+        2153
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2156,
+      "name": "蛛洞伏妖",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2156,
+        2157
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2157,
+      "name": "蛛洞伏妖",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2156,
+        2157
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2161,
+      "name": "玉兔逐月",
+      "family": "副本",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2164,
+      "name": "千年蟹精",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2164,
+        2165
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2165,
+      "name": "千年蟹精",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2164,
+        2165
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2166,
+      "name": "福果来",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 2168,
+      "name": "灵龟祭坛·天穹",
+      "family": "太古秘境",
+      "limit": 2,
+      "period": "daily",
+      "sharedIds": [
+        2146,
+        2147,
+        2155,
+        2158,
+        2150,
+        2160,
+        2162,
+        2163,
+        2167,
+        2168
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2173,
+      "name": "曼陀罗华",
+      "family": "副本",
+      "limit": 999,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": false
+    },
+    {
+      "id": 2174,
+      "name": "突发事件",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2140,
+        2141,
+        2174,
+        2175
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 2175,
+      "name": "突发事件",
+      "family": "副本",
+      "limit": 1,
+      "period": "daily",
+      "sharedIds": [
+        2140,
+        2141,
+        2174,
+        2175
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 6001,
+      "name": "罗汉堂",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [],
+      "displayQuota": true
+    },
+    {
+      "id": 6021,
+      "name": "宝珠地藏",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        6021,
+        6022,
+        6023,
+        6024,
+        6025
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 6022,
+      "name": "宝印地藏",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        6021,
+        6022,
+        6023,
+        6024,
+        6025
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 6023,
+      "name": "日光地藏",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        6021,
+        6022,
+        6023,
+        6024,
+        6025
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 6024,
+      "name": "檀陀地藏",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        6021,
+        6022,
+        6023,
+        6024,
+        6025
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 6025,
+      "name": "持地地藏",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        6021,
+        6022,
+        6023,
+        6024,
+        6025
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 6026,
+      "name": "金刚虚空藏",
+      "family": "副本",
+      "limit": 3,
+      "period": "daily",
+      "sharedIds": [
+        6026
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 90001,
+      "name": "逆星台",
+      "family": "弥天神域·镜域",
+      "limit": 10,
+      "period": "weekly",
+      "sharedIds": [
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90009,
+        90010,
+        90011,
+        90012
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 90002,
+      "name": "碧落海",
+      "family": "弥天神域·镜域",
+      "limit": 10,
+      "period": "weekly",
+      "sharedIds": [
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90009,
+        90010,
+        90011,
+        90012
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 90003,
+      "name": "碧落海隐藏",
+      "family": "弥天神域·镜域",
+      "limit": 10,
+      "period": "weekly",
+      "sharedIds": [
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90009,
+        90010,
+        90011,
+        90012
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 90004,
+      "name": "浩瀚舍沙",
+      "family": "弥天神域·镜域",
+      "limit": 10,
+      "period": "weekly",
+      "sharedIds": [
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90009,
+        90010,
+        90011,
+        90012
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 90005,
+      "name": "曼陀罗崖",
+      "family": "弥天神域·镜域",
+      "limit": 10,
+      "period": "weekly",
+      "sharedIds": [
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90009,
+        90010,
+        90011,
+        90012
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 90006,
+      "name": "无极深渊",
+      "family": "弥天神域·镜域",
+      "limit": 10,
+      "period": "weekly",
+      "sharedIds": [
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90009,
+        90010,
+        90011,
+        90012
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 90007,
+      "name": "无极深渊隐藏",
+      "family": "弥天神域·镜域",
+      "limit": 10,
+      "period": "weekly",
+      "sharedIds": [
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90009,
+        90010,
+        90011,
+        90012
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 90008,
+      "name": "厄夜地宫",
+      "family": "弥天神域·镜域",
+      "limit": 10,
+      "period": "weekly",
+      "sharedIds": [
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90009,
+        90010,
+        90011,
+        90012
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 90009,
+      "name": "神域金木",
+      "family": "弥天神域·镜域",
+      "limit": 10,
+      "period": "weekly",
+      "sharedIds": [
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90009,
+        90010,
+        90011,
+        90012
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 90010,
+      "name": "永生泉",
+      "family": "弥天神域·镜域",
+      "limit": 10,
+      "period": "weekly",
+      "sharedIds": [
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90009,
+        90010,
+        90011,
+        90012
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 90011,
+      "name": "永生泉隐藏",
+      "family": "弥天神域·镜域",
+      "limit": 10,
+      "period": "weekly",
+      "sharedIds": [
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90009,
+        90010,
+        90011,
+        90012
+      ],
+      "displayQuota": true
+    },
+    {
+      "id": 90012,
+      "name": "云水镜",
+      "family": "弥天神域·镜域",
+      "limit": 10,
+      "period": "weekly",
+      "sharedIds": [
+        90001,
+        90002,
+        90003,
+        90004,
+        90005,
+        90006,
+        90007,
+        90008,
+        90009,
+        90010,
+        90011,
+        90012
+      ],
+      "displayQuota": true
+    }
+  ]
+}

@@ -1,0 +1,698 @@
+{
+  "revision": "0.13.1-confirmed-audit",
+  "date": "2026-10-31",
+  "scope": "35 manual nightmare entrance arguments, original generic/explicit phase guards, current phase sequences and public stamina costs; no live game execution. Does not assert every protocol field or server drop format is verified.",
+  "correction": "Previous audit treated the double at VA 0x6c290c as 2. The actual IEEE-754 little-endian value is 10.0. Wrapper A excludes nextId=root+1 and root+10; wrapper B excludes only root+1. The eight northern maps all call wrapper A and remain one phase.",
+  "entrances": 35,
+  "phaseAndCostMatches": 35,
+  "unresolvedPhaseDifferences": 0,
+  "singlePhaseEntrances": 27,
+  "twoPhaseEntrances": 8,
+  "offlineNativeBranchChecks": 26,
+  "textSha256": "dc67ef0f6d56bc4b7a70b12dd0748f1d9d0c4afad9eaf266c58bd1ca9efa50ac",
+  "rdataSha256": "801d65edf859e2945db14d4cce91276fcb14bf6d462f49bcc5e0065b980b3a9d",
+  "nativeGuardEvidence": "nightmare-next-guard-verification.json",
+  "rows": [
+    {
+      "mapId": 300,
+      "name": "噩梦苍梧渊",
+      "handler": "0x457318",
+      "call": "0x4573f0",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": 310,
+      "explanation": "nextId=310，原版跳过下一章（+10）",
+      "verifiedPhases": [
+        300
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 310,
+      "name": "噩梦寒山坡",
+      "handler": "0x456ae0",
+      "call": "0x456bb8",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": 320,
+      "explanation": "nextId=320，原版跳过下一章（+10）",
+      "verifiedPhases": [
+        310
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        2
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 320,
+      "name": "噩梦冻天",
+      "handler": "0x4d3bf7",
+      "call": "0x4d3ccf",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": 330,
+      "explanation": "nextId=330，原版跳过下一章（+10）",
+      "verifiedPhases": [
+        320
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 330,
+      "name": "噩梦蜃楼城",
+      "handler": "0x47a5a5",
+      "call": "0x47a67d",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": 340,
+      "explanation": "nextId=340，原版跳过下一章（+10）",
+      "verifiedPhases": [
+        330
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 340,
+      "name": "噩梦幻境阁",
+      "handler": "0x4c015d",
+      "call": "0x4c0235",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": 350,
+      "explanation": "nextId=350，原版跳过下一章（+10）",
+      "verifiedPhases": [
+        340
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 350,
+      "name": "噩梦壶中洞天",
+      "handler": "0x47d985",
+      "call": "0x47da5d",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": 360,
+      "explanation": "nextId=360，原版跳过下一章（+10）",
+      "verifiedPhases": [
+        350
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 360,
+      "name": "噩梦夙夜径",
+      "handler": "0x46ed9e",
+      "call": "0x46ee76",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": 370,
+      "explanation": "nextId=370，原版跳过下一章（+10）",
+      "verifiedPhases": [
+        360
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 370,
+      "name": "噩梦太虚星河",
+      "handler": "0x47a484",
+      "call": "0x47a55c",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": 380,
+      "explanation": "nextId=380，原版跳过下一章（+10）",
+      "verifiedPhases": [
+        370
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 380,
+      "name": "噩梦钟晷极地",
+      "handler": "0x48d858",
+      "call": "0x48d930",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        380
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 400,
+      "name": "噩梦凌云渡",
+      "handler": "0x454f53",
+      "call": "0x45502b",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        400
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 410,
+      "name": "噩梦蓝毗尼园",
+      "handler": "0x4d537e",
+      "call": "0x4d5456",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        410
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 420,
+      "name": "噩梦菩提道场",
+      "handler": "0x482873",
+      "call": "0x48294b",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        420
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 430,
+      "name": "噩梦七叶树窟",
+      "handler": "0x472ff9",
+      "call": "0x4730d1",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        430
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        3
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 440,
+      "name": "噩梦寒暑水",
+      "handler": "0x494cf9",
+      "call": "0x494dd1",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        440
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 450,
+      "name": "噩梦幕山",
+      "handler": "0x4d978d",
+      "call": "0x4d9865",
+      "wrapper": "0x43cb6e",
+      "source": "通用流程 A",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        450
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 460,
+      "name": "噩梦不周山",
+      "handler": "0x453c73",
+      "call": "0x453d4e",
+      "wrapper": "0x4258d5",
+      "source": "显式双关",
+      "xmlNextId": -1,
+      "explanation": "原调用显式指定第二关；优先于XML的nextId",
+      "verifiedPhases": [
+        460,
+        461
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        4,
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 500,
+      "name": "噩梦孤魂岭",
+      "handler": "0x4d3e39",
+      "call": "0x4d3f0f",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        500
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 501,
+      "name": "噩梦通冥铁索",
+      "handler": "0x4839da",
+      "call": "0x483ab5",
+      "wrapper": "0x4258d5",
+      "source": "显式双关",
+      "xmlNextId": 10260,
+      "explanation": "原调用显式指定第二关；优先于XML的nextId",
+      "verifiedPhases": [
+        501,
+        10260
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0,
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 502,
+      "name": "噩梦播冢山巅",
+      "handler": "0x48f41f",
+      "call": "0x48f4f5",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        502
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 503,
+      "name": "噩梦罗浮山",
+      "handler": "0x473e3c",
+      "call": "0x473f12",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        503
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 504,
+      "name": "噩梦岁暮荒园",
+      "handler": "0x480c56",
+      "call": "0x480d31",
+      "wrapper": "0x4258d5",
+      "source": "显式双关",
+      "xmlNextId": 10300,
+      "explanation": "原调用显式指定第二关；优先于XML的nextId",
+      "verifiedPhases": [
+        504,
+        10300
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0,
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 505,
+      "name": "噩梦梦影寺",
+      "handler": "0x48a39a",
+      "call": "0x48a470",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        505
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 506,
+      "name": "噩梦抱犊山",
+      "handler": "0x44b6fb",
+      "call": "0x44b7d1",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        506
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 507,
+      "name": "噩梦彼岸花海",
+      "handler": "0x44c2d1",
+      "call": "0x44c3ac",
+      "wrapper": "0x4258d5",
+      "source": "显式双关",
+      "xmlNextId": 10340,
+      "explanation": "原调用显式指定第二关；优先于XML的nextId",
+      "verifiedPhases": [
+        507,
+        10350
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0,
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 508,
+      "name": "噩梦往生路",
+      "handler": "0x44eac1",
+      "call": "0x44eb97",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        508
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 509,
+      "name": "噩梦罗酆谷",
+      "handler": "0x4b8da3",
+      "call": "0x4b8e79",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        509
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 510,
+      "name": "噩梦九泉",
+      "handler": "0x449f78",
+      "call": "0x44a04e",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": 10360,
+      "explanation": "nextId=10360，执行后续关",
+      "verifiedPhases": [
+        510,
+        10360
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0,
+        0
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 511,
+      "name": "噩梦业火莲台",
+      "handler": "0x44e8b2",
+      "call": "0x44e988",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        511
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        1
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 512,
+      "name": "噩梦桃止山",
+      "handler": "0x4d701e",
+      "call": "0x4d70d3",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        512
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 513,
+      "name": "噩梦幽都鬼城",
+      "handler": "0x48e2f1",
+      "call": "0x48e3ab",
+      "wrapper": "0x4258d5",
+      "source": "显式双关",
+      "xmlNextId": 10380,
+      "explanation": "原调用显式指定第二关；优先于XML的nextId",
+      "verifiedPhases": [
+        513,
+        10390
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0,
+        0
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 514,
+      "name": "噩梦万世冥阁",
+      "handler": "0x489a27",
+      "call": "0x489adc",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        514
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 515,
+      "name": "噩梦血河池",
+      "handler": "0x453d98",
+      "call": "0x453e52",
+      "wrapper": "0x4258d5",
+      "source": "显式双关",
+      "xmlNextId": 516,
+      "explanation": "原调用显式指定第二关；优先于XML的nextId",
+      "verifiedPhases": [
+        515,
+        516
+      ],
+      "staminaCost": 120,
+      "bossNotices": [
+        0,
+        0
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 600,
+      "name": "噩梦天禄金山",
+      "handler": "0x48a06a",
+      "call": "0x48a11f",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        600
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 601,
+      "name": "噩梦伏龙宝树",
+      "handler": "0x4f47fa",
+      "call": "0x4f48af",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": 10400,
+      "explanation": "nextId=10400，执行后续关",
+      "verifiedPhases": [
+        601,
+        10400
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0,
+        0
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    },
+    {
+      "mapId": 602,
+      "name": "噩梦金蟾宝宫",
+      "handler": "0x4897fa",
+      "call": "0x4898af",
+      "wrapper": "0x43f23d",
+      "source": "通用流程 B",
+      "xmlNextId": -1,
+      "explanation": "nextId=-1，无后续执行",
+      "verifiedPhases": [
+        602
+      ],
+      "staminaCost": 60,
+      "bossNotices": [
+        0
+      ],
+      "phaseAndCostMatch": true,
+      "liveVerifiedPerMap": false
+    }
+  ]
+}

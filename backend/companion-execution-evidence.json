@@ -1,0 +1,1807 @@
+{
+  "revision": "0.16",
+  "entries": [
+    {
+      "controlId": 369432056,
+      "name": "冰封层",
+      "kind": "mount",
+      "phases": [
+        2001,
+        2004,
+        2005,
+        2006
+      ],
+      "phaseNames": [
+        "悲鸣冰川·冰封层",
+        "悲鸣冰川2",
+        "悲鸣冰川3",
+        "悲鸣冰川4"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2001,2132",
+      "source": {
+        "function": "0x483aee",
+        "target": "0x4554b1",
+        "worker": "0x455968"
+      }
+    },
+    {
+      "controlId": 369432057,
+      "name": "水岩层",
+      "kind": "mount",
+      "phases": [
+        2026,
+        2028,
+        2031,
+        2032
+      ],
+      "phaseNames": [
+        "悲鸣冰川·水岩层",
+        "悲鸣冰川6",
+        "悲鸣冰川7",
+        "悲鸣冰川8"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2026,2133",
+      "source": {
+        "function": "0x45539f",
+        "target": "0x4554b1",
+        "worker": "0x455968"
+      }
+    },
+    {
+      "controlId": 369432058,
+      "name": "熔岩层",
+      "kind": "mount",
+      "phases": [
+        2044,
+        2045,
+        2047,
+        2048
+      ],
+      "phaseNames": [
+        "悲鸣冰川·熔岩层",
+        "悲鸣冰川9-2",
+        "悲鸣冰川9-3",
+        "悲鸣冰川9-4"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2044,2134",
+      "source": {
+        "function": "0x4c73ea",
+        "target": "0x4554b1",
+        "worker": "0x455968"
+      }
+    },
+    {
+      "controlId": 369432059,
+      "name": "沙底层",
+      "kind": "mount",
+      "phases": [
+        2094,
+        2095
+      ],
+      "phaseNames": [
+        "沙底层",
+        "枯月流沙1boss"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2094,2096,2098,2100",
+      "source": {
+        "function": "0x4d98ae",
+        "call": "0x4d9989",
+        "target": "0x4258d5",
+        "context": [
+          "004d9940 push 0x6c4756 ; '请输入内容'",
+          "004d9945 push 0x80000004",
+          "004d994a push 0",
+          "004d994c push 0x6fd409 ; '如果勾选了消耗点卷通关超额免费次数会进行使用点券刷图！！！'",
+          "004d9951 push 6",
+          "004d9956 mov ebx, 0x57dad0",
+          "004d995b call 0x57a238",
+          "004d9960 add esp, 0x4c",
+          "004d9963 mov dword ptr [ebp - 0xc], eax",
+          "004d9966 cmp dword ptr [ebp - 0xc], 1",
+          "004d996a jne 0x4d9993",
+          "004d9970 mov dword ptr [ebp - 8], 0",
+          "004d9977 push 0",
+          "004d9979 push dword ptr [ebp - 8]",
+          "004d997c push dword ptr [ebp - 4]",
+          "004d997f push 0x82f",
+          "004d9984 push 0x82e",
+          "004d9989 call 0x4258d5"
+        ]
+      }
+    },
+    {
+      "controlId": 369432060,
+      "name": "沙暴层",
+      "kind": "mount",
+      "phases": [
+        2096,
+        2097
+      ],
+      "phaseNames": [
+        "沙暴层",
+        "枯月流沙2boss"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2094,2096,2098,2100",
+      "source": {
+        "function": "0x453b5f",
+        "call": "0x453c3a",
+        "target": "0x4258d5",
+        "context": [
+          "00453bf1 push 0x6c4756 ; '请输入内容'",
+          "00453bf6 push 0x80000004",
+          "00453bfb push 0",
+          "00453bfd push 0x6fd409 ; '如果勾选了消耗点卷通关超额免费次数会进行使用点券刷图！！！'",
+          "00453c02 push 6",
+          "00453c07 mov ebx, 0x57dad0",
+          "00453c0c call 0x57a238",
+          "00453c11 add esp, 0x4c",
+          "00453c14 mov dword ptr [ebp - 0xc], eax",
+          "00453c17 cmp dword ptr [ebp - 0xc], 1",
+          "00453c1b jne 0x453c44",
+          "00453c21 mov dword ptr [ebp - 8], 0",
+          "00453c28 push 0",
+          "00453c2a push dword ptr [ebp - 8]",
+          "00453c2d push dword ptr [ebp - 4]",
+          "00453c30 push 0x831",
+          "00453c35 push 0x830",
+          "00453c3a call 0x4258d5"
+        ]
+      }
+    },
+    {
+      "controlId": 369432061,
+      "name": "寒沙层",
+      "kind": "mount",
+      "phases": [
+        2098,
+        2099
+      ],
+      "phaseNames": [
+        "寒沙层",
+        "枯月流沙3boss"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2094,2096,2098,2100",
+      "source": {
+        "function": "0x48263e",
+        "call": "0x482719",
+        "target": "0x4258d5",
+        "context": [
+          "004826d0 push 0x6c4756 ; '请输入内容'",
+          "004826d5 push 0x80000004",
+          "004826da push 0",
+          "004826dc push 0x6fd409 ; '如果勾选了消耗点卷通关超额免费次数会进行使用点券刷图！！！'",
+          "004826e1 push 6",
+          "004826e6 mov ebx, 0x57dad0",
+          "004826eb call 0x57a238",
+          "004826f0 add esp, 0x4c",
+          "004826f3 mov dword ptr [ebp - 0xc], eax",
+          "004826f6 cmp dword ptr [ebp - 0xc], 1",
+          "004826fa jne 0x482723",
+          "00482700 mov dword ptr [ebp - 8], 0",
+          "00482707 push 0",
+          "00482709 push dword ptr [ebp - 8]",
+          "0048270c push dword ptr [ebp - 4]",
+          "0048270f push 0x833",
+          "00482714 push 0x832",
+          "00482719 call 0x4258d5"
+        ]
+      }
+    },
+    {
+      "controlId": 369432062,
+      "name": "流沙层",
+      "kind": "mount",
+      "phases": [
+        2100,
+        2101
+      ],
+      "phaseNames": [
+        "流沙层",
+        "枯月流沙4boss"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2094,2096,2098,2100",
+      "source": {
+        "function": "0x4896e6",
+        "call": "0x4897c1",
+        "target": "0x4258d5",
+        "context": [
+          "00489778 push 0x6c4756 ; '请输入内容'",
+          "0048977d push 0x80000004",
+          "00489782 push 0",
+          "00489784 push 0x6fd409 ; '如果勾选了消耗点卷通关超额免费次数会进行使用点券刷图！！！'",
+          "00489789 push 6",
+          "0048978e mov ebx, 0x57dad0",
+          "00489793 call 0x57a238",
+          "00489798 add esp, 0x4c",
+          "0048979b mov dword ptr [ebp - 0xc], eax",
+          "0048979e cmp dword ptr [ebp - 0xc], 1",
+          "004897a2 jne 0x4897cb",
+          "004897a8 mov dword ptr [ebp - 8], 0",
+          "004897af push 0",
+          "004897b1 push dword ptr [ebp - 8]",
+          "004897b4 push dword ptr [ebp - 4]",
+          "004897b7 push 0x835",
+          "004897bc push 0x834",
+          "004897c1 call 0x4258d5"
+        ]
+      }
+    },
+    {
+      "controlId": 369432063,
+      "name": "藤蔓层",
+      "kind": "mount",
+      "phases": [
+        2102,
+        2103
+      ],
+      "phaseNames": [
+        "藤蔓层",
+        "藤蔓1boss"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2102,2104,2106,2108",
+      "source": {
+        "function": "0x49da3c",
+        "call": "0x49db17",
+        "target": "0x4258d5",
+        "context": [
+          "0049dace push 0x6c4756 ; '请输入内容'",
+          "0049dad3 push 0x80000004",
+          "0049dad8 push 0",
+          "0049dada push 0x6fd409 ; '如果勾选了消耗点卷通关超额免费次数会进行使用点券刷图！！！'",
+          "0049dadf push 6",
+          "0049dae4 mov ebx, 0x57dad0",
+          "0049dae9 call 0x57a238",
+          "0049daee add esp, 0x4c",
+          "0049daf1 mov dword ptr [ebp - 0xc], eax",
+          "0049daf4 cmp dword ptr [ebp - 0xc], 1",
+          "0049daf8 jne 0x49db21",
+          "0049dafe mov dword ptr [ebp - 8], 0",
+          "0049db05 push 0",
+          "0049db07 push dword ptr [ebp - 8]",
+          "0049db0a push dword ptr [ebp - 4]",
+          "0049db0d push 0x837",
+          "0049db12 push 0x836",
+          "0049db17 call 0x4258d5"
+        ]
+      }
+    },
+    {
+      "controlId": 369432064,
+      "name": "毒雾层",
+      "kind": "mount",
+      "phases": [
+        2104,
+        2105
+      ],
+      "phaseNames": [
+        "毒雾层",
+        "毒雾2boss"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2102,2104,2106,2108",
+      "source": {
+        "function": "0x44c3e5",
+        "call": "0x44c4c0",
+        "target": "0x4258d5",
+        "context": [
+          "0044c477 push 0x6c4756 ; '请输入内容'",
+          "0044c47c push 0x80000004",
+          "0044c481 push 0",
+          "0044c483 push 0x6fd409 ; '如果勾选了消耗点卷通关超额免费次数会进行使用点券刷图！！！'",
+          "0044c488 push 6",
+          "0044c48d mov ebx, 0x57dad0",
+          "0044c492 call 0x57a238",
+          "0044c497 add esp, 0x4c",
+          "0044c49a mov dword ptr [ebp - 0xc], eax",
+          "0044c49d cmp dword ptr [ebp - 0xc], 1",
+          "0044c4a1 jne 0x44c4ca",
+          "0044c4a7 mov dword ptr [ebp - 8], 0",
+          "0044c4ae push 0",
+          "0044c4b0 push dword ptr [ebp - 8]",
+          "0044c4b3 push dword ptr [ebp - 4]",
+          "0044c4b6 push 0x839",
+          "0044c4bb push 0x838",
+          "0044c4c0 call 0x4258d5"
+        ]
+      }
+    },
+    {
+      "controlId": 369432065,
+      "name": "沼泽层",
+      "kind": "mount",
+      "phases": [
+        2106,
+        2107
+      ],
+      "phaseNames": [
+        "沼泽层",
+        "沼泽3boss"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2102,2104,2106,2108",
+      "source": {
+        "function": "0x489e47",
+        "call": "0x489f22",
+        "target": "0x4258d5",
+        "context": [
+          "00489ed9 push 0x6c4756 ; '请输入内容'",
+          "00489ede push 0x80000004",
+          "00489ee3 push 0",
+          "00489ee5 push 0x6fd409 ; '如果勾选了消耗点卷通关超额免费次数会进行使用点券刷图！！！'",
+          "00489eea push 6",
+          "00489eef mov ebx, 0x57dad0",
+          "00489ef4 call 0x57a238",
+          "00489ef9 add esp, 0x4c",
+          "00489efc mov dword ptr [ebp - 0xc], eax",
+          "00489eff cmp dword ptr [ebp - 0xc], 1",
+          "00489f03 jne 0x489f2c",
+          "00489f09 mov dword ptr [ebp - 8], 0",
+          "00489f10 push 0",
+          "00489f12 push dword ptr [ebp - 8]",
+          "00489f15 push dword ptr [ebp - 4]",
+          "00489f18 push 0x83b",
+          "00489f1d push 0x83a",
+          "00489f22 call 0x4258d5"
+        ]
+      }
+    },
+    {
+      "controlId": 369432066,
+      "name": "鬼火层",
+      "kind": "mount",
+      "phases": [
+        2108,
+        2109
+      ],
+      "phaseNames": [
+        "鬼火层",
+        "鬼火4boss"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2102,2104,2106,2108",
+      "source": {
+        "function": "0x46e198",
+        "call": "0x46e273",
+        "target": "0x4258d5",
+        "context": [
+          "0046e22a push 0x6c4756 ; '请输入内容'",
+          "0046e22f push 0x80000004",
+          "0046e234 push 0",
+          "0046e236 push 0x6fd409 ; '如果勾选了消耗点卷通关超额免费次数会进行使用点券刷图！！！'",
+          "0046e23b push 6",
+          "0046e240 mov ebx, 0x57dad0",
+          "0046e245 call 0x57a238",
+          "0046e24a add esp, 0x4c",
+          "0046e24d mov dword ptr [ebp - 0xc], eax",
+          "0046e250 cmp dword ptr [ebp - 0xc], 1",
+          "0046e254 jne 0x46e27d",
+          "0046e25a mov dword ptr [ebp - 8], 0",
+          "0046e261 push 0",
+          "0046e263 push dword ptr [ebp - 8]",
+          "0046e266 push dword ptr [ebp - 4]",
+          "0046e269 push 0x83d",
+          "0046e26e push 0x83c",
+          "0046e273 call 0x4258d5"
+        ]
+      }
+    },
+    {
+      "controlId": 369882464,
+      "name": "丰草层",
+      "kind": "mount",
+      "phases": [
+        2128
+      ],
+      "phaseNames": [
+        "丰草层"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2128,2129,2130,2131",
+      "source": {
+        "function": "0x48dfa8",
+        "call": "0x48e080",
+        "target": "0x43cb6e",
+        "context": [
+          "0048e03f push 0x80000004",
+          "0048e044 push 0",
+          "0048e046 push 0x6fd409 ; '如果勾选了消耗点卷通关超额免费次数会进行使用点券刷图！！！'",
+          "0048e04b push 6",
+          "0048e050 mov ebx, 0x57dad0",
+          "0048e055 call 0x57a238",
+          "0048e05a add esp, 0x4c",
+          "0048e05d mov dword ptr [ebp - 0xc], eax",
+          "0048e060 cmp dword ptr [ebp - 0xc], 1",
+          "0048e064 jne 0x48e09a",
+          "0048e06a push dword ptr [ebp - 4]",
+          "0048e06d push 0x850",
+          "0048e072 push 1",
+          "0048e074 mov eax, 0x87592f ; '丰草层'",
+          "0048e079 mov dword ptr [ebp - 8], eax",
+          "0048e07c lea eax, [ebp - 8]",
+          "0048e07f push eax",
+          "0048e080 call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 370182249,
+      "name": "繁花层",
+      "kind": "mount",
+      "phases": [
+        2129
+      ],
+      "phaseNames": [
+        "繁花层"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2128,2129,2130,2131",
+      "source": {
+        "function": "0x4d3ad6",
+        "call": "0x4d3bae",
+        "target": "0x43cb6e",
+        "context": [
+          "004d3b6d push 0x80000004",
+          "004d3b72 push 0",
+          "004d3b74 push 0x6fd409 ; '如果勾选了消耗点卷通关超额免费次数会进行使用点券刷图！！！'",
+          "004d3b79 push 6",
+          "004d3b7e mov ebx, 0x57dad0",
+          "004d3b83 call 0x57a238",
+          "004d3b88 add esp, 0x4c",
+          "004d3b8b mov dword ptr [ebp - 0xc], eax",
+          "004d3b8e cmp dword ptr [ebp - 0xc], 1",
+          "004d3b92 jne 0x4d3bc8",
+          "004d3b98 push dword ptr [ebp - 4]",
+          "004d3b9b push 0x851",
+          "004d3ba0 push 1",
+          "004d3ba2 mov eax, 0x892211 ; '繁花层'",
+          "004d3ba7 mov dword ptr [ebp - 8], eax",
+          "004d3baa lea eax, [ebp - 8]",
+          "004d3bad push eax",
+          "004d3bae call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 370421539,
+      "name": "河谷层",
+      "kind": "mount",
+      "phases": [
+        2130
+      ],
+      "phaseNames": [
+        "河谷层"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2128,2129,2130,2131",
+      "source": {
+        "function": "0x482752",
+        "call": "0x48282a",
+        "target": "0x43cb6e",
+        "context": [
+          "004827e9 push 0x80000004",
+          "004827ee push 0",
+          "004827f0 push 0x6fd409 ; '如果勾选了消耗点卷通关超额免费次数会进行使用点券刷图！！！'",
+          "004827f5 push 6",
+          "004827fa mov ebx, 0x57dad0",
+          "004827ff call 0x57a238",
+          "00482804 add esp, 0x4c",
+          "00482807 mov dword ptr [ebp - 0xc], eax",
+          "0048280a cmp dword ptr [ebp - 0xc], 1",
+          "0048280e jne 0x482844",
+          "00482814 push dword ptr [ebp - 4]",
+          "00482817 push 0x852",
+          "0048281c push 1",
+          "0048281e mov eax, 0x867171 ; '河谷层'",
+          "00482823 mov dword ptr [ebp - 8], eax",
+          "00482826 lea eax, [ebp - 8]",
+          "00482829 push eax",
+          "0048282a call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 370421540,
+      "name": "云顶层",
+      "kind": "mount",
+      "phases": [
+        2131
+      ],
+      "phaseNames": [
+        "云顶层"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 3,
+      "quotaPool": "quota:2128,2129,2130,2131",
+      "source": {
+        "function": "0x4f6301",
+        "call": "0x4f63d9",
+        "target": "0x43cb6e",
+        "context": [
+          "004f6398 push 0x80000004",
+          "004f639d push 0",
+          "004f639f push 0x6fd409 ; '如果勾选了消耗点卷通关超额免费次数会进行使用点券刷图！！！'",
+          "004f63a4 push 6",
+          "004f63a9 mov ebx, 0x57dad0",
+          "004f63ae call 0x57a238",
+          "004f63b3 add esp, 0x4c",
+          "004f63b6 mov dword ptr [ebp - 0xc], eax",
+          "004f63b9 cmp dword ptr [ebp - 0xc], 1",
+          "004f63bd jne 0x4f63f3",
+          "004f63c3 push dword ptr [ebp - 4]",
+          "004f63c6 push 0x853",
+          "004f63cb push 1",
+          "004f63cd mov eax, 0x89a87a ; '云顶层'",
+          "004f63d2 mov dword ptr [ebp - 8], eax",
+          "004f63d5 lea eax, [ebp - 8]",
+          "004f63d8 push eax",
+          "004f63d9 call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 369432386,
+      "name": "静行",
+      "kind": "pet-training",
+      "phases": [
+        7001,
+        7002
+      ],
+      "phaseNames": [
+        "万灵馆",
+        "静行"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 0,
+      "quotaPool": null,
+      "source": {
+        "function": "0x47899d",
+        "call": "0x478a78",
+        "target": "0x4258d5",
+        "context": [
+          "00478a3e mov eax, 0x855761",
+          "00478a43 mov dword ptr [ebp - 8], eax",
+          "00478a46 lea eax, [ebp - 8]",
+          "00478a49 push eax",
+          "00478a4a call 0x442bca",
+          "00478a4f mov ebx, dword ptr [ebp - 8]",
+          "00478a52 test ebx, ebx",
+          "00478a54 je 0x478a5f",
+          "00478a56 push ebx",
+          "00478a57 call 0x57a226",
+          "00478a5c add esp, 4",
+          "00478a5f mov dword ptr [ebp - 8], 0",
+          "00478a66 push 0",
+          "00478a68 push dword ptr [ebp - 8]",
+          "00478a6b push dword ptr [ebp - 4]",
+          "00478a6e push 0x1b5a",
+          "00478a73 push 0x1b59",
+          "00478a78 call 0x4258d5"
+        ]
+      }
+    },
+    {
+      "controlId": 369432387,
+      "name": "静武",
+      "kind": "pet-training",
+      "phases": [
+        7001,
+        7003
+      ],
+      "phaseNames": [
+        "万灵馆",
+        "静武"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 0,
+      "quotaPool": null,
+      "source": {
+        "function": "0x49df66",
+        "call": "0x49e041",
+        "target": "0x4258d5",
+        "context": [
+          "0049e007 mov eax, 0x87dda0",
+          "0049e00c mov dword ptr [ebp - 8], eax",
+          "0049e00f lea eax, [ebp - 8]",
+          "0049e012 push eax",
+          "0049e013 call 0x442bca",
+          "0049e018 mov ebx, dword ptr [ebp - 8]",
+          "0049e01b test ebx, ebx",
+          "0049e01d je 0x49e028",
+          "0049e01f push ebx",
+          "0049e020 call 0x57a226",
+          "0049e025 add esp, 4",
+          "0049e028 mov dword ptr [ebp - 8], 0",
+          "0049e02f push 0",
+          "0049e031 push dword ptr [ebp - 8]",
+          "0049e034 push dword ptr [ebp - 4]",
+          "0049e037 push 0x1b5b",
+          "0049e03c push 0x1b59",
+          "0049e041 call 0x4258d5"
+        ]
+      }
+    },
+    {
+      "controlId": 369432388,
+      "name": "静磐",
+      "kind": "pet-training",
+      "phases": [
+        7001,
+        7004
+      ],
+      "phaseNames": [
+        "万灵馆",
+        "静磐"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 0,
+      "quotaPool": null,
+      "source": {
+        "function": "0x4cfd78",
+        "call": "0x4cfe53",
+        "target": "0x4258d5",
+        "context": [
+          "004cfe19 mov eax, 0x88fdc3",
+          "004cfe1e mov dword ptr [ebp - 8], eax",
+          "004cfe21 lea eax, [ebp - 8]",
+          "004cfe24 push eax",
+          "004cfe25 call 0x442bca",
+          "004cfe2a mov ebx, dword ptr [ebp - 8]",
+          "004cfe2d test ebx, ebx",
+          "004cfe2f je 0x4cfe3a",
+          "004cfe31 push ebx",
+          "004cfe32 call 0x57a226",
+          "004cfe37 add esp, 4",
+          "004cfe3a mov dword ptr [ebp - 8], 0",
+          "004cfe41 push 0",
+          "004cfe43 push dword ptr [ebp - 8]",
+          "004cfe46 push dword ptr [ebp - 4]",
+          "004cfe49 push 0x1b5c",
+          "004cfe4e push 0x1b59",
+          "004cfe53 call 0x4258d5"
+        ]
+      }
+    },
+    {
+      "controlId": 369432389,
+      "name": "静幻",
+      "kind": "pet-training",
+      "phases": [
+        7001,
+        7005
+      ],
+      "phaseNames": [
+        "万灵馆",
+        "静幻"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 0,
+      "quotaPool": null,
+      "source": {
+        "function": "0x4cfa6f",
+        "call": "0x4cfb4a",
+        "target": "0x4258d5",
+        "context": [
+          "004cfb10 mov eax, 0x88f845",
+          "004cfb15 mov dword ptr [ebp - 8], eax",
+          "004cfb18 lea eax, [ebp - 8]",
+          "004cfb1b push eax",
+          "004cfb1c call 0x442bca",
+          "004cfb21 mov ebx, dword ptr [ebp - 8]",
+          "004cfb24 test ebx, ebx",
+          "004cfb26 je 0x4cfb31",
+          "004cfb28 push ebx",
+          "004cfb29 call 0x57a226",
+          "004cfb2e add esp, 4",
+          "004cfb31 mov dword ptr [ebp - 8], 0",
+          "004cfb38 push 0",
+          "004cfb3a push dword ptr [ebp - 8]",
+          "004cfb3d push dword ptr [ebp - 4]",
+          "004cfb40 push 0x1b5d",
+          "004cfb45 push 0x1b59",
+          "004cfb4a call 0x4258d5"
+        ]
+      }
+    },
+    {
+      "controlId": 369432395,
+      "name": "桃花林",
+      "kind": "pet",
+      "phases": [
+        2112
+      ],
+      "phaseNames": [
+        "桃花林"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2112,2113,2114,2115",
+      "source": {
+        "function": "0x4d3d18",
+        "call": "0x4d3df0",
+        "target": "0x43cb6e",
+        "context": [
+          "004d3dbe mov dword ptr [ebp - 8], eax",
+          "004d3dc1 lea eax, [ebp - 8]",
+          "004d3dc4 push eax",
+          "004d3dc5 call 0x424ecd",
+          "004d3dca mov ebx, dword ptr [ebp - 8]",
+          "004d3dcd test ebx, ebx",
+          "004d3dcf je 0x4d3dda",
+          "004d3dd1 push ebx",
+          "004d3dd2 call 0x57a226",
+          "004d3dd7 add esp, 4",
+          "004d3dda push dword ptr [ebp - 4]",
+          "004d3ddd push 0x840",
+          "004d3de2 push 1",
+          "004d3de4 mov eax, 0x89296f ; '桃花林'",
+          "004d3de9 mov dword ptr [ebp - 8], eax",
+          "004d3dec lea eax, [ebp - 8]",
+          "004d3def push eax",
+          "004d3df0 call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 369432396,
+      "name": "雷云台",
+      "kind": "pet",
+      "phases": [
+        2113
+      ],
+      "phaseNames": [
+        "雷云台"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2112,2113,2114,2115",
+      "source": {
+        "function": "0x4ccab5",
+        "call": "0x4ccb8d",
+        "target": "0x43cb6e",
+        "context": [
+          "004ccb5b mov dword ptr [ebp - 8], eax",
+          "004ccb5e lea eax, [ebp - 8]",
+          "004ccb61 push eax",
+          "004ccb62 call 0x424ecd",
+          "004ccb67 mov ebx, dword ptr [ebp - 8]",
+          "004ccb6a test ebx, ebx",
+          "004ccb6c je 0x4ccb77",
+          "004ccb6e push ebx",
+          "004ccb6f call 0x57a226",
+          "004ccb74 add esp, 4",
+          "004ccb77 push dword ptr [ebp - 4]",
+          "004ccb7a push 0x841",
+          "004ccb7f push 1",
+          "004ccb81 mov eax, 0x88d019 ; '雷云台'",
+          "004ccb86 mov dword ptr [ebp - 8], eax",
+          "004ccb89 lea eax, [ebp - 8]",
+          "004ccb8c push eax",
+          "004ccb8d call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 369432397,
+      "name": "盘根窟",
+      "kind": "pet",
+      "phases": [
+        2114
+      ],
+      "phaseNames": [
+        "盘根窟"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2112,2113,2114,2115",
+      "source": {
+        "function": "0x4f43a3",
+        "call": "0x4f447b",
+        "target": "0x43cb6e",
+        "context": [
+          "004f4449 mov dword ptr [ebp - 8], eax",
+          "004f444c lea eax, [ebp - 8]",
+          "004f444f push eax",
+          "004f4450 call 0x424ecd",
+          "004f4455 mov ebx, dword ptr [ebp - 8]",
+          "004f4458 test ebx, ebx",
+          "004f445a je 0x4f4465",
+          "004f445c push ebx",
+          "004f445d call 0x57a226",
+          "004f4462 add esp, 4",
+          "004f4465 push dword ptr [ebp - 4]",
+          "004f4468 push 0x842",
+          "004f446d push 1",
+          "004f446f mov eax, 0x89ac80 ; '盘根窟'",
+          "004f4474 mov dword ptr [ebp - 8], eax",
+          "004f4477 lea eax, [ebp - 8]",
+          "004f447a push eax",
+          "004f447b call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 369432398,
+      "name": "流萤森",
+      "kind": "pet",
+      "phases": [
+        2115
+      ],
+      "phaseNames": [
+        "流萤森"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2112,2113,2114,2115",
+      "source": {
+        "function": "0x44f4df",
+        "call": "0x44f5b7",
+        "target": "0x43cb6e",
+        "context": [
+          "0044f585 mov dword ptr [ebp - 8], eax",
+          "0044f588 lea eax, [ebp - 8]",
+          "0044f58b push eax",
+          "0044f58c call 0x424ecd",
+          "0044f591 mov ebx, dword ptr [ebp - 8]",
+          "0044f594 test ebx, ebx",
+          "0044f596 je 0x44f5a1",
+          "0044f598 push ebx",
+          "0044f599 call 0x57a226",
+          "0044f59e add esp, 4",
+          "0044f5a1 push dword ptr [ebp - 4]",
+          "0044f5a4 push 0x843",
+          "0044f5a9 push 1",
+          "0044f5ab mov eax, 0x70680c ; '流萤森'",
+          "0044f5b0 mov dword ptr [ebp - 8], eax",
+          "0044f5b3 lea eax, [ebp - 8]",
+          "0044f5b6 push eax",
+          "0044f5b7 call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 369432400,
+      "name": "幽野林",
+      "kind": "pet",
+      "phases": [
+        2123
+      ],
+      "phaseNames": [
+        "幽野林"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2122,2123,2124,2125",
+      "source": {
+        "function": "0x4d311d",
+        "call": "0x4d31f5",
+        "target": "0x43cb6e",
+        "context": [
+          "004d31c3 mov dword ptr [ebp - 8], eax",
+          "004d31c6 lea eax, [ebp - 8]",
+          "004d31c9 push eax",
+          "004d31ca call 0x424ecd",
+          "004d31cf mov ebx, dword ptr [ebp - 8]",
+          "004d31d2 test ebx, ebx",
+          "004d31d4 je 0x4d31df",
+          "004d31d6 push ebx",
+          "004d31d7 call 0x57a226",
+          "004d31dc add esp, 4",
+          "004d31df push dword ptr [ebp - 4]",
+          "004d31e2 push 0x84b",
+          "004d31e7 push 1",
+          "004d31e9 mov eax, 0x89153f ; '炼狱海'",
+          "004d31ee mov dword ptr [ebp - 8], eax",
+          "004d31f1 lea eax, [ebp - 8]",
+          "004d31f4 push eax",
+          "004d31f5 call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 369432401,
+      "name": "炼狱海",
+      "kind": "pet",
+      "phases": [
+        2122
+      ],
+      "phaseNames": [
+        "炼狱海"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2122,2123,2124,2125",
+      "source": {
+        "function": "0x4cf741",
+        "call": "0x4cf819",
+        "target": "0x43cb6e",
+        "context": [
+          "004cf7e7 mov dword ptr [ebp - 8], eax",
+          "004cf7ea lea eax, [ebp - 8]",
+          "004cf7ed push eax",
+          "004cf7ee call 0x424ecd",
+          "004cf7f3 mov ebx, dword ptr [ebp - 8]",
+          "004cf7f6 test ebx, ebx",
+          "004cf7f8 je 0x4cf803",
+          "004cf7fa push ebx",
+          "004cf7fb call 0x57a226",
+          "004cf800 add esp, 4",
+          "004cf803 push dword ptr [ebp - 4]",
+          "004cf806 push 0x84a",
+          "004cf80b push 1",
+          "004cf80d mov eax, 0x70680c ; '流萤森'",
+          "004cf812 mov dword ptr [ebp - 8], eax",
+          "004cf815 lea eax, [ebp - 8]",
+          "004cf818 push eax",
+          "004cf819 call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 369434256,
+      "name": "风雪原",
+      "kind": "pet",
+      "phases": [
+        2124
+      ],
+      "phaseNames": [
+        "风雪原"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2122,2123,2124,2125",
+      "source": {
+        "function": "0x4f0565",
+        "call": "0x4f063d",
+        "target": "0x43cb6e",
+        "context": [
+          "004f060b mov dword ptr [ebp - 8], eax",
+          "004f060e lea eax, [ebp - 8]",
+          "004f0611 push eax",
+          "004f0612 call 0x424ecd",
+          "004f0617 mov ebx, dword ptr [ebp - 8]",
+          "004f061a test ebx, ebx",
+          "004f061c je 0x4f0627",
+          "004f061e push ebx",
+          "004f061f call 0x57a226",
+          "004f0624 add esp, 4",
+          "004f0627 push dword ptr [ebp - 4]",
+          "004f062a push 0x84c",
+          "004f062f push 1",
+          "004f0631 mov eax, 0x89b00d ; '风雪原'",
+          "004f0636 mov dword ptr [ebp - 8], eax",
+          "004f0639 lea eax, [ebp - 8]",
+          "004f063c push eax",
+          "004f063d call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 369644793,
+      "name": "碧水潭",
+      "kind": "pet",
+      "phases": [
+        2125
+      ],
+      "phaseNames": [
+        "碧水潭"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2122,2123,2124,2125",
+      "source": {
+        "function": "0x479436",
+        "call": "0x47950e",
+        "target": "0x43cb6e",
+        "context": [
+          "004794dc mov dword ptr [ebp - 8], eax",
+          "004794df lea eax, [ebp - 8]",
+          "004794e2 push eax",
+          "004794e3 call 0x424ecd",
+          "004794e8 mov ebx, dword ptr [ebp - 8]",
+          "004794eb test ebx, ebx",
+          "004794ed je 0x4794f8",
+          "004794ef push ebx",
+          "004794f0 call 0x57a226",
+          "004794f5 add esp, 4",
+          "004794f8 push dword ptr [ebp - 4]",
+          "004794fb push 0x84d",
+          "00479500 push 1",
+          "00479502 mov eax, 0x85b7f5 ; '碧水潭'",
+          "00479507 mov dword ptr [ebp - 8], eax",
+          "0047950a lea eax, [ebp - 8]",
+          "0047950d push eax",
+          "0047950e call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 371180171,
+      "name": "云武台",
+      "kind": "pet",
+      "phases": [
+        2142
+      ],
+      "phaseNames": [
+        "云武台"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2142,2143,2144,2145",
+      "source": {
+        "function": "0x4b5653",
+        "call": "0x4b5751",
+        "target": "0x43cb6e",
+        "context": [
+          "004b571f mov dword ptr [ebp - 8], eax",
+          "004b5722 lea eax, [ebp - 8]",
+          "004b5725 push eax",
+          "004b5726 call 0x424ecd",
+          "004b572b mov ebx, dword ptr [ebp - 8]",
+          "004b572e test ebx, ebx",
+          "004b5730 je 0x4b573b",
+          "004b5732 push ebx",
+          "004b5733 call 0x57a226",
+          "004b5738 add esp, 4",
+          "004b573b push dword ptr [ebp - 4]",
+          "004b573e push 0x85e",
+          "004b5743 push 1",
+          "004b5745 mov eax, 0x882387 ; '云武台'",
+          "004b574a mov dword ptr [ebp - 8], eax",
+          "004b574d lea eax, [ebp - 8]",
+          "004b5750 push eax",
+          "004b5751 call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 371210236,
+      "name": "熔心廊",
+      "kind": "pet",
+      "phases": [
+        2143
+      ],
+      "phaseNames": [
+        "熔心廊"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2142,2143,2144,2145",
+      "source": {
+        "function": "0x4842b4",
+        "call": "0x4843b2",
+        "target": "0x43cb6e",
+        "context": [
+          "00484380 mov dword ptr [ebp - 8], eax",
+          "00484383 lea eax, [ebp - 8]",
+          "00484386 push eax",
+          "00484387 call 0x424ecd",
+          "0048438c mov ebx, dword ptr [ebp - 8]",
+          "0048438f test ebx, ebx",
+          "00484391 je 0x48439c",
+          "00484393 push ebx",
+          "00484394 call 0x57a226",
+          "00484399 add esp, 4",
+          "0048439c push dword ptr [ebp - 4]",
+          "0048439f push 0x85f",
+          "004843a4 push 1",
+          "004843a6 mov eax, 0x869783 ; '熔心廊'",
+          "004843ab mov dword ptr [ebp - 8], eax",
+          "004843ae lea eax, [ebp - 8]",
+          "004843b1 push eax",
+          "004843b2 call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 371257959,
+      "name": "咒石岭",
+      "kind": "pet",
+      "phases": [
+        2144
+      ],
+      "phaseNames": [
+        "咒石岭"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2142,2143,2144,2145",
+      "source": {
+        "function": "0x4c1c71",
+        "call": "0x4c1d6f",
+        "target": "0x43cb6e",
+        "context": [
+          "004c1d3d mov dword ptr [ebp - 8], eax",
+          "004c1d40 lea eax, [ebp - 8]",
+          "004c1d43 push eax",
+          "004c1d44 call 0x424ecd",
+          "004c1d49 mov ebx, dword ptr [ebp - 8]",
+          "004c1d4c test ebx, ebx",
+          "004c1d4e je 0x4c1d59",
+          "004c1d50 push ebx",
+          "004c1d51 call 0x57a226",
+          "004c1d56 add esp, 4",
+          "004c1d59 push dword ptr [ebp - 4]",
+          "004c1d5c push 0x860",
+          "004c1d61 push 1",
+          "004c1d63 mov eax, 0x887da3 ; '咒石岭'",
+          "004c1d68 mov dword ptr [ebp - 8], eax",
+          "004c1d6b lea eax, [ebp - 8]",
+          "004c1d6e push eax",
+          "004c1d6f call 0x43cb6e"
+        ]
+      }
+    },
+    {
+      "controlId": 371300326,
+      "name": "罡风崖",
+      "kind": "pet",
+      "phases": [
+        2145
+      ],
+      "phaseNames": [
+        "罡风崖"
+      ],
+      "staminaCost": 0,
+      "quotaLimit": 2,
+      "quotaPool": "quota:2142,2143,2144,2145",
+      "source": {
+        "function": "0x48a158",
+        "call": "0x48a256",
+        "target": "0x43cb6e",
+        "context": [
+          "0048a224 mov dword ptr [ebp - 8], eax",
+          "0048a227 lea eax, [ebp - 8]",
+          "0048a22a push eax",
+          "0048a22b call 0x424ecd",
+          "0048a230 mov ebx, dword ptr [ebp - 8]",
+          "0048a233 test ebx, ebx",
+          "0048a235 je 0x48a240",
+          "0048a237 push ebx",
+          "0048a238 call 0x57a226",
+          "0048a23d add esp, 4",
+          "0048a240 push dword ptr [ebp - 4]",
+          "0048a243 push 0x861",
+          "0048a248 push 1",
+          "0048a24a mov eax, 0x87248e ; '罡风崖'",
+          "0048a24f mov dword ptr [ebp - 8], eax",
+          "0048a252 lea eax, [ebp - 8]",
+          "0048a255 push eax",
+          "0048a256 call 0x43cb6e"
+        ]
+      }
+    }
+  ],
+  "noticeSources": [
+    {
+      "mapId": 2001,
+      "noticeSources": [
+        {
+          "bytes": 4720,
+          "bossNotices": 1,
+          "sha256": "39ea427220730af2f391c03a197408eb914893a62b62333c57664527309bde69"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2004,
+      "noticeSources": [
+        {
+          "bytes": 4720,
+          "bossNotices": 1,
+          "sha256": "39ea427220730af2f391c03a197408eb914893a62b62333c57664527309bde69"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2005,
+      "noticeSources": [
+        {
+          "bytes": 4720,
+          "bossNotices": 1,
+          "sha256": "39ea427220730af2f391c03a197408eb914893a62b62333c57664527309bde69"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2006,
+      "noticeSources": [
+        {
+          "bytes": 4720,
+          "bossNotices": 1,
+          "sha256": "39ea427220730af2f391c03a197408eb914893a62b62333c57664527309bde69"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2026,
+      "noticeSources": [],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": true
+    },
+    {
+      "mapId": 2028,
+      "noticeSources": [],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": true
+    },
+    {
+      "mapId": 2031,
+      "noticeSources": [],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": true
+    },
+    {
+      "mapId": 2032,
+      "noticeSources": [],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": true
+    },
+    {
+      "mapId": 2044,
+      "noticeSources": [
+        {
+          "bytes": 5360,
+          "bossNotices": 1,
+          "sha256": "41044fe6a34ddb776a2613aa4f7a714e10872f94de2e06c76b53336bde28f431"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2045,
+      "noticeSources": [
+        {
+          "bytes": 5360,
+          "bossNotices": 1,
+          "sha256": "41044fe6a34ddb776a2613aa4f7a714e10872f94de2e06c76b53336bde28f431"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2047,
+      "noticeSources": [
+        {
+          "bytes": 5360,
+          "bossNotices": 1,
+          "sha256": "41044fe6a34ddb776a2613aa4f7a714e10872f94de2e06c76b53336bde28f431"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2048,
+      "noticeSources": [
+        {
+          "bytes": 5360,
+          "bossNotices": 1,
+          "sha256": "41044fe6a34ddb776a2613aa4f7a714e10872f94de2e06c76b53336bde28f431"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2094,
+      "noticeSources": [
+        {
+          "bytes": 2005,
+          "bossNotices": 0,
+          "sha256": "8302fbba21bd49fdb2c99f7ea32f534a2213244f668cef5290f4c9585a24fb5c"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2095,
+      "noticeSources": [
+        {
+          "bytes": 2005,
+          "bossNotices": 1,
+          "sha256": "8302fbba21bd49fdb2c99f7ea32f534a2213244f668cef5290f4c9585a24fb5c"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2096,
+      "noticeSources": [
+        {
+          "bytes": 2341,
+          "bossNotices": 0,
+          "sha256": "eb875cc0be589eff64014cf1a79862ecac395ffc28f9e5664c61713c45716391"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2097,
+      "noticeSources": [
+        {
+          "bytes": 2341,
+          "bossNotices": 1,
+          "sha256": "eb875cc0be589eff64014cf1a79862ecac395ffc28f9e5664c61713c45716391"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2098,
+      "noticeSources": [
+        {
+          "bytes": 2518,
+          "bossNotices": 0,
+          "sha256": "5436ca2d448c492202fcd1d87438bc225966b87f284404c0c78a0f3e907d77af"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2099,
+      "noticeSources": [
+        {
+          "bytes": 2518,
+          "bossNotices": 1,
+          "sha256": "5436ca2d448c492202fcd1d87438bc225966b87f284404c0c78a0f3e907d77af"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2100,
+      "noticeSources": [
+        {
+          "bytes": 2706,
+          "bossNotices": 0,
+          "sha256": "bedf4b8fa66d08458a59cbe1f6cc7724717e7cdd86d9505e7e07f1f7693f085d"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2101,
+      "noticeSources": [
+        {
+          "bytes": 2706,
+          "bossNotices": 1,
+          "sha256": "bedf4b8fa66d08458a59cbe1f6cc7724717e7cdd86d9505e7e07f1f7693f085d"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2102,
+      "noticeSources": [
+        {
+          "bytes": 2613,
+          "bossNotices": 0,
+          "sha256": "b2ee8647992e535820ab72d4fa8aa60a7f14eb20a7066ab40e7f07d4f10fbcb4"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2103,
+      "noticeSources": [
+        {
+          "bytes": 2613,
+          "bossNotices": 1,
+          "sha256": "b2ee8647992e535820ab72d4fa8aa60a7f14eb20a7066ab40e7f07d4f10fbcb4"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2104,
+      "noticeSources": [
+        {
+          "bytes": 2687,
+          "bossNotices": 0,
+          "sha256": "77ebc4984250f6f87869196121c08e52a1aafed7e5f3bf01b66f646bbefc129b"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2105,
+      "noticeSources": [
+        {
+          "bytes": 2687,
+          "bossNotices": 1,
+          "sha256": "77ebc4984250f6f87869196121c08e52a1aafed7e5f3bf01b66f646bbefc129b"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2106,
+      "noticeSources": [
+        {
+          "bytes": 2647,
+          "bossNotices": 0,
+          "sha256": "41bf14bdffafde6913d5e37c686daf47968d15e25a129359798140164bd90c0c"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2107,
+      "noticeSources": [
+        {
+          "bytes": 2647,
+          "bossNotices": 1,
+          "sha256": "41bf14bdffafde6913d5e37c686daf47968d15e25a129359798140164bd90c0c"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2108,
+      "noticeSources": [
+        {
+          "bytes": 2649,
+          "bossNotices": 0,
+          "sha256": "898ae4ef264990e63f9622107fcc88016d20966fc6249c409688d3e8f1ff7d3a"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2109,
+      "noticeSources": [
+        {
+          "bytes": 2649,
+          "bossNotices": 1,
+          "sha256": "898ae4ef264990e63f9622107fcc88016d20966fc6249c409688d3e8f1ff7d3a"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2128,
+      "noticeSources": [
+        {
+          "bytes": 879,
+          "bossNotices": 1,
+          "sha256": "e8a26c768238865e7aa3e6a7c1ebfc283eebe6ac41e4fbfccae91a827888e68c"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2129,
+      "noticeSources": [
+        {
+          "bytes": 865,
+          "bossNotices": 1,
+          "sha256": "36101c06485ecd45d456b0bcfa3476db8da6d49e6cf4feb2ff25ae288412323b"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2130,
+      "noticeSources": [
+        {
+          "bytes": 917,
+          "bossNotices": 1,
+          "sha256": "42e1caf6f147f32ea1575d76769de1ade89d5bbd2488135eb71bc90d8b9264ab"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2131,
+      "noticeSources": [
+        {
+          "bytes": 906,
+          "bossNotices": 1,
+          "sha256": "01372093b51454cf4dedc59f91a3accdfaac84edfecba65ed13d99dd086ad194"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 7001,
+      "noticeSources": [
+        {
+          "bytes": 1398,
+          "bossNotices": 0,
+          "sha256": "5f8a8b6a1964bcbc1d3e3d9d20209290dc7c18b088e54235018d3ab0441dfdd3"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 7002,
+      "noticeSources": [
+        {
+          "bytes": 728,
+          "bossNotices": 0,
+          "sha256": "36df68f0941b167b9c7e84541a6e59d8ea1f1bd10837cc3716e15f0d8c5b63b8"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 7001,
+      "noticeSources": [
+        {
+          "bytes": 1398,
+          "bossNotices": 0,
+          "sha256": "5f8a8b6a1964bcbc1d3e3d9d20209290dc7c18b088e54235018d3ab0441dfdd3"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 7003,
+      "noticeSources": [
+        {
+          "bytes": 728,
+          "bossNotices": 0,
+          "sha256": "d489b0d4b4f3e3d0ae4f4087d247f583e5ae0f743e17f83f417805001086c741"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 7001,
+      "noticeSources": [
+        {
+          "bytes": 1398,
+          "bossNotices": 0,
+          "sha256": "5f8a8b6a1964bcbc1d3e3d9d20209290dc7c18b088e54235018d3ab0441dfdd3"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 7004,
+      "noticeSources": [
+        {
+          "bytes": 728,
+          "bossNotices": 0,
+          "sha256": "022e5bf76d7508025ddaceec70fda2207e9cb3bbb91f1f1da5e7386fb9ef1df4"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 7001,
+      "noticeSources": [
+        {
+          "bytes": 1398,
+          "bossNotices": 0,
+          "sha256": "5f8a8b6a1964bcbc1d3e3d9d20209290dc7c18b088e54235018d3ab0441dfdd3"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 7005,
+      "noticeSources": [
+        {
+          "bytes": 1398,
+          "bossNotices": 0,
+          "sha256": "5f8a8b6a1964bcbc1d3e3d9d20209290dc7c18b088e54235018d3ab0441dfdd3"
+        }
+      ],
+      "bossNotices": 0,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2112,
+      "noticeSources": [
+        {
+          "bytes": 838,
+          "bossNotices": 1,
+          "sha256": "1f4b83075372c17f4ed657235e967a66066efffb029a5d3e4e8d3778ee3a96b7"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2113,
+      "noticeSources": [
+        {
+          "bytes": 838,
+          "bossNotices": 1,
+          "sha256": "1e485264fd193b65939564fa5cd8a3f85b455899f1e6ff2d1ba3686e200f7286"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2114,
+      "noticeSources": [
+        {
+          "bytes": 838,
+          "bossNotices": 1,
+          "sha256": "fce65c1624d9bf68e3959aecd78f31f4e5780dd4375e83294fe8589c145ad5e0"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2115,
+      "noticeSources": [
+        {
+          "bytes": 838,
+          "bossNotices": 1,
+          "sha256": "d10b0bdb1461c986651d4ca8c887c3ff4fb6a7ab2f355dab1dcd2fd3fa0e05a1"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2123,
+      "noticeSources": [
+        {
+          "bytes": 858,
+          "bossNotices": 1,
+          "sha256": "b7a68d22a6569cd22628e57f4e9589a27d97cedff0a97e34b14cae3d1b6c7a0c"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2122,
+      "noticeSources": [
+        {
+          "bytes": 858,
+          "bossNotices": 1,
+          "sha256": "b2af7c94766ece8a7c7d995dcea0c6297faef26a1aaf612778219c36f4a29eee"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2124,
+      "noticeSources": [
+        {
+          "bytes": 834,
+          "bossNotices": 1,
+          "sha256": "432ed125e13ec1f09a50389a3c42913608c56f692576d78debac51e9296242f8"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2125,
+      "noticeSources": [
+        {
+          "bytes": 832,
+          "bossNotices": 1,
+          "sha256": "b039dd198ee172af0ba671f7a101b864efb0481e8b15faf4ae558cf3acc077f8"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2142,
+      "noticeSources": [
+        {
+          "bytes": 213,
+          "bossNotices": 1,
+          "sha256": "03959d1282f766e75ce419fdf75f9be707e5a4c937cc512e77dbef4e0b2fa68a"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2143,
+      "noticeSources": [
+        {
+          "bytes": 214,
+          "bossNotices": 1,
+          "sha256": "bc9dd961a7436b3f82728ebd53babd7c9eed327918e1a1447f8f85d1bceab5fa"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2144,
+      "noticeSources": [
+        {
+          "bytes": 204,
+          "bossNotices": 1,
+          "sha256": "7e296fde92291c95b2d0969d49bdd9a9c43f98a96bbb4ba4e296b5b517f1abb1"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    },
+    {
+      "mapId": 2145,
+      "noticeSources": [
+        {
+          "bytes": 203,
+          "bossNotices": 1,
+          "sha256": "eba1125521372b0fd70c598f577170d5e38b1a8da928b5f6cec7938e80a7b3a0"
+        }
+      ],
+      "bossNotices": 1,
+      "zeroInitializedIfMissing": false
+    }
+  ],
+  "resourceSource": "Public Dungeon.xml dailyCountMax,shareDungeonID,consumePower,consumePointTicket. Mount quotas3 in six pools including three ice root/alternate pairs; pet maps2112..2145 in three independent pools of2. Pet training7001..7005 has no configured daily quota or stamina cost; server eligibility/rejection remains authoritative.",
+  "trainingProtocol": {
+    "extraBoss": "0x43292b..0x432a30: extra scene.copyHandler.bossDead with{} for7002..7005 before finishDungeon",
+    "reward": "0x435d9b..0x436197: scene.playerFourthHandler.petTrainReward with{} after syncDropInfoNew, items[].id/count at top level",
+    "publicClient": "ABC29607 uses{} petTrainReward and29620 forwards reply toCMD_GET_REWARD; no hardcoded invented reward IDs."
+  },
+  "waterLayerNotice": "Original constant0x70f0f0 contains a raw trace without<关卡> tags. UI calls0x424ecd, which only parses tagged records. Preserve zero-initialized notice bookkeeping for2026,2028,2031,2032 rather than silently treating raw trace as a loaded notice table.",
+  "liveVerifiedPerEntrance": false,
+  "labelMismatch": "Handlers0x4cf741 and0x4d311d contain stale/mismatched text labels. Their actual create arguments are2122 and2123 respectively. This implementation matches the selected current UI name to the verified public Dungeon.xml map identity (炼狱海2122,幽野林2123), not to those old diagnostic labels."
+}

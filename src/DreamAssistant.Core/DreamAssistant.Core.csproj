@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Product>造梦行囊</Product>
+    <AssemblyTitle>造梦行囊核心组件</AssemblyTitle>
+  </PropertyGroup>
+  <ItemGroup><EmbeddedResource Include="Data/catalog.json" /><EmbeddedResource Include="Data/mainline-links.json" /><EmbeddedResource Include="Data/mainline-previews.json" /><EmbeddedResource Include="Data/quest-rewards.json" /><EmbeddedResource Include="Data/wanted-rewards.json" /><EmbeddedResource Include="Data/capture-ranges.json" /><EmbeddedResource Include="Data/point-execution-rules.json" /><EmbeddedResource Include="Data/daily-workflows.json" /><EmbeddedResource Include="Data/daily-operations.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Data/crafting-recipes.json" /><EmbeddedResource Include="Data/gear-limits.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../../backend/drop-item-names.json" LogicalName="DreamAssistant.Core.Data.item-names.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Data/shop-preview.json" /><EmbeddedResource Include="Data/item-icons.json" /><EmbeddedResource Include="Data/gear-icons.json" /><EmbeddedResource Include="Data/companion-icons.json" /><EmbeddedResource Include="Data/shop-items.json" LogicalName="DreamAssistant.Core.Data.shop-items.json" /><EmbeddedResource Include="Data/survival-preview.json" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Data/legacy-daily-keys.json" /></ItemGroup>
+</Project>

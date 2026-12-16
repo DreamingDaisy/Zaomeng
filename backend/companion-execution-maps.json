@@ -1,0 +1,385 @@
+[
+  {
+    "mapId": 2001,
+    "name": "悲鸣冰川",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2001,2132",
+    "quotaId": 2001
+  },
+  {
+    "mapId": 2004,
+    "name": "悲鸣冰川2",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2005,
+    "name": "悲鸣冰川3",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2006,
+    "name": "悲鸣冰川4",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2026,
+    "name": "悲鸣冰川",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2026,2133",
+    "quotaId": 2026
+  },
+  {
+    "mapId": 2028,
+    "name": "悲鸣冰川6",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2031,
+    "name": "悲鸣冰川7",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2032,
+    "name": "悲鸣冰川8",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2044,
+    "name": "悲鸣冰川",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2044,2134",
+    "quotaId": 2044
+  },
+  {
+    "mapId": 2045,
+    "name": "悲鸣冰川9-2",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2047,
+    "name": "悲鸣冰川9-3",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2048,
+    "name": "悲鸣冰川9-4",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2094,
+    "name": "沙底层",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2094,2096,2098,2100",
+    "quotaId": 2094
+  },
+  {
+    "mapId": 2095,
+    "name": "枯月流沙1boss",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2096,
+    "name": "沙暴层",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2094,2096,2098,2100",
+    "quotaId": 2096
+  },
+  {
+    "mapId": 2097,
+    "name": "枯月流沙2boss",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2098,
+    "name": "寒沙层",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2094,2096,2098,2100",
+    "quotaId": 2098
+  },
+  {
+    "mapId": 2099,
+    "name": "枯月流沙3boss",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2100,
+    "name": "流沙层",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2094,2096,2098,2100",
+    "quotaId": 2100
+  },
+  {
+    "mapId": 2101,
+    "name": "枯月流沙4boss",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2102,
+    "name": "藤蔓层",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2102,2104,2106,2108",
+    "quotaId": 2102
+  },
+  {
+    "mapId": 2103,
+    "name": "藤蔓1boss",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2104,
+    "name": "毒雾层",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2102,2104,2106,2108",
+    "quotaId": 2104
+  },
+  {
+    "mapId": 2105,
+    "name": "毒雾2boss",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2106,
+    "name": "沼泽层",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2102,2104,2106,2108",
+    "quotaId": 2106
+  },
+  {
+    "mapId": 2107,
+    "name": "沼泽3boss",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2108,
+    "name": "鬼火层",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2102,2104,2106,2108",
+    "quotaId": 2108
+  },
+  {
+    "mapId": 2109,
+    "name": "鬼火4boss",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 2128,
+    "name": "丰草层",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2128,2129,2130,2131",
+    "quotaId": 2128
+  },
+  {
+    "mapId": 2129,
+    "name": "繁花层",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2128,2129,2130,2131",
+    "quotaId": 2129
+  },
+  {
+    "mapId": 2130,
+    "name": "河谷层",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2128,2129,2130,2131",
+    "quotaId": 2130
+  },
+  {
+    "mapId": 2131,
+    "name": "云顶层",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2128,2129,2130,2131",
+    "quotaId": 2131
+  },
+  {
+    "mapId": 7001,
+    "name": "万灵馆",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true
+  },
+  {
+    "mapId": 7002,
+    "name": "静行",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "trainingBossNotice": true,
+    "petTrainReward": true
+  },
+  {
+    "mapId": 7003,
+    "name": "静武",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "trainingBossNotice": true,
+    "petTrainReward": true
+  },
+  {
+    "mapId": 7004,
+    "name": "静磐",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "trainingBossNotice": true,
+    "petTrainReward": true
+  },
+  {
+    "mapId": 7005,
+    "name": "静幻",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "trainingBossNotice": true,
+    "petTrainReward": true
+  },
+  {
+    "mapId": 2112,
+    "name": "桃花林",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2112,2113,2114,2115",
+    "quotaId": 2112
+  },
+  {
+    "mapId": 2113,
+    "name": "雷云台",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2112,2113,2114,2115",
+    "quotaId": 2113
+  },
+  {
+    "mapId": 2114,
+    "name": "盘根窟",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2112,2113,2114,2115",
+    "quotaId": 2114
+  },
+  {
+    "mapId": 2115,
+    "name": "流萤森",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2112,2113,2114,2115",
+    "quotaId": 2115
+  },
+  {
+    "mapId": 2123,
+    "name": "幽野林",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2122,2123,2124,2125",
+    "quotaId": 2123
+  },
+  {
+    "mapId": 2122,
+    "name": "炼狱海",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2122,2123,2124,2125",
+    "quotaId": 2122
+  },
+  {
+    "mapId": 2124,
+    "name": "风雪原",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2122,2123,2124,2125",
+    "quotaId": 2124
+  },
+  {
+    "mapId": 2125,
+    "name": "碧水潭",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2122,2123,2124,2125",
+    "quotaId": 2125
+  },
+  {
+    "mapId": 2142,
+    "name": "云武台",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2142,2143,2144,2145",
+    "quotaId": 2142
+  },
+  {
+    "mapId": 2143,
+    "name": "熔心廊",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2142,2143,2144,2145",
+    "quotaId": 2143
+  },
+  {
+    "mapId": 2144,
+    "name": "咒石岭",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2142,2143,2144,2145",
+    "quotaId": 2144
+  },
+  {
+    "mapId": 2145,
+    "name": "罡风崖",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2142,2143,2144,2145",
+    "quotaId": 2145
+  }
+]

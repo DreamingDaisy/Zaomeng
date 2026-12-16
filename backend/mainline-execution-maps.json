@@ -1,0 +1,392 @@
+[
+  {
+    "controlId": 369394274,
+    "mapId": 1,
+    "name": "玄武门",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394275,
+    "mapId": 2,
+    "name": "朱雀街",
+    "bossNotices": 4
+  },
+  {
+    "controlId": 369394276,
+    "mapId": 3,
+    "name": "未央宫",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394277,
+    "mapId": 4,
+    "name": "九华山麓",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394278,
+    "mapId": 5,
+    "name": "双溪寺",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394279,
+    "mapId": 6,
+    "name": "神光金岭",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394280,
+    "mapId": 7,
+    "name": "普陀山脚",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394281,
+    "mapId": 8,
+    "name": "九龙宝殿",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394282,
+    "mapId": 9,
+    "name": "法华灵洞",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394283,
+    "mapId": 10,
+    "name": "峨眉山道",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394284,
+    "mapId": 11,
+    "name": "清音阁",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394285,
+    "mapId": 12,
+    "name": "金顶云海",
+    "bossNotices": 2
+  },
+  {
+    "controlId": 369394286,
+    "mapId": 13,
+    "name": "五台山口",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394287,
+    "mapId": 14,
+    "name": "锦绣峰",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394288,
+    "mapId": 15,
+    "name": "万佛朝阁",
+    "bossNotices": 2
+  },
+  {
+    "controlId": 369394273,
+    "mapId": 16,
+    "name": "冥海",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394289,
+    "mapId": 17,
+    "name": "金沙村",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394290,
+    "mapId": 18,
+    "name": "百仙园",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394291,
+    "mapId": 19,
+    "name": "傲来国",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394292,
+    "mapId": 20,
+    "name": "花果山",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394293,
+    "mapId": 21,
+    "name": "水帘洞",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394294,
+    "mapId": 22,
+    "name": "桃花谷",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394295,
+    "mapId": 23,
+    "name": "蝙蝠窟",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394296,
+    "mapId": 24,
+    "name": "七星洞",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394297,
+    "mapId": 25,
+    "name": "万妖穴",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394298,
+    "mapId": 26,
+    "name": "琉璃宫",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394299,
+    "mapId": 27,
+    "name": "金玉宫",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394300,
+    "mapId": 28,
+    "name": "浮天台",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394301,
+    "mapId": 29,
+    "name": "云川",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394302,
+    "mapId": 30,
+    "name": "苍梧渊",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394303,
+    "mapId": 31,
+    "name": "寒山坡",
+    "bossNotices": 2
+  },
+  {
+    "controlId": 369394304,
+    "mapId": 32,
+    "name": "冻天",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394305,
+    "mapId": 33,
+    "name": "蜃楼城",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394306,
+    "mapId": 34,
+    "name": "幻境阁",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394307,
+    "mapId": 35,
+    "name": "壶中洞天",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394308,
+    "mapId": 36,
+    "name": "夙夜径",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394309,
+    "mapId": 37,
+    "name": "太虚星河",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394310,
+    "mapId": 38,
+    "name": "钟晷极地",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394311,
+    "mapId": 39,
+    "name": "星域",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394312,
+    "mapId": 40,
+    "name": "凌云渡",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394313,
+    "mapId": 41,
+    "name": "蓝毗尼园",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394314,
+    "mapId": 42,
+    "name": "菩提道场",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394315,
+    "mapId": 43,
+    "name": "七叶树窟",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394316,
+    "mapId": 44,
+    "name": "寒暑水",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394317,
+    "mapId": 45,
+    "name": "幕山",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394318,
+    "mapId": 46,
+    "name": "不周山",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394321,
+    "mapId": 47,
+    "name": "孤魂岭",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394322,
+    "mapId": 48,
+    "name": "通冥铁索",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394323,
+    "mapId": 49,
+    "name": "播冢山巅",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394324,
+    "mapId": 50,
+    "name": "罗浮山",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 369394320,
+    "mapId": 51,
+    "name": "岁暮荒园",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 369394319,
+    "mapId": 52,
+    "name": "梦影寺",
+    "bossNotices": 1
+  },
+  {
+    "controlId": 370598862,
+    "mapId": 53,
+    "name": "抱犊山",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 370848648,
+    "mapId": 54,
+    "name": "彼岸花海",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 370907613,
+    "mapId": 55,
+    "name": "往生路",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 371299678,
+    "mapId": 56,
+    "name": "罗酆谷",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 371299752,
+    "mapId": 57,
+    "name": "九泉",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 371303256,
+    "mapId": 58,
+    "name": "业火莲台",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 371570131,
+    "mapId": 59,
+    "name": "桃止山",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 371683240,
+    "mapId": 60,
+    "name": "幽都鬼城",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 371755021,
+    "mapId": 61,
+    "name": "万世冥阁",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 372052373,
+    "mapId": 62,
+    "name": "血河池",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 372339825,
+    "mapId": 63,
+    "name": "天禄金山",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 372446654,
+    "mapId": 64,
+    "name": "伏龙宝树",
+    "bossNotices": 0
+  },
+  {
+    "controlId": 372506302,
+    "mapId": 65,
+    "name": "金蟾宝宫",
+    "bossNotices": 0
+  }
+]

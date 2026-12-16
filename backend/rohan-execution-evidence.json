@@ -1,0 +1,734 @@
+{
+  "source": "All 27 original wrapper calls use first=6001, target=rohan stage, entryOnly flag=1. 0x425bf0 branches to create-only 0x425d9c; code200 then jumps 0x4260d0 ->0x426393; target uses normal worker at0x42640c. Public Dungeon.xml limits common6001 to3 daily, not individual target stages. Wrapper repeats the pair every round.",
+  "maps": [
+    {
+      "mapId": 6002,
+      "name": "坐鹿罗汉",
+      "wrapper": {
+        "function": "0x479657",
+        "call": "0x47972d",
+        "context": [
+          "0047970c mov dword ptr [ebp - 0xc], eax",
+          "0047970f cmp dword ptr [ebp - 0xc], 1",
+          "00479713 jne 0x479737",
+          "00479719 push 1",
+          "0047971b push 1",
+          "00479720 push dword ptr [ebp - 4]",
+          "00479723 push 0x1772",
+          "00479728 push 0x1771",
+          "0047972d call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1537,
+          "sha256": "1a3c0fea62a0d7be86e5170003198f8fee3bb8f878f132c79d7800abd23ca7c6"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6003,
+      "name": "欢喜罗汉",
+      "wrapper": {
+        "function": "0x4d967e",
+        "call": "0x4d9754",
+        "context": [
+          "004d9733 mov dword ptr [ebp - 0xc], eax",
+          "004d9736 cmp dword ptr [ebp - 0xc], 1",
+          "004d973a jne 0x4d975e",
+          "004d9740 push 1",
+          "004d9742 push 1",
+          "004d9747 push dword ptr [ebp - 4]",
+          "004d974a push 0x1773",
+          "004d974f push 0x1771",
+          "004d9754 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1538,
+          "sha256": "ea2c0bd0d16e5eab503c04151c72c8999246cd55c35ac3d04628fbc14877cbbc"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6004,
+      "name": "举钵罗汉",
+      "wrapper": {
+        "function": "0x4d9d13",
+        "call": "0x4d9de9",
+        "context": [
+          "004d9dc8 mov dword ptr [ebp - 0xc], eax",
+          "004d9dcb cmp dword ptr [ebp - 0xc], 1",
+          "004d9dcf jne 0x4d9df3",
+          "004d9dd5 push 1",
+          "004d9dd7 push 1",
+          "004d9ddc push dword ptr [ebp - 4]",
+          "004d9ddf push 0x1774",
+          "004d9de4 push 0x1771",
+          "004d9de9 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1538,
+          "sha256": "dd07f3e46f238ea1fd7aab4b01515ee67bed85a0fa09c07e85793b2366394878"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6005,
+      "name": "托塔罗汉",
+      "wrapper": {
+        "function": "0x489b15",
+        "call": "0x489beb",
+        "context": [
+          "00489bca mov dword ptr [ebp - 0xc], eax",
+          "00489bcd cmp dword ptr [ebp - 0xc], 1",
+          "00489bd1 jne 0x489bf5",
+          "00489bd7 push 1",
+          "00489bd9 push 1",
+          "00489bde push dword ptr [ebp - 4]",
+          "00489be1 push 0x1775",
+          "00489be6 push 0x1771",
+          "00489beb call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1538,
+          "sha256": "a41165eeab8e8a0fe94c7609a9429867de3f50874bfc39842c36b13e7cc01196"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6006,
+      "name": "静坐罗汉",
+      "wrapper": {
+        "function": "0x48b80a",
+        "call": "0x48b8e0",
+        "context": [
+          "0048b8bf mov dword ptr [ebp - 0xc], eax",
+          "0048b8c2 cmp dword ptr [ebp - 0xc], 1",
+          "0048b8c6 jne 0x48b8ea",
+          "0048b8cc push 1",
+          "0048b8ce push 1",
+          "0048b8d3 push dword ptr [ebp - 4]",
+          "0048b8d6 push 0x1776",
+          "0048b8db push 0x1771",
+          "0048b8e0 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1537,
+          "sha256": "8790298ac68167addbecc6e69567357b6780600e616d5a1def8fb4aa974c4ab9"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6007,
+      "name": "过江罗汉",
+      "wrapper": {
+        "function": "0x4c02d4",
+        "call": "0x4c03aa",
+        "context": [
+          "004c0389 mov dword ptr [ebp - 0xc], eax",
+          "004c038c cmp dword ptr [ebp - 0xc], 1",
+          "004c0390 jne 0x4c03b4",
+          "004c0396 push 1",
+          "004c0398 push 1",
+          "004c039d push dword ptr [ebp - 4]",
+          "004c03a0 push 0x1777",
+          "004c03a5 push 0x1771",
+          "004c03aa call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1539,
+          "sha256": "ea0e1d0ca0bf634dadbbf74a7a980de11754ac1e5e520be88ddb57f6a0e3e2e5"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6008,
+      "name": "布袋罗汉",
+      "wrapper": {
+        "function": "0x4d6f0f",
+        "call": "0x4d6fe5",
+        "context": [
+          "004d6fc4 mov dword ptr [ebp - 0xc], eax",
+          "004d6fc7 cmp dword ptr [ebp - 0xc], 1",
+          "004d6fcb jne 0x4d6fef",
+          "004d6fd1 push 1",
+          "004d6fd3 push 1",
+          "004d6fd8 push dword ptr [ebp - 4]",
+          "004d6fdb push 0x1778",
+          "004d6fe0 push 0x1771",
+          "004d6fe5 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1559,
+          "sha256": "e6be373b227df0c3449b3ae69081283fc8906195d1b7935fb2357d010790b8e3"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6009,
+      "name": "骑象罗汉",
+      "wrapper": {
+        "function": "0x4b7e69",
+        "call": "0x4b7f3f",
+        "context": [
+          "004b7f1e mov dword ptr [ebp - 0xc], eax",
+          "004b7f21 cmp dword ptr [ebp - 0xc], 1",
+          "004b7f25 jne 0x4b7f49",
+          "004b7f2b push 1",
+          "004b7f2d push 1",
+          "004b7f32 push dword ptr [ebp - 4]",
+          "004b7f35 push 0x1779",
+          "004b7f3a push 0x1771",
+          "004b7f3f call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1545,
+          "sha256": "e876c13a812ca694c8cf0d06cf15ea44aa671dcaa18aac6e2e6612a62a8d68d4"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6010,
+      "name": "芭蕉罗汉",
+      "wrapper": {
+        "function": "0x4b5423",
+        "call": "0x4b54f9",
+        "context": [
+          "004b54d8 mov dword ptr [ebp - 0xc], eax",
+          "004b54db cmp dword ptr [ebp - 0xc], 1",
+          "004b54df jne 0x4b5503",
+          "004b54e5 push 1",
+          "004b54e7 push 1",
+          "004b54ec push dword ptr [ebp - 4]",
+          "004b54ef push 0x177a",
+          "004b54f4 push 0x1771",
+          "004b54f9 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1565,
+          "sha256": "f7d5aa523529e52cbf145b252e3f03b01ded0b60c90baa49f104794a082a0587"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6011,
+      "name": "看门罗汉",
+      "wrapper": {
+        "function": "0x486b68",
+        "call": "0x486c3e",
+        "context": [
+          "00486c1d mov dword ptr [ebp - 0xc], eax",
+          "00486c20 cmp dword ptr [ebp - 0xc], 1",
+          "00486c24 jne 0x486c48",
+          "00486c2a push 1",
+          "00486c2c push 1",
+          "00486c31 push dword ptr [ebp - 4]",
+          "00486c34 push 0x177b",
+          "00486c39 push 0x1771",
+          "00486c3e call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1541,
+          "sha256": "d7f2c96484a6c879103b009544a16cb6e3a2b6127e5931b616a3b2445d62453c"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6012,
+      "name": "降龙罗汉",
+      "wrapper": {
+        "function": "0x498e50",
+        "call": "0x498f26",
+        "context": [
+          "00498f05 mov dword ptr [ebp - 0xc], eax",
+          "00498f08 cmp dword ptr [ebp - 0xc], 1",
+          "00498f0c jne 0x498f30",
+          "00498f12 push 1",
+          "00498f14 push 1",
+          "00498f19 push dword ptr [ebp - 4]",
+          "00498f1c push 0x177c",
+          "00498f21 push 0x1771",
+          "00498f26 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1542,
+          "sha256": "b02d524a9c70e7abd66e613e2a0cb12db73da2935ddebd229826a167ff34de53"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6013,
+      "name": "伏虎罗汉",
+      "wrapper": {
+        "function": "0x4d9c04",
+        "call": "0x4d9cda",
+        "context": [
+          "004d9cb9 mov dword ptr [ebp - 0xc], eax",
+          "004d9cbc cmp dword ptr [ebp - 0xc], 1",
+          "004d9cc0 jne 0x4d9ce4",
+          "004d9cc6 push 1",
+          "004d9cc8 push 1",
+          "004d9ccd push dword ptr [ebp - 4]",
+          "004d9cd0 push 0x177d",
+          "004d9cd5 push 0x1771",
+          "004d9cda call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1538,
+          "sha256": "71380f7d3094e3c3dc8df61cfdefdf69b1733851294d82911a686679a86c2b10"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6014,
+      "name": "探手罗汉",
+      "wrapper": {
+        "function": "0x4d515b",
+        "call": "0x4d5231",
+        "context": [
+          "004d5210 mov dword ptr [ebp - 0xc], eax",
+          "004d5213 cmp dword ptr [ebp - 0xc], 1",
+          "004d5217 jne 0x4d523b",
+          "004d521d push 1",
+          "004d521f push 1",
+          "004d5224 push dword ptr [ebp - 4]",
+          "004d5227 push 0x177e",
+          "004d522c push 0x1771",
+          "004d5231 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1539,
+          "sha256": "19288fd2a6815107dffd7a974246571d8d93e6950870a215296b3a6e725005bc"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6015,
+      "name": "长眉罗汉",
+      "wrapper": {
+        "function": "0x49e6bb",
+        "call": "0x49e791",
+        "context": [
+          "0049e770 mov dword ptr [ebp - 0xc], eax",
+          "0049e773 cmp dword ptr [ebp - 0xc], 1",
+          "0049e777 jne 0x49e79b",
+          "0049e77d push 1",
+          "0049e77f push 1",
+          "0049e784 push dword ptr [ebp - 4]",
+          "0049e787 push 0x177f",
+          "0049e78c push 0x1771",
+          "0049e791 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1538,
+          "sha256": "70aacf35c10f35d05f22eb6fa2c9191e840753afeacaa8d9b7a5b62721353357"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6016,
+      "name": "沉思罗汉",
+      "wrapper": {
+        "function": "0x47d137",
+        "call": "0x47d20d",
+        "context": [
+          "0047d1ec mov dword ptr [ebp - 0xc], eax",
+          "0047d1ef cmp dword ptr [ebp - 0xc], 1",
+          "0047d1f3 jne 0x47d217",
+          "0047d1f9 push 1",
+          "0047d1fb push 1",
+          "0047d200 push dword ptr [ebp - 4]",
+          "0047d203 push 0x1780",
+          "0047d208 push 0x1771",
+          "0047d20d call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1558,
+          "sha256": "90cc6d8a56107777a156366a637b7e5b30a60f72550991e673177b42ee780639"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6017,
+      "name": "笑狮罗汉",
+      "wrapper": {
+        "function": "0x4a6680",
+        "call": "0x4a6756",
+        "context": [
+          "004a6735 mov dword ptr [ebp - 0xc], eax",
+          "004a6738 cmp dword ptr [ebp - 0xc], 1",
+          "004a673c jne 0x4a6760",
+          "004a6742 push 1",
+          "004a6744 push 1",
+          "004a6749 push dword ptr [ebp - 4]",
+          "004a674c push 0x1781",
+          "004a6751 push 0x1771",
+          "004a6756 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1559,
+          "sha256": "3f23195f37c6daa6186d0e83a5752eae0671532e9d3c0a73c53339c0b1cbcb86"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6018,
+      "name": "挖耳罗汉",
+      "wrapper": {
+        "function": "0x4f48e8",
+        "call": "0x4f49be",
+        "context": [
+          "004f499d mov dword ptr [ebp - 0xc], eax",
+          "004f49a0 cmp dword ptr [ebp - 0xc], 1",
+          "004f49a4 jne 0x4f49c8",
+          "004f49aa push 1",
+          "004f49ac push 1",
+          "004f49b1 push dword ptr [ebp - 4]",
+          "004f49b4 push 0x1782",
+          "004f49b9 push 0x1771",
+          "004f49be call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1539,
+          "sha256": "d08b3eb727ab82df924912ad602263970bfa5c2a05ef50a4f30e83a979b4000e"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6102,
+      "name": "坐鹿罗汉2阶",
+      "wrapper": {
+        "function": "0x47cf07",
+        "call": "0x47cfdd",
+        "context": [
+          "0047cfbc mov dword ptr [ebp - 0xc], eax",
+          "0047cfbf cmp dword ptr [ebp - 0xc], 1",
+          "0047cfc3 jne 0x47cfe7",
+          "0047cfc9 push 1",
+          "0047cfcb push 1",
+          "0047cfd0 push dword ptr [ebp - 4]",
+          "0047cfd3 push 0x17d6",
+          "0047cfd8 push 0x1771",
+          "0047cfdd call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1525,
+          "sha256": "4eed0da582e7336dc9988338e2107b9fe02295fe4662617b26421534369dac15"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6103,
+      "name": "欢喜罗汉2阶",
+      "wrapper": {
+        "function": "0x47db43",
+        "call": "0x47dc19",
+        "context": [
+          "0047dbf8 mov dword ptr [ebp - 0xc], eax",
+          "0047dbfb cmp dword ptr [ebp - 0xc], 1",
+          "0047dbff jne 0x47dc23",
+          "0047dc05 push 1",
+          "0047dc07 push 1",
+          "0047dc0c push dword ptr [ebp - 4]",
+          "0047dc0f push 0x17d7",
+          "0047dc14 push 0x1771",
+          "0047dc19 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1531,
+          "sha256": "6b32615645b1ead16fcfa2a9d45561395580c1ef4c3a5bad9d3c765253458654"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6104,
+      "name": "举钵罗汉2阶",
+      "wrapper": {
+        "function": "0x49e422",
+        "call": "0x49e4f8",
+        "context": [
+          "0049e4d7 mov dword ptr [ebp - 0xc], eax",
+          "0049e4da cmp dword ptr [ebp - 0xc], 1",
+          "0049e4de jne 0x49e502",
+          "0049e4e4 push 1",
+          "0049e4e6 push 1",
+          "0049e4eb push dword ptr [ebp - 4]",
+          "0049e4ee push 0x17d8",
+          "0049e4f3 push 0x1771",
+          "0049e4f8 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1527,
+          "sha256": "5574bf2e762fb5718a6b90b51fcf3ecf42447d84c04d195f634eef8576a982b9"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6105,
+      "name": "托塔罗汉2阶",
+      "wrapper": {
+        "function": "0x47c46b",
+        "call": "0x47c541",
+        "context": [
+          "0047c520 mov dword ptr [ebp - 0xc], eax",
+          "0047c523 cmp dword ptr [ebp - 0xc], 1",
+          "0047c527 jne 0x47c54b",
+          "0047c52d push 1",
+          "0047c52f push 1",
+          "0047c534 push dword ptr [ebp - 4]",
+          "0047c537 push 0x17d9",
+          "0047c53c push 0x1771",
+          "0047c541 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1527,
+          "sha256": "a9c17d71ed7752f906ee74f5bb993eddae42f575f2f80561e65c171e4035b6fc"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6106,
+      "name": "静坐罗汉2阶",
+      "wrapper": {
+        "function": "0x4d2e0e",
+        "call": "0x4d2ee4",
+        "context": [
+          "004d2ec3 mov dword ptr [ebp - 0xc], eax",
+          "004d2ec6 cmp dword ptr [ebp - 0xc], 1",
+          "004d2eca jne 0x4d2eee",
+          "004d2ed0 push 1",
+          "004d2ed2 push 1",
+          "004d2ed7 push dword ptr [ebp - 4]",
+          "004d2eda push 0x17da",
+          "004d2edf push 0x1771",
+          "004d2ee4 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1528,
+          "sha256": "ac0a9fcb85b75a63020d2dec4121857f00b43785dcd162b1b17427d6f75709d9"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6107,
+      "name": "过江罗汉2阶",
+      "wrapper": {
+        "function": "0x4f23fc",
+        "call": "0x4f24d2",
+        "context": [
+          "004f24b1 mov dword ptr [ebp - 0xc], eax",
+          "004f24b4 cmp dword ptr [ebp - 0xc], 1",
+          "004f24b8 jne 0x4f24dc",
+          "004f24be push 1",
+          "004f24c0 push 1",
+          "004f24c5 push dword ptr [ebp - 4]",
+          "004f24c8 push 0x17db",
+          "004f24cd push 0x1771",
+          "004f24d2 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1528,
+          "sha256": "ed9308c43b335227e4e30e277ed974e2a8f266aa9d725ceb86afb09780caa94c"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6108,
+      "name": "布袋罗汉2阶",
+      "wrapper": {
+        "function": "0x485e39",
+        "call": "0x485f0f",
+        "context": [
+          "00485eee mov dword ptr [ebp - 0xc], eax",
+          "00485ef1 cmp dword ptr [ebp - 0xc], 1",
+          "00485ef5 jne 0x485f19",
+          "00485efb push 1",
+          "00485efd push 1",
+          "00485f02 push dword ptr [ebp - 4]",
+          "00485f05 push 0x17dc",
+          "00485f0a push 0x1771",
+          "00485f0f call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1549,
+          "sha256": "db20a9f05456da29b130c50b347fb8dd9444d497bdd666c756bf23b49a190fdf"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6111,
+      "name": "看门罗汉2阶",
+      "wrapper": {
+        "function": "0x48da2d",
+        "call": "0x48db03",
+        "context": [
+          "0048dae2 mov dword ptr [ebp - 0xc], eax",
+          "0048dae5 cmp dword ptr [ebp - 0xc], 1",
+          "0048dae9 jne 0x48db0d",
+          "0048daef push 1",
+          "0048daf1 push 1",
+          "0048daf6 push dword ptr [ebp - 4]",
+          "0048daf9 push 0x17df",
+          "0048dafe push 0x1771",
+          "0048db03 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1529,
+          "sha256": "9d5cd06a281f31dbe63e1065a4b2ec8768f7108ab7b03abdb904884f80121056"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6113,
+      "name": "伏虎罗汉2阶",
+      "wrapper": {
+        "function": "0x4c0642",
+        "call": "0x4c0718",
+        "context": [
+          "004c06f7 mov dword ptr [ebp - 0xc], eax",
+          "004c06fa cmp dword ptr [ebp - 0xc], 1",
+          "004c06fe jne 0x4c0722",
+          "004c0704 push 1",
+          "004c0706 push 1",
+          "004c070b push dword ptr [ebp - 4]",
+          "004c070e push 0x17e1",
+          "004c0713 push 0x1771",
+          "004c0718 call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1548,
+          "sha256": "98c038edb7f479c598a37b578509188217c59ba3532aa61a1f9787f197901798"
+        }
+      ],
+      "noticeDefaultZero": false
+    },
+    {
+      "mapId": 6213,
+      "name": "伏虎罗汉3阶",
+      "wrapper": {
+        "function": "0x4d39c7",
+        "call": "0x4d3a9d",
+        "context": [
+          "004d3a7c mov dword ptr [ebp - 0xc], eax",
+          "004d3a7f cmp dword ptr [ebp - 0xc], 1",
+          "004d3a83 jne 0x4d3aa7",
+          "004d3a89 push 1",
+          "004d3a8b push 1",
+          "004d3a90 push dword ptr [ebp - 4]",
+          "004d3a93 push 0x1845",
+          "004d3a98 push 0x1771",
+          "004d3a9d call 0x4258d5"
+        ]
+      },
+      "noticeSource": [
+        {
+          "bossNotices": 1,
+          "bytes": 1529,
+          "sha256": "9df16efce932e9c6423ff5454236aca66fde644bf42f72160379fe178d559848"
+        }
+      ],
+      "noticeDefaultZero": false
+    }
+  ]
+}

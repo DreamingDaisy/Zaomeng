@@ -1,0 +1,483 @@
+[
+  {
+    "controlId": 369394331,
+    "mapId": 300,
+    "name": "噩梦苍梧渊",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      300
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394332,
+    "mapId": 310,
+    "name": "噩梦寒山坡",
+    "bossNotices": 2,
+    "staminaCost": 60,
+    "phases": [
+      310
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394333,
+    "mapId": 320,
+    "name": "噩梦冻天",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      320
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394334,
+    "mapId": 330,
+    "name": "噩梦蜃楼城",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      330
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394335,
+    "mapId": 340,
+    "name": "噩梦幻境阁",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      340
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394336,
+    "mapId": 350,
+    "name": "噩梦壶中洞天",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      350
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394337,
+    "mapId": 360,
+    "name": "噩梦夙夜径",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      360
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394338,
+    "mapId": 370,
+    "name": "噩梦太虚星河",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      370
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394339,
+    "mapId": 380,
+    "name": "噩梦钟晷极地",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      380
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394340,
+    "mapId": 400,
+    "name": "噩梦凌云渡",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      400
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394341,
+    "mapId": 410,
+    "name": "噩梦蓝毗尼园",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      410
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394342,
+    "mapId": 420,
+    "name": "噩梦菩提道场",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      420
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394343,
+    "mapId": 430,
+    "name": "噩梦七叶树窟",
+    "bossNotices": 3,
+    "staminaCost": 60,
+    "phases": [
+      430
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394344,
+    "mapId": 440,
+    "name": "噩梦寒暑水",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      440
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394345,
+    "mapId": 450,
+    "name": "噩梦幕山",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      450
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394346,
+    "mapId": 460,
+    "name": "噩梦不周山",
+    "bossNotices": 4,
+    "staminaCost": 60,
+    "phases": [
+      460,
+      461
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394346,
+    "mapId": 461,
+    "name": "噩梦不周山-合体剑",
+    "bossNotices": 1,
+    "staminaCost": 0,
+    "phases": [
+      461
+    ],
+    "continuation": true
+  },
+  {
+    "controlId": 369394349,
+    "mapId": 500,
+    "name": "噩梦孤魂岭",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      500
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394350,
+    "mapId": 501,
+    "name": "噩梦通冥铁索",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      501,
+      10260
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394351,
+    "mapId": 502,
+    "name": "噩梦播冢山巅",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      502
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394352,
+    "mapId": 503,
+    "name": "噩梦罗浮山",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      503
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394348,
+    "mapId": 504,
+    "name": "噩梦岁暮荒园",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      504,
+      10300
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394347,
+    "mapId": 505,
+    "name": "噩梦梦影寺",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      505
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 370717286,
+    "mapId": 506,
+    "name": "噩梦抱犊山",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      506
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 370907630,
+    "mapId": 507,
+    "name": "噩梦彼岸花海",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      507,
+      10350
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 370954640,
+    "mapId": 508,
+    "name": "噩梦往生路",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      508
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 371299693,
+    "mapId": 509,
+    "name": "噩梦罗酆谷",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      509
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 371300308,
+    "mapId": 510,
+    "name": "噩梦九泉",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      510,
+      10360
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 371303259,
+    "mapId": 511,
+    "name": "噩梦业火莲台",
+    "bossNotices": 1,
+    "staminaCost": 60,
+    "phases": [
+      511
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 371611758,
+    "mapId": 512,
+    "name": "噩梦桃止山",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      512
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 371713336,
+    "mapId": 513,
+    "name": "噩梦幽都鬼城",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      513,
+      10390
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 371784534,
+    "mapId": 514,
+    "name": "噩梦万世冥阁",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      514
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 372052421,
+    "mapId": 515,
+    "name": "噩梦血河池",
+    "bossNotices": 0,
+    "staminaCost": 120,
+    "phases": [
+      515,
+      516
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 372052421,
+    "mapId": 516,
+    "name": "噩梦血河池二阶段",
+    "bossNotices": 0,
+    "staminaCost": 0,
+    "phases": [
+      516
+    ],
+    "continuation": true
+  },
+  {
+    "controlId": 372399749,
+    "mapId": 600,
+    "name": "噩梦天禄金山",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      600
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 372506273,
+    "mapId": 601,
+    "name": "噩梦伏龙宝树",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      601,
+      10400
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 372506494,
+    "mapId": 602,
+    "name": "噩梦金蟾宝宫",
+    "bossNotices": 0,
+    "staminaCost": 60,
+    "phases": [
+      602
+    ],
+    "continuation": false
+  },
+  {
+    "controlId": 369394350,
+    "mapId": 10260,
+    "name": "噩梦通冥铁索-BOSS",
+    "bossNotices": 1,
+    "staminaCost": 0,
+    "phases": [
+      10260
+    ],
+    "continuation": true
+  },
+  {
+    "controlId": 369394348,
+    "mapId": 10300,
+    "name": "噩梦岁暮荒园-BOSS",
+    "bossNotices": 1,
+    "staminaCost": 0,
+    "phases": [
+      10300
+    ],
+    "continuation": true
+  },
+  {
+    "controlId": 370907630,
+    "mapId": 10350,
+    "name": "噩梦叶妖沙华-BOSS",
+    "bossNotices": 1,
+    "staminaCost": 0,
+    "phases": [
+      10350
+    ],
+    "continuation": true
+  },
+  {
+    "controlId": 371300308,
+    "mapId": 10360,
+    "name": "噩梦摆渡冥将-BOSS",
+    "bossNotices": 0,
+    "staminaCost": 0,
+    "phases": [
+      10360
+    ],
+    "continuation": true
+  },
+  {
+    "controlId": 371713336,
+    "mapId": 10390,
+    "name": "噩梦幽冥鬼子-BOSS",
+    "bossNotices": 0,
+    "staminaCost": 0,
+    "phases": [
+      10390
+    ],
+    "continuation": true
+  },
+  {
+    "controlId": 372506273,
+    "mapId": 10400,
+    "name": "噩梦伏藏龙-BOSS",
+    "bossNotices": 0,
+    "staminaCost": 0,
+    "phases": [
+      10400
+    ],
+    "continuation": true
+  }
+]

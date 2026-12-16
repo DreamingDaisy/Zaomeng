@@ -1,0 +1,113 @@
+{
+  "extra": {
+    "test": {
+      "required uInt32 unsigned": 1,
+      "required sInt32 signed": 2,
+      "required int32 signedAlias": 3,
+      "required double doubleValue": 4,
+      "required float floatValue": 5,
+      "repeated uInt32 numbers": 6,
+      "repeated string strings": 7,
+      "optional string text": 8,
+      "message child": {
+        "required uInt32 id": 1
+      },
+      "repeated child children": 9
+    }
+  },
+  "cases": [
+    {
+      "route": "gate.gateHandler.queryEntry",
+      "value": {
+        "code": 200,
+        "port": 12345,
+        "host": "synthetic.example.invalid"
+      },
+      "hex": "08c80110b9601a1973796e7468657469632e6578616d706c652e696e76616c6964"
+    },
+    {
+      "route": "connector.entryHandler.auth",
+      "value": {
+        "code": 200,
+        "user": {
+          "_id": 123,
+          "name": "synthetic-user",
+          "gem": 0,
+          "totalGem": 0,
+          "usedGem": 0,
+          "vipLevel": 0,
+          "vipExp": 0,
+          "from": "synthetic",
+          "loginCount": 0,
+          "lastLoginTime": 0,
+          "createTime": "synthetic",
+          "gmLevel": 0,
+          "records": [
+            {
+              "active": 1,
+              "data": {
+                "_id": "synthetic-record-1",
+                "userId": 123,
+                "logoutTime": 1700000000000,
+                "p1": {
+                  "charID": 1,
+                  "kindName": "synthetic-character",
+                  "hpMax": 0,
+                  "mpMax": 0,
+                  "reHP": 0,
+                  "reMP": 0,
+                  "lucky": 0,
+                  "level": 23,
+                  "experience": 0,
+                  "atk": 0,
+                  "magRes": 0,
+                  "phyDef": 0,
+                  "toughness": 0,
+                  "critical": 0,
+                  "guardian": 0,
+                  "hit": 0,
+                  "dodge": 0,
+                  "awakenPoint1": 0,
+                  "awakenPoint2": 0
+                }
+              }
+            },
+            {
+              "active": 0
+            }
+          ]
+        }
+      },
+      "hex": "08c80112cc01087b120e73796e7468657469632d7573657218002000280030003800420973796e74686574696348005100000000000000005a0973796e74686574696360006a860108011281010a1273796e7468657469632d7265636f72642d31107b4100008056febc784252600801121373796e7468657469632d63686172616374657218002000280030003800401748005000590000000000000000600069000000000000000071000000000000000078008101000000000000000089010000000000000000980100a001006a020800"
+    },
+    {
+      "route": "test",
+      "value": {
+        "unsigned": 4294967295,
+        "signed": -200,
+        "signedAlias": 43,
+        "doubleValue": 42.5,
+        "floatValue": 1.25,
+        "numbers": [
+          0,
+          128,
+          4294967295
+        ],
+        "strings": [
+          "ASCII",
+          "中文"
+        ],
+        "text": "🙂",
+        "children": [
+          {
+            "id": 1
+          },
+          {
+            "id": 2
+          }
+        ]
+      },
+      "hex": "08ffffffff0f108f0318562100000000004045402d0000a03f3003008001ffffffff0f3a0541534349493a06e4b8ade696874204f09f99824a0208014a020802"
+    }
+  ]
+}

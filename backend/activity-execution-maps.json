@@ -1,0 +1,319 @@
+[
+  {
+    "mapId": 2085,
+    "name": "年兽",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2061,2062,2085",
+    "quotaId": 2085
+  },
+  {
+    "mapId": 2033,
+    "name": "广寒宫",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2033",
+    "quotaId": 2033
+  },
+  {
+    "mapId": 2057,
+    "name": "广寒宫",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2057",
+    "quotaId": 2057
+  },
+  {
+    "mapId": 2083,
+    "name": "造梦花园",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2083,2084",
+    "quotaId": 2083
+  },
+  {
+    "mapId": 2084,
+    "name": "造梦花园",
+    "bossNotices": 2,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2083,2084",
+    "quotaId": 2084
+  },
+  {
+    "mapId": 2081,
+    "name": "刑天",
+    "bossNotices": 2,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2050,2051,2081",
+    "quotaId": 2081
+  },
+  {
+    "mapId": 2029,
+    "name": "解救牛郎",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2029",
+    "quotaId": 2029
+  },
+  {
+    "mapId": 2055,
+    "name": "解救织女",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2055",
+    "quotaId": 2055
+  },
+  {
+    "mapId": 2087,
+    "name": "造梦玄女",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2086,2087",
+    "quotaId": 2087
+  },
+  {
+    "mapId": 2052,
+    "name": "打田鼠",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2052",
+    "quotaId": 2052
+  },
+  {
+    "mapId": 2092,
+    "name": "金甲战猿",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2091,2092",
+    "quotaId": 2092
+  },
+  {
+    "mapId": 2090,
+    "name": "GM威廉",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2063,2090",
+    "quotaId": 2090
+  },
+  {
+    "mapId": 2089,
+    "name": "GM威廉",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:2053,2089",
+    "quotaId": 2089
+  },
+  {
+    "mapId": 2135,
+    "name": "地藏之愿",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2135",
+    "quotaId": 2135,
+    "scoreRange": [
+      468,
+      468
+    ]
+  },
+  {
+    "mapId": 2136,
+    "name": "夏日冲浪",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2136",
+    "quotaId": 2136,
+    "scoreRange": [
+      11000,
+      12888
+    ],
+    "minimumDelayMs": 10000
+  },
+  {
+    "mapId": 2121,
+    "name": "地狱锁云阁",
+    "bossNotices": 1,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2064,2065,2066,2121",
+    "quotaId": 2121
+  },
+  {
+    "mapId": 2140,
+    "name": "突发事件",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2140,2141,2174,2175",
+    "quotaId": 2140,
+    "activityReward": "xian-jin",
+    "dynamicActivity": true
+  },
+  {
+    "mapId": 2141,
+    "name": "突发事件",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2140,2141,2174,2175",
+    "quotaId": 2141,
+    "activityReward": "xian-jin",
+    "dynamicActivity": true
+  },
+  {
+    "mapId": 2174,
+    "name": "突发事件",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2140,2141,2174,2175",
+    "quotaId": 2174,
+    "activityReward": "xian-jin",
+    "dynamicActivity": true
+  },
+  {
+    "mapId": 2175,
+    "name": "突发事件",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2140,2141,2174,2175",
+    "quotaId": 2175,
+    "activityReward": "xian-jin",
+    "dynamicActivity": true
+  },
+  {
+    "mapId": 2139,
+    "name": "仙境危机",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2138,2139",
+    "quotaId": 2139,
+    "activityReward": "xian-jin"
+  },
+  {
+    "mapId": 2035,
+    "name": "万圣节",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2035",
+    "quotaId": 2035
+  },
+  {
+    "mapId": 1014,
+    "name": "圣诞跑酷",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 3,
+    "quotaPool": "quota:1014",
+    "quotaId": 1014
+  },
+  {
+    "mapId": 2152,
+    "name": "谷仓鼠患",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2151,2152,2153",
+    "quotaId": 2152,
+    "scoreRange": [
+      11000,
+      12888
+    ],
+    "activityReward": "gu-cang"
+  },
+  {
+    "mapId": 2164,
+    "name": "千年蟹精",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2164,2165",
+    "quotaId": 2164
+  },
+  {
+    "mapId": 2165,
+    "name": "千年蟹精",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2164,2165",
+    "quotaId": 2165
+  },
+  {
+    "mapId": 2156,
+    "name": "蛛洞伏妖",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2156,2157",
+    "quotaId": 2156
+  },
+  {
+    "mapId": 2157,
+    "name": "蛛洞伏妖",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2156,2157",
+    "quotaId": 2157
+  },
+  {
+    "mapId": 2161,
+    "name": "玉兔逐月",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 2,
+    "quotaPool": "quota:2161",
+    "quotaId": 2161,
+    "scoreRange": [
+      4100,
+      4299
+    ],
+    "activityReward": "dump"
+  },
+  {
+    "mapId": 2166,
+    "name": "福果来",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "quotaLimit": 1,
+    "quotaPool": "quota:2166",
+    "quotaId": 2166,
+    "scoreRange": [
+      605,
+      752
+    ],
+    "activityReward": "dump"
+  },
+  {
+    "mapId": 0,
+    "name": "魔渊诛邪",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "workflow": "zhu-xie"
+  },
+  {
+    "mapId": 2173,
+    "name": "曼陀罗华",
+    "bossNotices": 0,
+    "requiresSpecialEntrance": true,
+    "activityReward": "treasure"
+  }
+]

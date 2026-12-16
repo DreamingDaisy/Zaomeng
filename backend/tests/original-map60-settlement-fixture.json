@@ -1,0 +1,96 @@
+{
+  "source": "original compiled read-only rdata",
+  "sourceSha256": "801d65edf859e2945db14d4cce91276fcb14bf6d462f49bcc5e0065b980b3a9d",
+  "templateAddress": "0x6c5bc3",
+  "replacementEvidence": [
+    "0x432c8d",
+    "0x432cdd",
+    "0x4359ad",
+    "0x4359c7"
+  ],
+  "map60BossNotifications": 0,
+  "requiredRoutes": [
+    "scene.copyHandler.createSinglePlayerCopy",
+    "scene.copyHandler.finishDungeon",
+    "scene.copyHandler.syncDropInfoNew"
+  ],
+  "hitCombo": 51,
+  "entry": {
+    "code": 200,
+    "drops": {
+      "id": "60",
+      "copyId": "70001",
+      "role2": "2005",
+      "newDrops": [
+        {
+          "monsterId": "1412",
+          "index": "0",
+          "feather": {
+            "f": [
+              "feather-first",
+              "feather-extra"
+            ]
+          },
+          "soul": {
+            "s": [
+              "soul-first",
+              "soul-extra"
+            ]
+          },
+          "item": {
+            "ordinary": [
+              10001,
+              10002
+            ],
+            "120100001": [
+              999
+            ]
+          },
+          "petCrystal": {
+            "ordinary": [
+              10003
+            ]
+          },
+          "equip": {
+            "e": [
+              "equip-first",
+              "equip-extra"
+            ]
+          }
+        },
+        {
+          "monsterId": 1413.0,
+          "index": "assigned-1",
+          "item": null,
+          "count": 5
+        }
+      ]
+    }
+  },
+  "expected": {
+    "pickExp": 0,
+    "copyId": 70001,
+    "completed": 0,
+    "pickSp": 0,
+    "pickItems": [
+      "feather-first",
+      "soul-first",
+      "10001",
+      "10002",
+      "10003",
+      "equip-first"
+    ],
+    "propertyP1Str": "0;0;0;0;0;0",
+    "killMonsters": [
+      "1412_0",
+      "1413_assigned-1"
+    ],
+    "hitCombo": 51,
+    "propertyP2Str": "0;0;0;0;0;0",
+    "mobIds": [
+      1412,
+      1413
+    ],
+    "currentEXP": 0
+  }
+}

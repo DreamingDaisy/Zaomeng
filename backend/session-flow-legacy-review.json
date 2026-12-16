@@ -1,0 +1,73 @@
+{
+  "version": "0.21.10-preview1",
+  "sourceArchiveSha256": "e891155ca70b21ad1dbf26f1cf4e460ae3cb18e50078681d39e3f02076fb4d88",
+  "nativeExeSha256": "1c545a65bf115634ed5a909714947d881b9bf2e6c7de89c8563ef9de29624931",
+  "nativeTextSha256": "7ffba1d1f45c16064ba12a7b9fc1e3483b0d7e96e5e49e5bac5ea584ec6b2ff8",
+  "providedArchiveMatchesExistingNativeSnapshot": true,
+  "sourceScriptsExecuted": false,
+  "competitionLoops": [
+    {
+      "function": "0x4ba96b",
+      "loopStart": "0x4bb155",
+      "pet": false,
+      "rankQueryEachRound": false,
+      "rivalQueryEachRound": false,
+      "extraSettlementSleep": false,
+      "unconditionalReauthentication": false
+    },
+    {
+      "function": "0x4c1ec7",
+      "loopStart": "0x4c20a6",
+      "pet": true,
+      "rankQueryEachRound": true,
+      "rivalQueryEachRound": true,
+      "extraSettlementSleep": false,
+      "unconditionalReauthentication": false
+    },
+    {
+      "function": "0x4e7c14",
+      "loopStart": "0x4e83fe",
+      "pet": false,
+      "rankQueryEachRound": false,
+      "rivalQueryEachRound": false,
+      "extraSettlementSleep": false,
+      "unconditionalReauthentication": false
+    },
+    {
+      "function": "0x4e8b05",
+      "loopStart": "0x4e8ce4",
+      "pet": true,
+      "rankQueryEachRound": true,
+      "rivalQueryEachRound": true,
+      "extraSettlementSleep": false,
+      "unconditionalReauthentication": false
+    }
+  ],
+  "nativeNotices": {
+    "bossWaitMs": 500,
+    "finishWaitMs": 200,
+    "bossCall": "0x429c81",
+    "finishCall": "0x429f47",
+    "finishReplyReleasedAt": "0x429f53",
+    "verdict": "syncDropInfoNew reply, followed by special reward where required"
+  },
+  "connectionGuard": {
+    "compare": "0x4346b0",
+    "healthyJump": "0x4346b7",
+    "target": "0x43472b",
+    "recoveryOnlyWhenOffline": true
+  },
+  "changes": [
+    "resource readback uses recordLeave/entry/enterScene on same connector",
+    "one request timeout retires ID without closing healthy connection",
+    "late responses cannot satisfy later RPCs",
+    "notice rejection/deadline does not replace final settlement verdict",
+    "arena caches setup and rival; pet arena queries rank and rival each round",
+    "free competition performs one initial scene readback without per-round authentication"
+  ],
+  "spiralPayloadChange": false,
+  "spiralConfiguredDelayChanged": false,
+  "spiralRootAndTargetKeptContinuous": true,
+  "realGameplayPerformed": false,
+  "spiralLiveAcceptance": "awaiting new-version real trace; user confirms original works"
+}

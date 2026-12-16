@@ -1,0 +1,8247 @@
+{
+  "231001002": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1139.0,
+        "Max": 1382.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 40.0,
+        "Max": 47.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231002002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 131.0,
+        "Max": 147.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 28.0,
+        "Max": 32.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 2.0,
+        "Max": 3.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231003002": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1926.0,
+        "Max": 2388.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 47.0,
+        "Max": 56.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231004002": {
+    "Stats": {
+      "hpMax": {
+        "Min": 439.0,
+        "Max": 532.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 29.0,
+        "Max": 34.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231005002": {
+    "Stats": {
+      "hpMax": {
+        "Min": 876.0,
+        "Max": 1063.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 36.0,
+        "Max": 43.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230001002": {
+    "Stats": {
+      "atk": {
+        "Min": 176.0,
+        "Max": 213.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230002002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 131.0,
+        "Max": 147.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 220.0,
+        "Max": 266.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230003002": {
+    "Stats": {
+      "atk": {
+        "Min": 194.0,
+        "Max": 234.0,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230004002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 160.0,
+        "Max": 179.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 133.0,
+        "Max": 160.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230005002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 116.0,
+        "Max": 130.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 150.0,
+        "Max": 181.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 2.0,
+        "Max": 3.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "235000006": {
+    "Stats": {
+      "hpMax": {
+        "Min": 876.0,
+        "Max": 1063.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 174.0,
+        "Max": 195.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 2.0,
+        "Max": 3.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231001003": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1462.0,
+        "Max": 1950.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 49.0,
+        "Max": 66.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231002003": {
+    "Stats": {
+      "mpMax": {
+        "Min": 147.0,
+        "Max": 196.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 33.0,
+        "Max": 45.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 2.0,
+        "Max": 3.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231003003": {
+    "Stats": {
+      "hpMax": {
+        "Min": 2475.0,
+        "Max": 3300.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 58.0,
+        "Max": 78.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231004003": {
+    "Stats": {
+      "hpMax": {
+        "Min": 562.0,
+        "Max": 750.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 36.0,
+        "Max": 48.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231005003": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1125.0,
+        "Max": 1500.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 45.0,
+        "Max": 60.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230001003": {
+    "Stats": {
+      "atk": {
+        "Min": 225.0,
+        "Max": 300.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230002003": {
+    "Stats": {
+      "mpMax": {
+        "Min": 147.0,
+        "Max": 196.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 281.0,
+        "Max": 375.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230003003": {
+    "Stats": {
+      "atk": {
+        "Min": 247.0,
+        "Max": 330.0,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230004003": {
+    "Stats": {
+      "mpMax": {
+        "Min": 180.0,
+        "Max": 240.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 168.0,
+        "Max": 225.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230005003": {
+    "Stats": {
+      "mpMax": {
+        "Min": 130.0,
+        "Max": 174.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 191.0,
+        "Max": 255.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 2.0,
+        "Max": 3.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "235000007": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1125.0,
+        "Max": 1500.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 195.0,
+        "Max": 261.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 3.0,
+        "Max": 4.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231001004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1951.0,
+        "Max": 2617.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 67.0,
+        "Max": 89.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231002004": {
+    "Stats": {
+      "mpMax": {
+        "Min": 197.0,
+        "Max": 252.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 46.0,
+        "Max": 61.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 2.0,
+        "Max": 3.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231003004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 3301.0,
+        "Max": 4428.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 79.0,
+        "Max": 105.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231004004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 751.0,
+        "Max": 1007.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 49.0,
+        "Max": 65.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231005004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1501.0,
+        "Max": 2013.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 61.0,
+        "Max": 81.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230001004": {
+    "Stats": {
+      "atk": {
+        "Min": 301.0,
+        "Max": 403.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230002004": {
+    "Stats": {
+      "mpMax": {
+        "Min": 197.0,
+        "Max": 252.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 376.0,
+        "Max": 504.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230003004": {
+    "Stats": {
+      "atk": {
+        "Min": 331.0,
+        "Max": 443.0,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230004004": {
+    "Stats": {
+      "mpMax": {
+        "Min": 241.0,
+        "Max": 308.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 226.0,
+        "Max": 302.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230005004": {
+    "Stats": {
+      "mpMax": {
+        "Min": 175.0,
+        "Max": 224.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 256.0,
+        "Max": 343.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 2.0,
+        "Max": 3.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "235000008": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1501.0,
+        "Max": 2013.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 262.0,
+        "Max": 336.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241001001": {
+    "Stats": {
+      "hpMax": {
+        "Min": 2618.0,
+        "Max": 3380.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 90.0,
+        "Max": 115.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241002001": {
+    "Stats": {
+      "mpMax": {
+        "Min": 253.0,
+        "Max": 315.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 62.0,
+        "Max": 78.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241003001": {
+    "Stats": {
+      "hpMax": {
+        "Min": 4429.0,
+        "Max": 5720.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 106.0,
+        "Max": 136.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241004001": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1008.0,
+        "Max": 1300.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 66.0,
+        "Max": 84.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241005001": {
+    "Stats": {
+      "hpMax": {
+        "Min": 2014.0,
+        "Max": 2600.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 82.0,
+        "Max": 104.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240001001": {
+    "Stats": {
+      "atk": {
+        "Min": 404.0,
+        "Max": 520.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240002001": {
+    "Stats": {
+      "mpMax": {
+        "Min": 253.0,
+        "Max": 315.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 505.0,
+        "Max": 650.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240003001": {
+    "Stats": {
+      "atk": {
+        "Min": 444.0,
+        "Max": 572.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 13.0,
+        "Max": 18.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240004001": {
+    "Stats": {
+      "mpMax": {
+        "Min": 309.0,
+        "Max": 385.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 303.0,
+        "Max": 390.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240005001": {
+    "Stats": {
+      "mpMax": {
+        "Min": 225.0,
+        "Max": 280.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 344.0,
+        "Max": 442.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "245000004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 2014.0,
+        "Max": 2600.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 337.0,
+        "Max": 420.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 13.0,
+        "Max": 18.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240004101": {
+    "Stats": {
+      "mpMax": {
+        "Min": 309.0,
+        "Max": 385.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 303.0,
+        "Max": 390.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240003101": {
+    "Stats": {
+      "atk": {
+        "Min": 444.0,
+        "Max": 572.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240002101": {
+    "Stats": {
+      "mpMax": {
+        "Min": 253.0,
+        "Max": 315.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 505.0,
+        "Max": 650.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240001101": {
+    "Stats": {
+      "atk": {
+        "Min": 404.0,
+        "Max": 520.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241001002": {
+    "Stats": {
+      "hpMax": {
+        "Min": 3381.0,
+        "Max": 4242.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 116.0,
+        "Max": 144.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241002002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 316.0,
+        "Max": 385.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 79.0,
+        "Max": 98.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241003002": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5721.0,
+        "Max": 7178.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 137.0,
+        "Max": 170.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241004002": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1301.0,
+        "Max": 1632.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 85.0,
+        "Max": 105.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241005002": {
+    "Stats": {
+      "hpMax": {
+        "Min": 2601.0,
+        "Max": 3263.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 105.0,
+        "Max": 131.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240005101": {
+    "Stats": {
+      "mpMax": {
+        "Min": 225.0,
+        "Max": 280.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 344.0,
+        "Max": 442.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240001002": {
+    "Stats": {
+      "atk": {
+        "Min": 521.0,
+        "Max": 653.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240002002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 316.0,
+        "Max": 385.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 651.0,
+        "Max": 816.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240003002": {
+    "Stats": {
+      "atk": {
+        "Min": 573.0,
+        "Max": 718.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 16.0,
+        "Max": 22.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240004002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 386.0,
+        "Max": 471.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 391.0,
+        "Max": 490.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240005002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 281.0,
+        "Max": 342.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 443.0,
+        "Max": 555.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240005102": {
+    "Stats": {
+      "mpMax": {
+        "Min": 281.0,
+        "Max": 342.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 443.0,
+        "Max": 555.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240004102": {
+    "Stats": {
+      "mpMax": {
+        "Min": 386.0,
+        "Max": 471.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 391.0,
+        "Max": 490.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240003102": {
+    "Stats": {
+      "atk": {
+        "Min": 573.0,
+        "Max": 718.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240001102": {
+    "Stats": {
+      "atk": {
+        "Min": 521.0,
+        "Max": 653.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "245000005": {
+    "Stats": {
+      "hpMax": {
+        "Min": 2601.0,
+        "Max": 3263.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 421.0,
+        "Max": 513.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 16.0,
+        "Max": 22.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240002102": {
+    "Stats": {
+      "mpMax": {
+        "Min": 316.0,
+        "Max": 385.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 651.0,
+        "Max": 816.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241001003": {
+    "Stats": {
+      "hpMax": {
+        "Min": 4243.0,
+        "Max": 5200.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 145.0,
+        "Max": 176.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241002003": {
+    "Stats": {
+      "mpMax": {
+        "Min": 386.0,
+        "Max": 462.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 99.0,
+        "Max": 120.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 6.0,
+        "Max": 9.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241003003": {
+    "Stats": {
+      "hpMax": {
+        "Min": 7179.0,
+        "Max": 8800.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 171.0,
+        "Max": 208.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241004003": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1633.0,
+        "Max": 2000.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 106.0,
+        "Max": 128.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 6.0,
+        "Max": 9.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241005003": {
+    "Stats": {
+      "hpMax": {
+        "Min": 3264.0,
+        "Max": 4000.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 132.0,
+        "Max": 160.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240001003": {
+    "Stats": {
+      "atk": {
+        "Min": 654.0,
+        "Max": 800.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240002003": {
+    "Stats": {
+      "mpMax": {
+        "Min": 386.0,
+        "Max": 462.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 817.0,
+        "Max": 1000.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240003003": {
+    "Stats": {
+      "atk": {
+        "Min": 719.0,
+        "Max": 880.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 20.0,
+        "Max": 27.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240004003": {
+    "Stats": {
+      "mpMax": {
+        "Min": 472.0,
+        "Max": 564.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 491.0,
+        "Max": 600.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240005003": {
+    "Stats": {
+      "mpMax": {
+        "Min": 343.0,
+        "Max": 410.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 556.0,
+        "Max": 680.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 6.0,
+        "Max": 9.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240005103": {
+    "Stats": {
+      "mpMax": {
+        "Min": 343.0,
+        "Max": 410.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 556.0,
+        "Max": 680.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240004103": {
+    "Stats": {
+      "mpMax": {
+        "Min": 472.0,
+        "Max": 564.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 491.0,
+        "Max": 600.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240003103": {
+    "Stats": {
+      "atk": {
+        "Min": 719.0,
+        "Max": 880.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240002103": {
+    "Stats": {
+      "mpMax": {
+        "Min": 386.0,
+        "Max": 462.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 817.0,
+        "Max": 1000.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240001103": {
+    "Stats": {
+      "atk": {
+        "Min": 654.0,
+        "Max": 800.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "245000006": {
+    "Stats": {
+      "hpMax": {
+        "Min": 3264.0,
+        "Max": 4000.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 514.0,
+        "Max": 615.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 20.0,
+        "Max": 27.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 6.0,
+        "Max": 9.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241001004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5201.0,
+        "Max": 6257.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 177.0,
+        "Max": 212.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241002004": {
+    "Stats": {
+      "mpMax": {
+        "Min": 463.0,
+        "Max": 545.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 121.0,
+        "Max": 145.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 8.0,
+        "Max": 11.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241003004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 8801.0,
+        "Max": 10588.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 209.0,
+        "Max": 251.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241004004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 2001.0,
+        "Max": 2407.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 129.0,
+        "Max": 154.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 8.0,
+        "Max": 11.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241005004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 4001.0,
+        "Max": 4813.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 161.0,
+        "Max": 193.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240001004": {
+    "Stats": {
+      "atk": {
+        "Min": 801.0,
+        "Max": 963.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240002004": {
+    "Stats": {
+      "mpMax": {
+        "Min": 463.0,
+        "Max": 545.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1001.0,
+        "Max": 1204.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240003004": {
+    "Stats": {
+      "atk": {
+        "Min": 881.0,
+        "Max": 1059.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 24.0,
+        "Max": 33.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240004004": {
+    "Stats": {
+      "mpMax": {
+        "Min": 565.0,
+        "Max": 666.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 601.0,
+        "Max": 722.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240005004": {
+    "Stats": {
+      "mpMax": {
+        "Min": 411.0,
+        "Max": 484.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 681.0,
+        "Max": 819.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 8.0,
+        "Max": 11.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240004104": {
+    "Stats": {
+      "mpMax": {
+        "Min": 565.0,
+        "Max": 666.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 601.0,
+        "Max": 722.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240003104": {
+    "Stats": {
+      "atk": {
+        "Min": 881.0,
+        "Max": 1059.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240002104": {
+    "Stats": {
+      "mpMax": {
+        "Min": 463.0,
+        "Max": 545.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1001.0,
+        "Max": 1204.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240005104": {
+    "Stats": {
+      "mpMax": {
+        "Min": 411.0,
+        "Max": 484.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 681.0,
+        "Max": 819.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240001104": {
+    "Stats": {
+      "atk": {
+        "Min": 801.0,
+        "Max": 963.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "245000007": {
+    "Stats": {
+      "hpMax": {
+        "Min": 4001.0,
+        "Max": 4813.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 616.0,
+        "Max": 726.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 24.0,
+        "Max": 33.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 8.0,
+        "Max": 11.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241001005": {
+    "Stats": {
+      "hpMax": {
+        "Min": 6258.0,
+        "Max": 7410.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 213.0,
+        "Max": 251.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241002005": {
+    "Stats": {
+      "mpMax": {
+        "Min": 546.0,
+        "Max": 635.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 146.0,
+        "Max": 171.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 9.0,
+        "Max": 12.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241003005": {
+    "Stats": {
+      "hpMax": {
+        "Min": 10589.0,
+        "Max": 12540.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 252.0,
+        "Max": 297.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241004005": {
+    "Stats": {
+      "hpMax": {
+        "Min": 2408.0,
+        "Max": 2850.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 155.0,
+        "Max": 183.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 9.0,
+        "Max": 12.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241005005": {
+    "Stats": {
+      "hpMax": {
+        "Min": 4814.0,
+        "Max": 5700.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 194.0,
+        "Max": 228.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240001005": {
+    "Stats": {
+      "atk": {
+        "Min": 964.0,
+        "Max": 1140.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240002005": {
+    "Stats": {
+      "mpMax": {
+        "Min": 546.0,
+        "Max": 635.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1205.0,
+        "Max": 1425.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240003005": {
+    "Stats": {
+      "atk": {
+        "Min": 1060.0,
+        "Max": 1254.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 28.0,
+        "Max": 38.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240004005": {
+    "Stats": {
+      "mpMax": {
+        "Min": 667.0,
+        "Max": 776.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 723.0,
+        "Max": 855.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240005005": {
+    "Stats": {
+      "mpMax": {
+        "Min": 485.0,
+        "Max": 564.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 820.0,
+        "Max": 969.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 9.0,
+        "Max": 12.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240004105": {
+    "Stats": {
+      "mpMax": {
+        "Min": 667.0,
+        "Max": 776.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 723.0,
+        "Max": 855.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240003105": {
+    "Stats": {
+      "atk": {
+        "Min": 1060.0,
+        "Max": 1254.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240002105": {
+    "Stats": {
+      "mpMax": {
+        "Min": 546.0,
+        "Max": 635.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1205.0,
+        "Max": 1425.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240005105": {
+    "Stats": {
+      "mpMax": {
+        "Min": 485.0,
+        "Max": 564.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 820.0,
+        "Max": 969.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240001105": {
+    "Stats": {
+      "atk": {
+        "Min": 964.0,
+        "Max": 1140.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "245000009": {
+    "Stats": {
+      "hpMax": {
+        "Min": 4814.0,
+        "Max": 5700.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 727.0,
+        "Max": 846.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 28.0,
+        "Max": 38.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 9.0,
+        "Max": 12.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241001006": {
+    "Stats": {
+      "hpMax": {
+        "Min": 7411.0,
+        "Max": 8662.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 252.0,
+        "Max": 294.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241002006": {
+    "Stats": {
+      "mpMax": {
+        "Min": 636.0,
+        "Max": 732.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 172.0,
+        "Max": 200.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 10.0,
+        "Max": 14.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241003006": {
+    "Stats": {
+      "hpMax": {
+        "Min": 12541.0,
+        "Max": 14658.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 298.0,
+        "Max": 347.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241004006": {
+    "Stats": {
+      "hpMax": {
+        "Min": 2851.0,
+        "Max": 3332.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 184.0,
+        "Max": 214.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 10.0,
+        "Max": 14.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241005006": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5701.0,
+        "Max": 6663.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 229.0,
+        "Max": 267.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240001006": {
+    "Stats": {
+      "atk": {
+        "Min": 1141.0,
+        "Max": 1333.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240002006": {
+    "Stats": {
+      "mpMax": {
+        "Min": 636.0,
+        "Max": 732.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1426.0,
+        "Max": 1666.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240003006": {
+    "Stats": {
+      "atk": {
+        "Min": 1255.0,
+        "Max": 1466.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 33.0,
+        "Max": 45.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240004006": {
+    "Stats": {
+      "mpMax": {
+        "Min": 777.0,
+        "Max": 894.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 856.0,
+        "Max": 1000.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240005006": {
+    "Stats": {
+      "mpMax": {
+        "Min": 565.0,
+        "Max": 650.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 970.0,
+        "Max": 1133.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 10.0,
+        "Max": 14.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240004106": {
+    "Stats": {
+      "mpMax": {
+        "Min": 777.0,
+        "Max": 894.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 856.0,
+        "Max": 1000.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240003106": {
+    "Stats": {
+      "atk": {
+        "Min": 1255.0,
+        "Max": 1466.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240002106": {
+    "Stats": {
+      "mpMax": {
+        "Min": 636.0,
+        "Max": 732.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1426.0,
+        "Max": 1666.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240005106": {
+    "Stats": {
+      "mpMax": {
+        "Min": 565.0,
+        "Max": 650.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 970.0,
+        "Max": 1133.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240001106": {
+    "Stats": {
+      "atk": {
+        "Min": 1141.0,
+        "Max": 1333.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "245000011": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5701.0,
+        "Max": 6663.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 847.0,
+        "Max": 975.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 33.0,
+        "Max": 45.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 10.0,
+        "Max": 14.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231006002": {
+    "Stats": {
+      "hpMax": {
+        "Min": 526.0,
+        "Max": 638.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 29.0,
+        "Max": 34.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230006002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 203.0,
+        "Max": 228.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 185.0,
+        "Max": 224.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 2.0,
+        "Max": 3.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231006003": {
+    "Stats": {
+      "hpMax": {
+        "Min": 675.0,
+        "Max": 900.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 36.0,
+        "Max": 48.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230006003": {
+    "Stats": {
+      "mpMax": {
+        "Min": 228.0,
+        "Max": 305.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 236.0,
+        "Max": 315.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 3.0,
+        "Max": 4.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231006004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 901.0,
+        "Max": 1208.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 49.0,
+        "Max": 65.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.02,
+        "Max": 0.03,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230006004": {
+    "Stats": {
+      "mpMax": {
+        "Min": 306.0,
+        "Max": 392.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 316.0,
+        "Max": 423.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241006001": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1209.0,
+        "Max": 1560.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 66.0,
+        "Max": 84.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240006001": {
+    "Stats": {
+      "mpMax": {
+        "Min": 393.0,
+        "Max": 490.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 424.0,
+        "Max": 546.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240006101": {
+    "Stats": {
+      "mpMax": {
+        "Min": 393.0,
+        "Max": 490.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 424.0,
+        "Max": 546.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241006002": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1561.0,
+        "Max": 1958.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 85.0,
+        "Max": 105.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240006002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 491.0,
+        "Max": 599.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 547.0,
+        "Max": 686.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240006102": {
+    "Stats": {
+      "mpMax": {
+        "Min": 491.0,
+        "Max": 599.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 547.0,
+        "Max": 686.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241006003": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1959.0,
+        "Max": 2400.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 106.0,
+        "Max": 128.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240006003": {
+    "Stats": {
+      "mpMax": {
+        "Min": 600.0,
+        "Max": 718.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 687.0,
+        "Max": 840.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 6.0,
+        "Max": 9.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240006103": {
+    "Stats": {
+      "mpMax": {
+        "Min": 600.0,
+        "Max": 718.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 687.0,
+        "Max": 840.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241006004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 2401.0,
+        "Max": 2888.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 129.0,
+        "Max": 154.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240006004": {
+    "Stats": {
+      "mpMax": {
+        "Min": 719.0,
+        "Max": 847.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 841.0,
+        "Max": 1011.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 8.0,
+        "Max": 11.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240006104": {
+    "Stats": {
+      "mpMax": {
+        "Min": 719.0,
+        "Max": 847.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 841.0,
+        "Max": 1011.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241006005": {
+    "Stats": {
+      "hpMax": {
+        "Min": 2889.0,
+        "Max": 3420.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 155.0,
+        "Max": 183.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240006005": {
+    "Stats": {
+      "mpMax": {
+        "Min": 848.0,
+        "Max": 987.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1012.0,
+        "Max": 1197.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 9.0,
+        "Max": 12.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240006105": {
+    "Stats": {
+      "mpMax": {
+        "Min": 848.0,
+        "Max": 987.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1012.0,
+        "Max": 1197.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241006006": {
+    "Stats": {
+      "hpMax": {
+        "Min": 3421.0,
+        "Max": 3998.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 184.0,
+        "Max": 214.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240006006": {
+    "Stats": {
+      "mpMax": {
+        "Min": 988.0,
+        "Max": 1138.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1198.0,
+        "Max": 1400.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 10.0,
+        "Max": 14.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240006106": {
+    "Stats": {
+      "mpMax": {
+        "Min": 988.0,
+        "Max": 1138.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1198.0,
+        "Max": 1400.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231007002": {
+    "Stats": {
+      "hpMax": {
+        "Min": 701.0,
+        "Max": 850.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 33.0,
+        "Max": 39.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230007002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 145.0,
+        "Max": 163.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 185.0,
+        "Max": 224.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231007003": {
+    "Stats": {
+      "hpMax": {
+        "Min": 900.0,
+        "Max": 1200.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 40.0,
+        "Max": 54.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230007003": {
+    "Stats": {
+      "mpMax": {
+        "Min": 163.0,
+        "Max": 218.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 236.0,
+        "Max": 315.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "231007004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1201.0,
+        "Max": 1610.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 55.0,
+        "Max": 73.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "230007004": {
+    "Stats": {
+      "mpMax": {
+        "Min": 219.0,
+        "Max": 280.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 316.0,
+        "Max": 423.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241007001": {
+    "Stats": {
+      "hpMax": {
+        "Min": 1611.0,
+        "Max": 2080.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 74.0,
+        "Max": 94.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240007001": {
+    "Stats": {
+      "mpMax": {
+        "Min": 281.0,
+        "Max": 350.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 424.0,
+        "Max": 546.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240007101": {
+    "Stats": {
+      "mpMax": {
+        "Min": 281.0,
+        "Max": 350.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 424.0,
+        "Max": 546.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 4.0,
+        "Max": 6.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241007002": {
+    "Stats": {
+      "hpMax": {
+        "Min": 2081.0,
+        "Max": 2610.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 95.0,
+        "Max": 118.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240007002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 351.0,
+        "Max": 428.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 547.0,
+        "Max": 686.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240007102": {
+    "Stats": {
+      "mpMax": {
+        "Min": 351.0,
+        "Max": 428.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 547.0,
+        "Max": 686.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241007003": {
+    "Stats": {
+      "hpMax": {
+        "Min": 2611.0,
+        "Max": 3200.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 119.0,
+        "Max": 144.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240007003": {
+    "Stats": {
+      "mpMax": {
+        "Min": 429.0,
+        "Max": 513.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 687.0,
+        "Max": 840.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240007103": {
+    "Stats": {
+      "mpMax": {
+        "Min": 429.0,
+        "Max": 513.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 687.0,
+        "Max": 840.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 6.0,
+        "Max": 9.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241007004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 3201.0,
+        "Max": 3850.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 145.0,
+        "Max": 174.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240007004": {
+    "Stats": {
+      "mpMax": {
+        "Min": 514.0,
+        "Max": 605.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 841.0,
+        "Max": 1011.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240007104": {
+    "Stats": {
+      "mpMax": {
+        "Min": 514.0,
+        "Max": 605.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 841.0,
+        "Max": 1011.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 8.0,
+        "Max": 11.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241007005": {
+    "Stats": {
+      "hpMax": {
+        "Min": 3851.0,
+        "Max": 4560.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 175.0,
+        "Max": 206.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240007005": {
+    "Stats": {
+      "mpMax": {
+        "Min": 606.0,
+        "Max": 705.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1012.0,
+        "Max": 1197.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240007105": {
+    "Stats": {
+      "mpMax": {
+        "Min": 606.0,
+        "Max": 705.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1012.0,
+        "Max": 1197.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 9.0,
+        "Max": 12.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "241007006": {
+    "Stats": {
+      "hpMax": {
+        "Min": 4561.0,
+        "Max": 5330.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 207.0,
+        "Max": 240.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240007006": {
+    "Stats": {
+      "mpMax": {
+        "Min": 706.0,
+        "Max": 813.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1198.0,
+        "Max": 1400.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.04,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "240007106": {
+    "Stats": {
+      "mpMax": {
+        "Min": 706.0,
+        "Max": 813.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1198.0,
+        "Max": 1400.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 10.0,
+        "Max": 14.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 6.0,
+        "Max": 8.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011001": {
+    "Stats": {
+      "hpMax": {
+        "Min": 10239.0,
+        "Max": 11700.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 348.0,
+        "Max": 396.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 51.0,
+        "Max": 68.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      },
+      "guardian": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 852.0,
+        "Max": 962.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 238.0,
+        "Max": 270.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 13.0,
+        "Max": 18.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 51.0,
+        "Max": 68.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011003": {
+    "Stats": {
+      "hpMax": {
+        "Min": 17326.0,
+        "Max": 19800.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 411.0,
+        "Max": 468.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 62.0,
+        "Max": 83.0,
+        "Random": false
+      },
+      "toughness": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011004": {
+    "Stats": {
+      "hpMax": {
+        "Min": 3939.0,
+        "Max": 4500.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 253.0,
+        "Max": 288.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 13.0,
+        "Max": 18.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 59.0,
+        "Max": 79.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011005": {
+    "Stats": {
+      "hpMax": {
+        "Min": 7876.0,
+        "Max": 9000.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 316.0,
+        "Max": 360.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 56.0,
+        "Max": 75.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011006": {
+    "Stats": {
+      "hpMax": {
+        "Min": 4726.0,
+        "Max": 5400.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 253.0,
+        "Max": 288.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 53.0,
+        "Max": 71.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011007": {
+    "Stats": {
+      "hpMax": {
+        "Min": 6301.0,
+        "Max": 7200.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 285.0,
+        "Max": 324.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 13.0,
+        "Max": 18.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 53.0,
+        "Max": 71.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012001": {
+    "Stats": {
+      "atk": {
+        "Min": 1576.0,
+        "Max": 1800.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 62.0,
+        "Max": 83.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012002": {
+    "Stats": {
+      "mpMax": {
+        "Min": 852.0,
+        "Max": 962.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1970.0,
+        "Max": 2250.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 62.0,
+        "Max": 83.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012003": {
+    "Stats": {
+      "atk": {
+        "Min": 1734.0,
+        "Max": 1980.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 45.0,
+        "Max": 60.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 51.0,
+        "Max": 68.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012004": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1041.0,
+        "Max": 1176.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1183.0,
+        "Max": 1350.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 53.0,
+        "Max": 71.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012005": {
+    "Stats": {
+      "mpMax": {
+        "Min": 757.0,
+        "Max": 855.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1340.0,
+        "Max": 1530.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 13.0,
+        "Max": 18.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 56.0,
+        "Max": 75.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012006": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1324.0,
+        "Max": 1497.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1655.0,
+        "Max": 1890.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 13.0,
+        "Max": 18.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 59.0,
+        "Max": 79.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012007": {
+    "Stats": {
+      "mpMax": {
+        "Min": 946.0,
+        "Max": 1069.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1655.0,
+        "Max": 1890.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 59.0,
+        "Max": 79.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012101": {
+    "Stats": {
+      "atk": {
+        "Min": 1576.0,
+        "Max": 1800.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 62.0,
+        "Max": 83.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012102": {
+    "Stats": {
+      "mpMax": {
+        "Min": 852.0,
+        "Max": 962.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1970.0,
+        "Max": 2250.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 62.0,
+        "Max": 83.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012103": {
+    "Stats": {
+      "atk": {
+        "Min": 1734.0,
+        "Max": 1980.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 51.0,
+        "Max": 68.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012104": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1041.0,
+        "Max": 1176.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1183.0,
+        "Max": 1350.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 53.0,
+        "Max": 71.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012105": {
+    "Stats": {
+      "mpMax": {
+        "Min": 757.0,
+        "Max": 855.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1340.0,
+        "Max": 1530.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 13.0,
+        "Max": 18.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 56.0,
+        "Max": 75.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012106": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1324.0,
+        "Max": 1497.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1655.0,
+        "Max": 1890.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 59.0,
+        "Max": 79.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012107": {
+    "Stats": {
+      "mpMax": {
+        "Min": 946.0,
+        "Max": 1069.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1655.0,
+        "Max": 1890.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 13.0,
+        "Max": 18.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 59.0,
+        "Max": 79.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211013001": {
+    "Stats": {
+      "hpMax": {
+        "Min": 7876.0,
+        "Max": 9000.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 1135.0,
+        "Max": 1283.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 45.0,
+        "Max": 60.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 13.0,
+        "Max": 18.0,
+        "Random": false
+      },
+      "toughness": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011011": {
+    "Stats": {
+      "hpMax": {
+        "Min": 11701.0,
+        "Max": 13260.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 397.0,
+        "Max": 449.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 58.0,
+        "Max": 77.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      },
+      "guardian": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011012": {
+    "Stats": {
+      "mpMax": {
+        "Min": 963.0,
+        "Max": 1080.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 271.0,
+        "Max": 306.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 15.0,
+        "Max": 20.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 58.0,
+        "Max": 77.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011013": {
+    "Stats": {
+      "hpMax": {
+        "Min": 19801.0,
+        "Max": 22440.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 469.0,
+        "Max": 531.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 71.0,
+        "Max": 94.0,
+        "Random": false
+      },
+      "toughness": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011014": {
+    "Stats": {
+      "hpMax": {
+        "Min": 4501.0,
+        "Max": 5100.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 289.0,
+        "Max": 327.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 15.0,
+        "Max": 20.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 67.0,
+        "Max": 89.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011015": {
+    "Stats": {
+      "hpMax": {
+        "Min": 9001.0,
+        "Max": 10200.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 361.0,
+        "Max": 408.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 64.0,
+        "Max": 85.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011016": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5401.0,
+        "Max": 6120.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 289.0,
+        "Max": 327.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 61.0,
+        "Max": 81.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011017": {
+    "Stats": {
+      "hpMax": {
+        "Min": 7201.0,
+        "Max": 8160.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 325.0,
+        "Max": 368.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 15.0,
+        "Max": 20.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 61.0,
+        "Max": 81.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012011": {
+    "Stats": {
+      "atk": {
+        "Min": 1801.0,
+        "Max": 2040.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 71.0,
+        "Max": 94.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012012": {
+    "Stats": {
+      "mpMax": {
+        "Min": 963.0,
+        "Max": 1080.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2251.0,
+        "Max": 2550.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 71.0,
+        "Max": 94.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012013": {
+    "Stats": {
+      "atk": {
+        "Min": 1981.0,
+        "Max": 2244.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 51.0,
+        "Max": 68.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 58.0,
+        "Max": 77.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012014": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1177.0,
+        "Max": 1320.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1351.0,
+        "Max": 1530.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 61.0,
+        "Max": 81.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012015": {
+    "Stats": {
+      "mpMax": {
+        "Min": 856.0,
+        "Max": 960.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1531.0,
+        "Max": 1734.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 15.0,
+        "Max": 20.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 64.0,
+        "Max": 85.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012016": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1498.0,
+        "Max": 1680.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1891.0,
+        "Max": 2142.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 15.0,
+        "Max": 20.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 67.0,
+        "Max": 89.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012017": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1070.0,
+        "Max": 1200.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1891.0,
+        "Max": 2142.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 67.0,
+        "Max": 89.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012111": {
+    "Stats": {
+      "atk": {
+        "Min": 1801.0,
+        "Max": 2040.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 71.0,
+        "Max": 94.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012112": {
+    "Stats": {
+      "mpMax": {
+        "Min": 963.0,
+        "Max": 1080.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2251.0,
+        "Max": 2550.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 71.0,
+        "Max": 94.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012113": {
+    "Stats": {
+      "atk": {
+        "Min": 1981.0,
+        "Max": 2244.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 58.0,
+        "Max": 77.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012114": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1177.0,
+        "Max": 1320.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1351.0,
+        "Max": 1530.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 61.0,
+        "Max": 81.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012115": {
+    "Stats": {
+      "mpMax": {
+        "Min": 856.0,
+        "Max": 960.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1531.0,
+        "Max": 1734.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 15.0,
+        "Max": 20.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 64.0,
+        "Max": 85.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012116": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1498.0,
+        "Max": 1680.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1891.0,
+        "Max": 2142.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 67.0,
+        "Max": 89.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012117": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1070.0,
+        "Max": 1200.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1891.0,
+        "Max": 2142.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 15.0,
+        "Max": 20.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 67.0,
+        "Max": 89.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211013011": {
+    "Stats": {
+      "hpMax": {
+        "Min": 9001.0,
+        "Max": 10200.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 1284.0,
+        "Max": 1440.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 51.0,
+        "Max": 68.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 15.0,
+        "Max": 20.0,
+        "Random": false
+      },
+      "toughness": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011021": {
+    "Stats": {
+      "hpMax": {
+        "Min": 13261.0,
+        "Max": 14918.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 450.0,
+        "Max": 505.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 65.0,
+        "Max": 86.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      },
+      "guardian": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011022": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1081.0,
+        "Max": 1205.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 307.0,
+        "Max": 345.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 17.0,
+        "Max": 23.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 65.0,
+        "Max": 86.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011023": {
+    "Stats": {
+      "hpMax": {
+        "Min": 22441.0,
+        "Max": 25245.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 532.0,
+        "Max": 597.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 79.0,
+        "Max": 105.0,
+        "Random": false
+      },
+      "toughness": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011024": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5101.0,
+        "Max": 5738.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 328.0,
+        "Max": 368.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 17.0,
+        "Max": 23.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 75.0,
+        "Max": 100.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011025": {
+    "Stats": {
+      "hpMax": {
+        "Min": 10201.0,
+        "Max": 11475.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 409.0,
+        "Max": 459.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 72.0,
+        "Max": 96.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011026": {
+    "Stats": {
+      "hpMax": {
+        "Min": 6121.0,
+        "Max": 6885.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 328.0,
+        "Max": 368.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 68.0,
+        "Max": 91.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011027": {
+    "Stats": {
+      "hpMax": {
+        "Min": 8161.0,
+        "Max": 9180.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 369.0,
+        "Max": 414.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 17.0,
+        "Max": 23.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 68.0,
+        "Max": 91.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012021": {
+    "Stats": {
+      "atk": {
+        "Min": 2041.0,
+        "Max": 2295.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 79.0,
+        "Max": 105.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012022": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1081.0,
+        "Max": 1205.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2551.0,
+        "Max": 2869.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 79.0,
+        "Max": 105.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012023": {
+    "Stats": {
+      "atk": {
+        "Min": 2245.0,
+        "Max": 2525.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 57.0,
+        "Max": 77.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 65.0,
+        "Max": 86.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012024": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1321.0,
+        "Max": 1473.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1531.0,
+        "Max": 1722.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 68.0,
+        "Max": 91.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012025": {
+    "Stats": {
+      "mpMax": {
+        "Min": 961.0,
+        "Max": 1071.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1735.0,
+        "Max": 1951.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 17.0,
+        "Max": 23.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 72.0,
+        "Max": 96.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012026": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1681.0,
+        "Max": 1875.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2143.0,
+        "Max": 2410.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 17.0,
+        "Max": 23.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 75.0,
+        "Max": 100.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012027": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1201.0,
+        "Max": 1339.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2143.0,
+        "Max": 2410.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 75.0,
+        "Max": 100.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012121": {
+    "Stats": {
+      "atk": {
+        "Min": 2041.0,
+        "Max": 2295.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 79.0,
+        "Max": 105.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012122": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1081.0,
+        "Max": 1205.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2551.0,
+        "Max": 2869.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 79.0,
+        "Max": 105.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012123": {
+    "Stats": {
+      "atk": {
+        "Min": 2245.0,
+        "Max": 2525.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 65.0,
+        "Max": 86.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012124": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1321.0,
+        "Max": 1473.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1531.0,
+        "Max": 1722.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 68.0,
+        "Max": 91.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012125": {
+    "Stats": {
+      "mpMax": {
+        "Min": 961.0,
+        "Max": 1071.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1735.0,
+        "Max": 1951.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 17.0,
+        "Max": 23.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 72.0,
+        "Max": 96.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012126": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1681.0,
+        "Max": 1875.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2143.0,
+        "Max": 2410.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 75.0,
+        "Max": 100.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012127": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1201.0,
+        "Max": 1339.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2143.0,
+        "Max": 2410.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 17.0,
+        "Max": 23.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 75.0,
+        "Max": 100.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211013021": {
+    "Stats": {
+      "hpMax": {
+        "Min": 10201.0,
+        "Max": 11475.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 1441.0,
+        "Max": 1607.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 57.0,
+        "Max": 77.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 17.0,
+        "Max": 23.0,
+        "Random": false
+      },
+      "toughness": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011031": {
+    "Stats": {
+      "hpMax": {
+        "Min": 14919.0,
+        "Max": 16673.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 506.0,
+        "Max": 565.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 68.0,
+        "Max": 90.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      },
+      "guardian": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011032": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1206.0,
+        "Max": 1337.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 346.0,
+        "Max": 385.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 18.0,
+        "Max": 25.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 68.0,
+        "Max": 90.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011033": {
+    "Stats": {
+      "hpMax": {
+        "Min": 25246.0,
+        "Max": 28215.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 598.0,
+        "Max": 667.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 83.0,
+        "Max": 111.0,
+        "Random": false
+      },
+      "toughness": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011034": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5739.0,
+        "Max": 6413.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 369.0,
+        "Max": 411.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 18.0,
+        "Max": 25.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 79.0,
+        "Max": 105.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011035": {
+    "Stats": {
+      "hpMax": {
+        "Min": 11476.0,
+        "Max": 12825.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 460.0,
+        "Max": 513.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 75.0,
+        "Max": 100.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011036": {
+    "Stats": {
+      "hpMax": {
+        "Min": 6886.0,
+        "Max": 7695.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 369.0,
+        "Max": 411.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 71.0,
+        "Max": 95.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011037": {
+    "Stats": {
+      "hpMax": {
+        "Min": 9181.0,
+        "Max": 10260.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 415.0,
+        "Max": 462.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 18.0,
+        "Max": 25.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 71.0,
+        "Max": 95.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012031": {
+    "Stats": {
+      "atk": {
+        "Min": 2296.0,
+        "Max": 2565.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 83.0,
+        "Max": 111.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012032": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1206.0,
+        "Max": 1337.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2870.0,
+        "Max": 3207.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 83.0,
+        "Max": 111.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012033": {
+    "Stats": {
+      "atk": {
+        "Min": 2526.0,
+        "Max": 2822.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 64.0,
+        "Max": 86.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 68.0,
+        "Max": 90.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012034": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1474.0,
+        "Max": 1634.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1723.0,
+        "Max": 1924.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 71.0,
+        "Max": 95.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012035": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1072.0,
+        "Max": 1188.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1952.0,
+        "Max": 2181.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 18.0,
+        "Max": 25.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 75.0,
+        "Max": 100.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012036": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1876.0,
+        "Max": 2079.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2411.0,
+        "Max": 2694.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 18.0,
+        "Max": 25.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 79.0,
+        "Max": 105.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012037": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1340.0,
+        "Max": 1485.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2411.0,
+        "Max": 2694.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 79.0,
+        "Max": 105.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012131": {
+    "Stats": {
+      "atk": {
+        "Min": 2296.0,
+        "Max": 2565.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 83.0,
+        "Max": 111.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012132": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1206.0,
+        "Max": 1337.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2870.0,
+        "Max": 3207.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 83.0,
+        "Max": 111.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012133": {
+    "Stats": {
+      "atk": {
+        "Min": 2526.0,
+        "Max": 2822.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 68.0,
+        "Max": 90.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012134": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1474.0,
+        "Max": 1634.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1723.0,
+        "Max": 1924.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 71.0,
+        "Max": 95.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012135": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1072.0,
+        "Max": 1188.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1952.0,
+        "Max": 2181.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 18.0,
+        "Max": 25.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 75.0,
+        "Max": 100.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012136": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1876.0,
+        "Max": 2079.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2411.0,
+        "Max": 2694.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 79.0,
+        "Max": 105.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012137": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1340.0,
+        "Max": 1485.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2411.0,
+        "Max": 2694.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 18.0,
+        "Max": 25.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 79.0,
+        "Max": 105.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211013031": {
+    "Stats": {
+      "hpMax": {
+        "Min": 11476.0,
+        "Max": 12825.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 1608.0,
+        "Max": 1782.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 64.0,
+        "Max": 86.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 18.0,
+        "Max": 25.0,
+        "Random": false
+      },
+      "toughness": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011041": {
+    "Stats": {
+      "hpMax": {
+        "Min": 16674.0,
+        "Max": 18525.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 566.0,
+        "Max": 627.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 72.0,
+        "Max": 96.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      },
+      "guardian": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011042": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1338.0,
+        "Max": 1475.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 386.0,
+        "Max": 428.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 21.0,
+        "Max": 28.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 72.0,
+        "Max": 96.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011043": {
+    "Stats": {
+      "hpMax": {
+        "Min": 28216.0,
+        "Max": 31350.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 668.0,
+        "Max": 741.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 89.0,
+        "Max": 118.0,
+        "Random": false
+      },
+      "toughness": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011044": {
+    "Stats": {
+      "hpMax": {
+        "Min": 6414.0,
+        "Max": 7125.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 412.0,
+        "Max": 456.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 21.0,
+        "Max": 28.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 84.0,
+        "Max": 112.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011045": {
+    "Stats": {
+      "hpMax": {
+        "Min": 12826.0,
+        "Max": 14250.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 514.0,
+        "Max": 570.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 80.0,
+        "Max": 107.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011046": {
+    "Stats": {
+      "hpMax": {
+        "Min": 7696.0,
+        "Max": 8550.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 412.0,
+        "Max": 456.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 77.0,
+        "Max": 102.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211011047": {
+    "Stats": {
+      "hpMax": {
+        "Min": 10261.0,
+        "Max": 11400.0,
+        "Random": false
+      },
+      "phyDef": {
+        "Min": 463.0,
+        "Max": 513.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 21.0,
+        "Max": 28.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 77.0,
+        "Max": 102.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012041": {
+    "Stats": {
+      "atk": {
+        "Min": 2566.0,
+        "Max": 2850.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 89.0,
+        "Max": 118.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012042": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1338.0,
+        "Max": 1475.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 3208.0,
+        "Max": 3563.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 89.0,
+        "Max": 118.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012043": {
+    "Stats": {
+      "atk": {
+        "Min": 2823.0,
+        "Max": 3135.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 71.0,
+        "Max": 95.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 72.0,
+        "Max": 96.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012044": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1635.0,
+        "Max": 1803.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1925.0,
+        "Max": 2138.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 77.0,
+        "Max": 102.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012045": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1189.0,
+        "Max": 1311.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2182.0,
+        "Max": 2423.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 21.0,
+        "Max": 28.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 80.0,
+        "Max": 107.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012046": {
+    "Stats": {
+      "mpMax": {
+        "Min": 2080.0,
+        "Max": 2295.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2695.0,
+        "Max": 2993.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 21.0,
+        "Max": 28.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 84.0,
+        "Max": 112.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012047": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1486.0,
+        "Max": 1639.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2695.0,
+        "Max": 2993.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 84.0,
+        "Max": 112.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012141": {
+    "Stats": {
+      "atk": {
+        "Min": 2566.0,
+        "Max": 2850.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 89.0,
+        "Max": 118.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012142": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1338.0,
+        "Max": 1475.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 3208.0,
+        "Max": 3563.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 89.0,
+        "Max": 118.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012143": {
+    "Stats": {
+      "atk": {
+        "Min": 2823.0,
+        "Max": 3135.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 72.0,
+        "Max": 96.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012144": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1635.0,
+        "Max": 1803.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 1925.0,
+        "Max": 2138.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 77.0,
+        "Max": 102.0,
+        "Random": false
+      },
+      "reduceMagDef": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012145": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1189.0,
+        "Max": 1311.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2182.0,
+        "Max": 2423.0,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 21.0,
+        "Max": 28.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 80.0,
+        "Max": 107.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012146": {
+    "Stats": {
+      "mpMax": {
+        "Min": 2080.0,
+        "Max": 2295.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2695.0,
+        "Max": 2993.0,
+        "Random": false
+      },
+      "dodge": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "critical": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 84.0,
+        "Max": 112.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211012147": {
+    "Stats": {
+      "mpMax": {
+        "Min": 1486.0,
+        "Max": 1639.0,
+        "Random": false
+      },
+      "atk": {
+        "Min": 2695.0,
+        "Max": 2993.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 21.0,
+        "Max": 28.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 84.0,
+        "Max": 112.0,
+        "Random": false
+      },
+      "lucky": {
+        "Min": 7.0,
+        "Max": 10.0,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "211013041": {
+    "Stats": {
+      "hpMax": {
+        "Min": 12826.0,
+        "Max": 14250.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 1783.0,
+        "Max": 1967.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.04,
+        "Max": 0.06,
+        "Random": false
+      },
+      "reHP": {
+        "Min": 71.0,
+        "Max": 95.0,
+        "Random": false
+      },
+      "reMP": {
+        "Min": 21.0,
+        "Max": 28.0,
+        "Random": false
+      },
+      "toughness": {
+        "Min": 0.06,
+        "Max": 0.08,
+        "Random": false
+      }
+    },
+    "Rolls": 0
+  },
+  "212011041": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5689.0,
+        "Max": 7088.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 592.0,
+        "Max": 805.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "backLash": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "soulToughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212011042": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5689.0,
+        "Max": 7088.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 592.0,
+        "Max": 805.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "backLash": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "soulToughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212011043": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5689.0,
+        "Max": 7088.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 592.0,
+        "Max": 805.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "backLash": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "soulToughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212011044": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5689.0,
+        "Max": 7088.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 592.0,
+        "Max": 805.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "backLash": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "soulToughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212011045": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5689.0,
+        "Max": 7088.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 592.0,
+        "Max": 805.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "backLash": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "soulToughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212011046": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5689.0,
+        "Max": 7088.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 592.0,
+        "Max": 805.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "backLash": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "soulToughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212011047": {
+    "Stats": {
+      "hpMax": {
+        "Min": 5689.0,
+        "Max": 7088.0,
+        "Random": false
+      },
+      "mpMax": {
+        "Min": 592.0,
+        "Max": 805.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "backLash": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "soulToughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012041": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012042": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012043": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012044": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012045": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012046": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012047": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012141": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012142": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012143": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012144": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012145": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012146": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212012147": {
+    "Stats": {
+      "atk": {
+        "Min": 589.0,
+        "Max": 788.0,
+        "Random": false
+      },
+      "magRes": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reHP": {
+        "Min": 18.0,
+        "Max": 24.0,
+        "Random": false
+      },
+      "suckBlood": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "lucky": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "guardian": {
+        "Min": 3.0,
+        "Max": 5.0,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "soulCritical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": false
+      }
+    },
+    "Rolls": 1
+  },
+  "212013041": {
+    "Stats": {
+      "phyDef": {
+        "Min": 118.0,
+        "Max": 158.0,
+        "Random": false
+      },
+      "hit": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "dodge": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "critical": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "reMP": {
+        "Min": 5.0,
+        "Max": 7.0,
+        "Random": false
+      },
+      "backLash": {
+        "Min": 29.0,
+        "Max": 38.0,
+        "Random": true
+      },
+      "reduceMagDef": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      },
+      "toughness": {
+        "Min": 0.03,
+        "Max": 0.05,
+        "Random": true
+      }
+    },
+    "Rolls": 1
+  },
+  "213024001": {
+    "Stats": {
+      "soulCritical": {
+        "Min": 0.04,
+        "Max": 0.08,
+        "Random": true
+      },
+      "soulToughness": {
+        "Min": 0.04,
+        "Max": 0.08,
+        "Random": true
+      },
+      "soulAtk": {
+        "Min": 0.04,
+        "Max": 0.08,
+        "Random": true
+      },
+      "soulPhydef": {
+        "Min": 0.04,
+        "Max": 0.08,
+        "Random": true
+      }
+    },
+    "Rolls": 1
+  }
+}

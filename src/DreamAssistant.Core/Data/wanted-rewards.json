@@ -1,0 +1,3971 @@
+{
+  "10001": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10001,
+    "Group": "normal",
+    "Souls": 4596,
+    "Experience": 19509,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10002": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10002,
+    "Group": "normal",
+    "Souls": 5780,
+    "Experience": 24534,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10003": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10003,
+    "Group": "normal",
+    "Souls": 3482,
+    "Experience": 14780,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10004": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10004,
+    "Group": "normal",
+    "Souls": 6966,
+    "Experience": 29013,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10005": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10005,
+    "Group": "normal",
+    "Souls": 8761,
+    "Experience": 36486,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10006": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10006,
+    "Group": "normal",
+    "Souls": 5278,
+    "Experience": 21980,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10017": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10017,
+    "Group": "normal",
+    "Souls": 5280,
+    "Experience": 22466,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10018": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10018,
+    "Group": "normal",
+    "Souls": 6640,
+    "Experience": 28253,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10009": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10009,
+    "Group": "normal",
+    "Souls": 4000,
+    "Experience": 17020,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10020": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10020,
+    "Group": "normal",
+    "Souls": 8001,
+    "Experience": 32604,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10021": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10021,
+    "Group": "normal",
+    "Souls": 10062,
+    "Experience": 41002,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10012": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10012,
+    "Group": "normal",
+    "Souls": 6062,
+    "Experience": 24700,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10022": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10022,
+    "Group": "normal",
+    "Souls": 10560,
+    "Experience": 40418,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10023": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10023,
+    "Group": "normal",
+    "Souls": 13280,
+    "Experience": 50829,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10024": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10024,
+    "Group": "normal",
+    "Souls": 8000,
+    "Experience": 30620,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10025": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10025,
+    "Group": "normal",
+    "Souls": 12128,
+    "Experience": 44642,
+    "Items": [
+      {
+        "Id": 197000003,
+        "Name": "雨之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10026": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10026,
+    "Group": "normal",
+    "Souls": 15252,
+    "Experience": 56141,
+    "Items": [
+      {
+        "Id": 197000003,
+        "Name": "雨之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10027": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10027,
+    "Group": "normal",
+    "Souls": 9188,
+    "Experience": 37180,
+    "Items": [
+      {
+        "Id": 197000003,
+        "Name": "雨之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10028": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10028,
+    "Group": "normal",
+    "Souls": 7626,
+    "Experience": 32237,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10029": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10029,
+    "Group": "normal",
+    "Souls": 11560,
+    "Experience": 45782,
+    "Items": [
+      {
+        "Id": 197000001,
+        "Name": "风之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10030": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10030,
+    "Group": "normal",
+    "Souls": 17522,
+    "Experience": 61718,
+    "Items": [
+      {
+        "Id": 197000003,
+        "Name": "雨之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10043": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10043,
+    "Group": "normal",
+    "Souls": 26560,
+    "Experience": 80045,
+    "Items": [
+      {
+        "Id": 197000005,
+        "Name": "雷之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10052": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10052,
+    "Group": "normal",
+    "Souls": 40258,
+    "Experience": 100762,
+    "Items": [
+      {
+        "Id": 197000006,
+        "Name": "电之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10061": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10061,
+    "Group": "normal",
+    "Souls": 61018,
+    "Experience": 123869,
+    "Items": [
+      {
+        "Id": 197000008,
+        "Name": "天气宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10070": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10070,
+    "Group": "normal",
+    "Souls": 92488,
+    "Experience": 149366,
+    "Items": [
+      {
+        "Id": 197000011,
+        "Name": "空间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10078": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10078,
+    "Group": "normal",
+    "Souls": 177254,
+    "Experience": 101020,
+    "Items": [
+      {
+        "Id": 197000018,
+        "Name": "时间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10087": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10087,
+    "Group": "normal",
+    "Souls": 207533,
+    "Experience": 212486,
+    "Items": [
+      {
+        "Id": 197000018,
+        "Name": "时间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10096": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10096,
+    "Group": "normal",
+    "Souls": 240202,
+    "Experience": 322073,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10103": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10103,
+    "Group": "normal",
+    "Souls": 732259,
+    "Experience": 424976,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10116": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10116,
+    "Group": "normal",
+    "Souls": 1109897,
+    "Experience": 312710,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10124": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10124,
+    "Group": "normal",
+    "Souls": 1682298,
+    "Experience": 352550,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10133": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10133,
+    "Group": "normal",
+    "Souls": 2549899,
+    "Experience": 394781,
+    "Items": [
+      {
+        "Id": 197000049,
+        "Name": "无冥宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10142": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10142,
+    "Group": "normal",
+    "Souls": 3864938,
+    "Experience": 439402,
+    "Items": [
+      {
+        "Id": 197000056,
+        "Name": "间忏宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10151": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10151,
+    "Group": "normal",
+    "Souls": 5858168,
+    "Experience": 486413,
+    "Items": [
+      {
+        "Id": 197000063,
+        "Name": "那刹宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10160": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10160,
+    "Group": "normal",
+    "Souls": 8879344,
+    "Experience": 535814,
+    "Items": [
+      {
+        "Id": 197000070,
+        "Name": "洛湮宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10170": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10170,
+    "Group": "normal",
+    "Souls": 13458614,
+    "Experience": 587606,
+    "Items": [
+      {
+        "Id": 197000080,
+        "Name": "伽岚宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10180": {
+    "DungeonId": 3009,
+    "Locations": [
+      {
+        "Id": 3009,
+        "Name": "洞穴"
+      }
+    ],
+    "TaskName": "守卫宝烛",
+    "RewardId": 10180,
+    "Group": "normal",
+    "Souls": 17758784,
+    "Experience": 623462,
+    "Items": [
+      {
+        "Id": 197000090,
+        "Name": "贪妄宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10031": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10031,
+    "Group": "normal",
+    "Souls": 13928,
+    "Experience": 55160,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10041": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10041,
+    "Group": "normal",
+    "Souls": 21112,
+    "Experience": 74360,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10050": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10050,
+    "Group": "normal",
+    "Souls": 32000,
+    "Experience": 96440,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10060": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10060,
+    "Group": "normal",
+    "Souls": 48504,
+    "Experience": 121400,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10069": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10069,
+    "Group": "normal",
+    "Souls": 73516,
+    "Experience": 149240,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10082": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10082,
+    "Group": "normal",
+    "Souls": 111432,
+    "Experience": 179960,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10091": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10091,
+    "Group": "normal",
+    "Souls": 168900,
+    "Experience": 213560,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10110": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10110,
+    "Group": "normal",
+    "Souls": 256008,
+    "Experience": 250040,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10117": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10117,
+    "Group": "normal",
+    "Souls": 388040,
+    "Experience": 289400,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10118": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10118,
+    "Group": "normal",
+    "Souls": 882240,
+    "Experience": 331640,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10119": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10119,
+    "Group": "normal",
+    "Souls": 1337226,
+    "Experience": 376760,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10131": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10131,
+    "Group": "normal",
+    "Souls": 2026866,
+    "Experience": 424760,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10137": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10137,
+    "Group": "normal",
+    "Souls": 3072168,
+    "Experience": 475640,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10146": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10146,
+    "Group": "normal",
+    "Souls": 4656552,
+    "Experience": 529400,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10155": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10155,
+    "Group": "normal",
+    "Souls": 7058034,
+    "Experience": 586040,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10165": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10165,
+    "Group": "normal",
+    "Souls": 10698006,
+    "Experience": 645560,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10175": {
+    "DungeonId": 3010,
+    "Locations": [
+      {
+        "Id": 3010,
+        "Name": "须弥山"
+      }
+    ],
+    "TaskName": "挑战化蛇",
+    "RewardId": 10175,
+    "Group": "normal",
+    "Souls": 16215198,
+    "Experience": 707960,
+    "Items": [
+      {
+        "Id": 197000004,
+        "Name": "1级宝石袋",
+        "Count": 1
+      }
+    ]
+  },
+  "10032": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10032,
+    "Group": "normal",
+    "Souls": 4000,
+    "Experience": 17020,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10033": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10033,
+    "Group": "normal",
+    "Souls": 6062,
+    "Experience": 24700,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10034": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10034,
+    "Group": "normal",
+    "Souls": 9188,
+    "Experience": 37180,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10042": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10042,
+    "Group": "normal",
+    "Souls": 13928,
+    "Experience": 44380,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10051": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10051,
+    "Group": "normal",
+    "Souls": 21112,
+    "Experience": 56380,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10059": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10059,
+    "Group": "normal",
+    "Souls": 32000,
+    "Experience": 69820,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10068": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10068,
+    "Group": "normal",
+    "Souls": 48504,
+    "Experience": 84700,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10077": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10077,
+    "Group": "normal",
+    "Souls": 73518,
+    "Experience": 101020,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10086": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10086,
+    "Group": "normal",
+    "Souls": 111434,
+    "Experience": 118780,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10095": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10095,
+    "Group": "normal",
+    "Souls": 137980,
+    "Experience": 168904,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10111": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10111,
+    "Group": "normal",
+    "Souls": 384015,
+    "Experience": 158620,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10115": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10115,
+    "Group": "normal",
+    "Souls": 582063,
+    "Experience": 180700,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10120": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10120,
+    "Group": "normal",
+    "Souls": 882243,
+    "Experience": 204220,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10132": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10132,
+    "Group": "normal",
+    "Souls": 1337238,
+    "Experience": 229180,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10141": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10141,
+    "Group": "normal",
+    "Souls": 2026878,
+    "Experience": 255580,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10150": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10150,
+    "Group": "normal",
+    "Souls": 3072183,
+    "Experience": 283420,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10159": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10159,
+    "Group": "normal",
+    "Souls": 4656573,
+    "Experience": 312700,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10169": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10169,
+    "Group": "normal",
+    "Souls": 7058067,
+    "Experience": 343420,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10179": {
+    "DungeonId": 3011,
+    "Locations": [
+      {
+        "Id": 3011,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "捉拿大盗",
+    "RewardId": 10179,
+    "Group": "normal",
+    "Souls": 10698063,
+    "Experience": 375580,
+    "Items": [
+      {
+        "Id": 106000001,
+        "Name": "1级强化石",
+        "Count": 1
+      }
+    ]
+  },
+  "10035": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10035,
+    "Group": "normal",
+    "Souls": 16006,
+    "Experience": 53724,
+    "Items": [
+      {
+        "Id": 197000005,
+        "Name": "雷之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10036": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10036,
+    "Group": "normal",
+    "Souls": 20129,
+    "Experience": 67562,
+    "Items": [
+      {
+        "Id": 197000005,
+        "Name": "雷之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10037": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10037,
+    "Group": "normal",
+    "Souls": 12126,
+    "Experience": 40700,
+    "Items": [
+      {
+        "Id": 197000005,
+        "Name": "雷之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10044": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10044,
+    "Group": "normal",
+    "Souls": 24258,
+    "Experience": 68930,
+    "Items": [
+      {
+        "Id": 197000006,
+        "Name": "电之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10045": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10045,
+    "Group": "normal",
+    "Souls": 30507,
+    "Experience": 86685,
+    "Items": [
+      {
+        "Id": 197000006,
+        "Name": "电之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10046": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10046,
+    "Group": "normal",
+    "Souls": 18378,
+    "Experience": 52220,
+    "Items": [
+      {
+        "Id": 197000006,
+        "Name": "电之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10053": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10053,
+    "Group": "normal",
+    "Souls": 32012,
+    "Experience": 86037,
+    "Items": [
+      {
+        "Id": 197000006,
+        "Name": "电之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10054": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10054,
+    "Group": "normal",
+    "Souls": 40258,
+    "Experience": 108198,
+    "Items": [
+      {
+        "Id": 197000006,
+        "Name": "电之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10055": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10055,
+    "Group": "normal",
+    "Souls": 24252,
+    "Experience": 65180,
+    "Items": [
+      {
+        "Id": 197000006,
+        "Name": "电之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10062": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10062,
+    "Group": "normal",
+    "Souls": 55735,
+    "Experience": 105045,
+    "Items": [
+      {
+        "Id": 197000008,
+        "Name": "天气宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10063": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10063,
+    "Group": "normal",
+    "Souls": 70091,
+    "Experience": 132102,
+    "Items": [
+      {
+        "Id": 197000008,
+        "Name": "天气宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10064": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10064,
+    "Group": "normal",
+    "Souls": 42224,
+    "Experience": 79580,
+    "Items": [
+      {
+        "Id": 197000008,
+        "Name": "天气宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10071": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10071,
+    "Group": "normal",
+    "Souls": 84482,
+    "Experience": 125954,
+    "Items": [
+      {
+        "Id": 197000011,
+        "Name": "空间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10072": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10072,
+    "Group": "normal",
+    "Souls": 106243,
+    "Experience": 158397,
+    "Items": [
+      {
+        "Id": 197000011,
+        "Name": "空间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10073": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10073,
+    "Group": "normal",
+    "Souls": 64002,
+    "Experience": 95420,
+    "Items": [
+      {
+        "Id": 197000011,
+        "Name": "空间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10079": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10079,
+    "Group": "normal",
+    "Souls": 128050,
+    "Experience": 148764,
+    "Items": [
+      {
+        "Id": 197000018,
+        "Name": "时间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10080": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10080,
+    "Group": "normal",
+    "Souls": 161033,
+    "Experience": 187082,
+    "Items": [
+      {
+        "Id": 197000018,
+        "Name": "时间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10081": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10081,
+    "Group": "normal",
+    "Souls": 97008,
+    "Experience": 112700,
+    "Items": [
+      {
+        "Id": 197000018,
+        "Name": "时间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10088": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10088,
+    "Group": "normal",
+    "Souls": 173474,
+    "Experience": 194090,
+    "Items": [
+      {
+        "Id": 197000030,
+        "Name": "释罗宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10089": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10089,
+    "Group": "normal",
+    "Souls": 218175,
+    "Experience": 244083,
+    "Items": [
+      {
+        "Id": 197000030,
+        "Name": "释罗宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10090": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10090,
+    "Group": "normal",
+    "Souls": 131420,
+    "Experience": 147038,
+    "Items": [
+      {
+        "Id": 197000030,
+        "Name": "释罗宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10097": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10097,
+    "Group": "normal",
+    "Souls": 200085,
+    "Experience": 294188,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10098": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10098,
+    "Group": "normal",
+    "Souls": 251622,
+    "Experience": 369964,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10099": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10099,
+    "Group": "normal",
+    "Souls": 151580,
+    "Experience": 222870,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10104": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10104,
+    "Group": "normal",
+    "Souls": 668859,
+    "Experience": 445906,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10105": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10105,
+    "Group": "normal",
+    "Souls": 841141,
+    "Experience": 560761,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10106": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10106,
+    "Group": "normal",
+    "Souls": 506712,
+    "Experience": 337808,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10112": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10112,
+    "Group": "normal",
+    "Souls": 1013807,
+    "Experience": 259010,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10113": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10113,
+    "Group": "normal",
+    "Souls": 1274939,
+    "Experience": 325725,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10114": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10114,
+    "Group": "normal",
+    "Souls": 768036,
+    "Experience": 196220,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10125": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10125,
+    "Group": "normal",
+    "Souls": 1536654,
+    "Experience": 291324,
+    "Items": [
+      {
+        "Id": 197000049,
+        "Name": "无冥宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10126": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10126,
+    "Group": "normal",
+    "Souls": 1932459,
+    "Experience": 366362,
+    "Items": [
+      {
+        "Id": 197000049,
+        "Name": "无冥宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10127": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10127,
+    "Group": "normal",
+    "Souls": 1164132,
+    "Experience": 220700,
+    "Items": [
+      {
+        "Id": 197000049,
+        "Name": "无冥宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10134": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10134,
+    "Group": "normal",
+    "Souls": 2329137,
+    "Experience": 325538,
+    "Items": [
+      {
+        "Id": 197000056,
+        "Name": "间忏宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10135": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10135,
+    "Group": "normal",
+    "Souls": 2929066,
+    "Experience": 409389,
+    "Items": [
+      {
+        "Id": 197000056,
+        "Name": "间忏宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10136": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10136,
+    "Group": "normal",
+    "Souls": 1764498,
+    "Experience": 246620,
+    "Items": [
+      {
+        "Id": 197000056,
+        "Name": "间忏宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10143": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10143,
+    "Group": "normal",
+    "Souls": 3530324,
+    "Experience": 361653,
+    "Items": [
+      {
+        "Id": 197000063,
+        "Name": "那刹宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10144": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10144,
+    "Group": "normal",
+    "Souls": 4439650,
+    "Experience": 454806,
+    "Items": [
+      {
+        "Id": 197000063,
+        "Name": "那刹宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10145": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10145,
+    "Group": "normal",
+    "Souls": 2674488,
+    "Experience": 273980,
+    "Items": [
+      {
+        "Id": 197000063,
+        "Name": "那刹宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10152": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10152,
+    "Group": "normal",
+    "Souls": 5350989,
+    "Experience": 399669,
+    "Items": [
+      {
+        "Id": 197000070,
+        "Name": "洛湮宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10153": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10153,
+    "Group": "normal",
+    "Souls": 6729274,
+    "Experience": 502614,
+    "Items": [
+      {
+        "Id": 197000070,
+        "Name": "洛湮宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10154": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10154,
+    "Group": "normal",
+    "Souls": 4053780,
+    "Experience": 302780,
+    "Items": [
+      {
+        "Id": 197000070,
+        "Name": "洛湮宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10162": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10162,
+    "Group": "normal",
+    "Souls": 8110606,
+    "Experience": 439586,
+    "Items": [
+      {
+        "Id": 197000080,
+        "Name": "伽岚宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10163": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10163,
+    "Group": "normal",
+    "Souls": 10199702,
+    "Experience": 552813,
+    "Items": [
+      {
+        "Id": 197000080,
+        "Name": "伽岚宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10164": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10164,
+    "Group": "normal",
+    "Souls": 6144399,
+    "Experience": 333020,
+    "Items": [
+      {
+        "Id": 197000080,
+        "Name": "伽岚宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10172": {
+    "DungeonId": 3001,
+    "Locations": [
+      {
+        "Id": 3001,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "护送小童",
+    "RewardId": 10172,
+    "Group": "normal",
+    "Souls": 12293420,
+    "Experience": 481404,
+    "Items": [
+      {
+        "Id": 197000090,
+        "Name": "贪妄宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10173": {
+    "DungeonId": 3002,
+    "Locations": [
+      {
+        "Id": 3002,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "守卫小童",
+    "RewardId": 10173,
+    "Group": "normal",
+    "Souls": 15459907,
+    "Experience": 605402,
+    "Items": [
+      {
+        "Id": 197000090,
+        "Name": "贪妄宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10174": {
+    "DungeonId": 3003,
+    "Locations": [
+      {
+        "Id": 3003,
+        "Name": "平安村"
+      }
+    ],
+    "TaskName": "追捕鱼精",
+    "RewardId": 10174,
+    "Group": "normal",
+    "Souls": 9313197,
+    "Experience": 364700,
+    "Items": [
+      {
+        "Id": 197000090,
+        "Name": "贪妄宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10038": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10038,
+    "Group": "normal",
+    "Souls": 18384,
+    "Experience": 58581,
+    "Items": [
+      {
+        "Id": 197000005,
+        "Name": "雷之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10039": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10039,
+    "Group": "normal",
+    "Souls": 23120,
+    "Experience": 73670,
+    "Items": [
+      {
+        "Id": 197000005,
+        "Name": "雷之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10040": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10040,
+    "Group": "normal",
+    "Souls": 13928,
+    "Experience": 44380,
+    "Items": [
+      {
+        "Id": 197000005,
+        "Name": "雷之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10047": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10047,
+    "Group": "normal",
+    "Souls": 27867,
+    "Experience": 74421,
+    "Items": [
+      {
+        "Id": 197000006,
+        "Name": "电之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10048": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10048,
+    "Group": "normal",
+    "Souls": 35045,
+    "Experience": 93590,
+    "Items": [
+      {
+        "Id": 197000006,
+        "Name": "电之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10049": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10049,
+    "Group": "normal",
+    "Souls": 21112,
+    "Experience": 56380,
+    "Items": [
+      {
+        "Id": 197000006,
+        "Name": "电之宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10056": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10056,
+    "Group": "normal",
+    "Souls": 42240,
+    "Experience": 92162,
+    "Items": [
+      {
+        "Id": 197000008,
+        "Name": "天气宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10057": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10057,
+    "Group": "normal",
+    "Souls": 53120,
+    "Experience": 115901,
+    "Items": [
+      {
+        "Id": 197000008,
+        "Name": "天气宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10058": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10058,
+    "Group": "normal",
+    "Souls": 32000,
+    "Experience": 69820,
+    "Items": [
+      {
+        "Id": 197000008,
+        "Name": "天气宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10065": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10065,
+    "Group": "normal",
+    "Souls": 64025,
+    "Experience": 111804,
+    "Items": [
+      {
+        "Id": 197000011,
+        "Name": "空间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10066": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10066,
+    "Group": "normal",
+    "Souls": 80516,
+    "Experience": 140602,
+    "Items": [
+      {
+        "Id": 197000011,
+        "Name": "空间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10067": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10067,
+    "Group": "normal",
+    "Souls": 48504,
+    "Experience": 84700,
+    "Items": [
+      {
+        "Id": 197000011,
+        "Name": "空间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10074": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10074,
+    "Group": "normal",
+    "Souls": 97043,
+    "Experience": 133346,
+    "Items": [
+      {
+        "Id": 197000018,
+        "Name": "时间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10075": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10075,
+    "Group": "normal",
+    "Souls": 122039,
+    "Experience": 167693,
+    "Items": [
+      {
+        "Id": 197000018,
+        "Name": "时间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10076": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10076,
+    "Group": "normal",
+    "Souls": 73518,
+    "Experience": 101020,
+    "Items": [
+      {
+        "Id": 197000018,
+        "Name": "时间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10083": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10083,
+    "Group": "normal",
+    "Souls": 147092,
+    "Experience": 156789,
+    "Items": [
+      {
+        "Id": 197000018,
+        "Name": "时间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10084": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10084,
+    "Group": "normal",
+    "Souls": 184980,
+    "Experience": 197174,
+    "Items": [
+      {
+        "Id": 197000018,
+        "Name": "时间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10085": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10085,
+    "Group": "normal",
+    "Souls": 111434,
+    "Experience": 118780,
+    "Items": [
+      {
+        "Id": 197000018,
+        "Name": "时间宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10092": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10092,
+    "Group": "normal",
+    "Souls": 182133,
+    "Experience": 222953,
+    "Items": [
+      {
+        "Id": 197000030,
+        "Name": "释罗宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10093": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10093,
+    "Group": "normal",
+    "Souls": 229046,
+    "Experience": 280380,
+    "Items": [
+      {
+        "Id": 197000030,
+        "Name": "释罗宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10094": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10094,
+    "Group": "normal",
+    "Souls": 137980,
+    "Experience": 168904,
+    "Items": [
+      {
+        "Id": 197000030,
+        "Name": "释罗宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10100": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10100,
+    "Group": "normal",
+    "Souls": 506899,
+    "Experience": 337933,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10101": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10101,
+    "Group": "normal",
+    "Souls": 637464,
+    "Experience": 424976,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10102": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10102,
+    "Group": "normal",
+    "Souls": 384015,
+    "Experience": 256010,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10107": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10107,
+    "Group": "normal",
+    "Souls": 768323,
+    "Experience": 238524,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10108": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10108,
+    "Group": "normal",
+    "Souls": 966224,
+    "Experience": 299962,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10109": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10109,
+    "Group": "normal",
+    "Souls": 582063,
+    "Experience": 180700,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10121": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10121,
+    "Group": "normal",
+    "Souls": 1164560,
+    "Experience": 269570,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10122": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10122,
+    "Group": "normal",
+    "Souls": 1464523,
+    "Experience": 339005,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10123": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10123,
+    "Group": "normal",
+    "Souls": 882243,
+    "Experience": 204220,
+    "Items": [
+      {
+        "Id": 197000031,
+        "Name": "摩多宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10128": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10128,
+    "Group": "normal",
+    "Souls": 1765154,
+    "Experience": 302517,
+    "Items": [
+      {
+        "Id": 197000049,
+        "Name": "无冥宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10129": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10129,
+    "Group": "normal",
+    "Souls": 2219815,
+    "Experience": 380438,
+    "Items": [
+      {
+        "Id": 197000049,
+        "Name": "无冥宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10130": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10130,
+    "Group": "normal",
+    "Souls": 1337238,
+    "Experience": 229180,
+    "Items": [
+      {
+        "Id": 197000049,
+        "Name": "无冥宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10138": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10138,
+    "Group": "normal",
+    "Souls": 2675478,
+    "Experience": 337365,
+    "Items": [
+      {
+        "Id": 197000056,
+        "Name": "间忏宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10139": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10139,
+    "Group": "normal",
+    "Souls": 3364617,
+    "Experience": 424262,
+    "Items": [
+      {
+        "Id": 197000056,
+        "Name": "间忏宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10140": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10140,
+    "Group": "normal",
+    "Souls": 2026878,
+    "Experience": 255580,
+    "Items": [
+      {
+        "Id": 197000056,
+        "Name": "间忏宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10147": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10147,
+    "Group": "normal",
+    "Souls": 4055281,
+    "Experience": 374114,
+    "Items": [
+      {
+        "Id": 197000063,
+        "Name": "那刹宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10148": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10148,
+    "Group": "normal",
+    "Souls": 5099823,
+    "Experience": 470477,
+    "Items": [
+      {
+        "Id": 197000063,
+        "Name": "那刹宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10149": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10149,
+    "Group": "normal",
+    "Souls": 3072183,
+    "Experience": 283420,
+    "Items": [
+      {
+        "Id": 197000063,
+        "Name": "那刹宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10156": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10156,
+    "Group": "normal",
+    "Souls": 6146676,
+    "Experience": 412764,
+    "Items": [
+      {
+        "Id": 197000070,
+        "Name": "洛湮宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10157": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10157,
+    "Group": "normal",
+    "Souls": 7729911,
+    "Experience": 519082,
+    "Items": [
+      {
+        "Id": 197000070,
+        "Name": "洛湮宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10158": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10158,
+    "Group": "normal",
+    "Souls": 4656573,
+    "Experience": 312700,
+    "Items": [
+      {
+        "Id": 197000070,
+        "Name": "洛湮宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10166": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10166,
+    "Group": "normal",
+    "Souls": 9316648,
+    "Experience": 453314,
+    "Items": [
+      {
+        "Id": 197000080,
+        "Name": "伽岚宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10167": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10167,
+    "Group": "normal",
+    "Souls": 11716391,
+    "Experience": 570077,
+    "Items": [
+      {
+        "Id": 197000080,
+        "Name": "伽岚宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10168": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10168,
+    "Group": "normal",
+    "Souls": 7058067,
+    "Experience": 343420,
+    "Items": [
+      {
+        "Id": 197000080,
+        "Name": "伽岚宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10176": {
+    "DungeonId": 3005,
+    "Locations": [
+      {
+        "Id": 3005,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "护送公主",
+    "RewardId": 10176,
+    "Group": "normal",
+    "Souls": 14121443,
+    "Experience": 495765,
+    "Items": [
+      {
+        "Id": 197000090,
+        "Name": "贪妄宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10177": {
+    "DungeonId": 3006,
+    "Locations": [
+      {
+        "Id": 3006,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "守卫太宗",
+    "RewardId": 10177,
+    "Group": "normal",
+    "Souls": 17758784,
+    "Experience": 623462,
+    "Items": [
+      {
+        "Id": 197000090,
+        "Name": "贪妄宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "10178": {
+    "DungeonId": 3004,
+    "Locations": [
+      {
+        "Id": 3004,
+        "Name": "皇宫"
+      }
+    ],
+    "TaskName": "追捕飞贼",
+    "RewardId": 10178,
+    "Group": "normal",
+    "Souls": 10698063,
+    "Experience": 375580,
+    "Items": [
+      {
+        "Id": 197000090,
+        "Name": "贪妄宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "11001": {
+    "DungeonId": 100001,
+    "Locations": [
+      {
+        "Id": 100001,
+        "Name": "碧落海南岸"
+      }
+    ],
+    "TaskName": "深海逃脱",
+    "RewardId": 11001,
+    "Group": "shenyu",
+    "Souls": 1536060,
+    "Experience": 951720,
+    "Items": [
+      {
+        "Id": 199100031,
+        "Name": "莲珠宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "11002": {
+    "DungeonId": 100011,
+    "Locations": [
+      {
+        "Id": 100011,
+        "Name": "曼陀罗崖南侧"
+      }
+    ],
+    "TaskName": "深渊逃脱",
+    "RewardId": 17001,
+    "Group": "shenyu",
+    "Souls": 2195752,
+    "Experience": 1125670,
+    "Items": [
+      {
+        "Id": 199100032,
+        "Name": "莲珠珍宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "11003": {
+    "DungeonId": 100001,
+    "Locations": [
+      {
+        "Id": 100001,
+        "Name": "碧落海南岸"
+      }
+    ],
+    "TaskName": "深海逃脱",
+    "RewardId": 11001,
+    "Group": "shenyu",
+    "Souls": 1536060,
+    "Experience": 951720,
+    "Items": [
+      {
+        "Id": 199100031,
+        "Name": "莲珠宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "11004": {
+    "DungeonId": 100001,
+    "Locations": [
+      {
+        "Id": 100001,
+        "Name": "碧落海南岸"
+      }
+    ],
+    "TaskName": "深海逃脱",
+    "RewardId": 11001,
+    "Group": "shenyu",
+    "Souls": 1536060,
+    "Experience": 951720,
+    "Items": [
+      {
+        "Id": 199100031,
+        "Name": "莲珠宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "12001": {
+    "DungeonId": 100002,
+    "Locations": [
+      {
+        "Id": 100002,
+        "Name": "碧落海西侧"
+      }
+    ],
+    "TaskName": "驱逐水母",
+    "RewardId": 12001,
+    "Group": "shenyu",
+    "Souls": 1664065,
+    "Experience": 1031030,
+    "Items": [
+      {
+        "Id": 199100031,
+        "Name": "莲珠宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "12002": {
+    "DungeonId": 100012,
+    "Locations": [
+      {
+        "Id": 100012,
+        "Name": "曼陀罗崖东侧"
+      }
+    ],
+    "TaskName": "驱逐妖鹿",
+    "RewardId": 16001,
+    "Group": "shenyu",
+    "Souls": 2026848,
+    "Experience": 1039080,
+    "Items": [
+      {
+        "Id": 199100032,
+        "Name": "莲珠珍宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "12003": {
+    "DungeonId": 100002,
+    "Locations": [
+      {
+        "Id": 100002,
+        "Name": "碧落海西侧"
+      }
+    ],
+    "TaskName": "驱逐水母",
+    "RewardId": 12001,
+    "Group": "shenyu",
+    "Souls": 1664065,
+    "Experience": 1031030,
+    "Items": [
+      {
+        "Id": 199100031,
+        "Name": "莲珠宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "12004": {
+    "DungeonId": 100002,
+    "Locations": [
+      {
+        "Id": 100002,
+        "Name": "碧落海西侧"
+      }
+    ],
+    "TaskName": "驱逐水母",
+    "RewardId": 12001,
+    "Group": "shenyu",
+    "Souls": 1664065,
+    "Experience": 1031030,
+    "Items": [
+      {
+        "Id": 199100031,
+        "Name": "莲珠宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "13001": {
+    "DungeonId": 100003,
+    "Locations": [
+      {
+        "Id": 100003,
+        "Name": "碧落海北岸"
+      }
+    ],
+    "TaskName": "狂暴血海",
+    "RewardId": 13001,
+    "Group": "shenyu",
+    "Souls": 1792070,
+    "Experience": 1110340,
+    "Items": [
+      {
+        "Id": 199100031,
+        "Name": "莲珠宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "13002": {
+    "DungeonId": 100013,
+    "Locations": [
+      {
+        "Id": 100013,
+        "Name": "曼陀罗崖北岸"
+      }
+    ],
+    "TaskName": "狂暴深崖",
+    "RewardId": 18001,
+    "Group": "shenyu",
+    "Souls": 2364656,
+    "Experience": 1212260,
+    "Items": [
+      {
+        "Id": 199100032,
+        "Name": "莲珠珍宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "13003": {
+    "DungeonId": 100003,
+    "Locations": [
+      {
+        "Id": 100003,
+        "Name": "碧落海北岸"
+      }
+    ],
+    "TaskName": "狂暴血海",
+    "RewardId": 13001,
+    "Group": "shenyu",
+    "Souls": 1792070,
+    "Experience": 1110340,
+    "Items": [
+      {
+        "Id": 199100031,
+        "Name": "莲珠宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "13004": {
+    "DungeonId": 100003,
+    "Locations": [
+      {
+        "Id": 100003,
+        "Name": "碧落海北岸"
+      }
+    ],
+    "TaskName": "狂暴血海",
+    "RewardId": 13001,
+    "Group": "shenyu",
+    "Souls": 1792070,
+    "Experience": 1110340,
+    "Items": [
+      {
+        "Id": 199100031,
+        "Name": "莲珠宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "14001": {
+    "DungeonId": 100004,
+    "Locations": [
+      {
+        "Id": 100004,
+        "Name": "碧落海东岸"
+      }
+    ],
+    "TaskName": "守护领地",
+    "RewardId": 14001,
+    "Group": "shenyu",
+    "Souls": 1920075,
+    "Experience": 1189650,
+    "Items": [
+      {
+        "Id": 197100008,
+        "Name": "魂石宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "14002": {
+    "DungeonId": 100004,
+    "Locations": [
+      {
+        "Id": 100004,
+        "Name": "碧落海东岸"
+      }
+    ],
+    "TaskName": "守护领地",
+    "RewardId": 14001,
+    "Group": "shenyu",
+    "Souls": 1920075,
+    "Experience": 1189650,
+    "Items": [
+      {
+        "Id": 197100008,
+        "Name": "魂石宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "14003": {
+    "DungeonId": 100004,
+    "Locations": [
+      {
+        "Id": 100004,
+        "Name": "碧落海东岸"
+      }
+    ],
+    "TaskName": "守护领地",
+    "RewardId": 14001,
+    "Group": "shenyu",
+    "Souls": 1920075,
+    "Experience": 1189650,
+    "Items": [
+      {
+        "Id": 197100008,
+        "Name": "魂石宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "14004": {
+    "DungeonId": 100004,
+    "Locations": [
+      {
+        "Id": 100004,
+        "Name": "碧落海东岸"
+      }
+    ],
+    "TaskName": "守护领地",
+    "RewardId": 14001,
+    "Group": "shenyu",
+    "Souls": 1920075,
+    "Experience": 1189650,
+    "Items": [
+      {
+        "Id": 197100008,
+        "Name": "魂石宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "15001": {
+    "DungeonId": 100005,
+    "Locations": [
+      {
+        "Id": 100005,
+        "Name": "碧落海中央"
+      }
+    ],
+    "TaskName": "擒获凶徒",
+    "RewardId": 15001,
+    "Group": "shenyu",
+    "Souls": 2048080,
+    "Experience": 1268960,
+    "Items": [
+      {
+        "Id": 197100008,
+        "Name": "魂石宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "15002": {
+    "DungeonId": 100005,
+    "Locations": [
+      {
+        "Id": 100005,
+        "Name": "碧落海中央"
+      }
+    ],
+    "TaskName": "擒获凶徒",
+    "RewardId": 15001,
+    "Group": "shenyu",
+    "Souls": 2048080,
+    "Experience": 1268960,
+    "Items": [
+      {
+        "Id": 197100008,
+        "Name": "魂石宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "15003": {
+    "DungeonId": 100005,
+    "Locations": [
+      {
+        "Id": 100005,
+        "Name": "碧落海中央"
+      }
+    ],
+    "TaskName": "擒获凶徒",
+    "RewardId": 15001,
+    "Group": "shenyu",
+    "Souls": 2048080,
+    "Experience": 1268960,
+    "Items": [
+      {
+        "Id": 197100008,
+        "Name": "魂石宝箱",
+        "Count": 1
+      }
+    ]
+  },
+  "15004": {
+    "DungeonId": 100005,
+    "Locations": [
+      {
+        "Id": 100005,
+        "Name": "碧落海中央"
+      }
+    ],
+    "TaskName": "擒获凶徒",
+    "RewardId": 15001,
+    "Group": "shenyu",
+    "Souls": 2048080,
+    "Experience": 1268960,
+    "Items": [
+      {
+        "Id": 197100008,
+        "Name": "魂石宝箱",
+        "Count": 1
+      }
+    ]
+  }
+}

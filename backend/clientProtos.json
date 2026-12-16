@@ -1,0 +1,150 @@
+{
+  "gate.gateHandler.queryEntry":{
+    "required double uid": 1
+  },
+
+  "scene.animalHandler.rideHorse": {
+    "required string entityId": 1,
+    "required uInt32 pNum": 2
+  },
+
+  "scene.animalHandler.downHorse": {
+    "required string entityId": 1,
+    "required uInt32 pNum": 2
+  },
+
+  "scene.animalHandler.freeHorse": {
+    "required string entityId": 1
+  },
+
+  "scene.animalHandler.learnHorseSkill": {
+    "required string entityId": 1,
+    "required uInt32 num": 2
+  },
+
+  "scene.animalHandler.useHorseProp": {
+    "required string entityId": 1,
+    "required uInt32 itemId": 2,
+    "optional uInt32 skillNum": 3
+  },
+
+  "scene.copyHandler.syncDropInfo": {
+    "required uInt32 copyId": 1,
+    "repeated uInt32 pickItems": 2,
+    "repeated uInt32 mobIds": 3,
+    "required uInt32 completed": 4,
+    "repeated uInt32 killMonsters": 5,
+    "optional uInt32 currentEXP": 6,
+    "optional uInt32 pickExp": 7,
+    "optional uInt32 pickSp": 8,
+    "repeated uInt32 propertyP1Total": 9,
+    "repeated uInt32 propertyP2Total": 10,
+    "optional string propertyP1Str": 11,
+    "optional string propertyP2Str": 12,
+    "optional uInt32 hitCombo": 13,
+    "optional uInt32 score": 14,
+    "optional double _mobNum": 15
+  },
+
+  "scene.copyHandler.completeSinglePlayerCopy": {
+    "required uInt32 copyId": 1
+  },
+
+  "scene.equipHandler.equip":{
+    "required string entityId": 1,
+    "optional uInt32 pNum": 2
+  },
+
+  "scene.equipHandler.unEquip": {
+    "required string part": 1,
+    "optional uInt32 pNum": 2,
+    "optional string putInBag": 3,
+    "optional uInt32 itemId": 4
+  },
+
+  "scene.equipHandler.upgradeMagicEquip":{
+    "optional uInt32 pNum" : 1
+  },
+
+  "scene.equipHandler.resetAmuletHandler": {
+    "required string entityId": 1,
+    "optional uInt32 pNum": 2
+  },
+
+  "scene.equipHandler.composite": {
+    "required uInt32 itemId": 1,
+    "repeated string material": 2,
+    "optional uInt32 pNum": 3
+  },
+
+  "scene.equipHandler.intensify": {
+    "optional uInt32 pNum": 1,
+    "required string entityId": 2,
+    "optional uInt32 stoneId": 3,
+    "optional uInt32 luckyId": 4,
+    "optional string part": 5
+  },
+
+  "scene.playerHandler.trumpet": {
+    "required string content": 1,
+    "required string from": 2
+  },
+
+  "scene.playerHandler.useItem": {
+    "required uInt32 pNum": 1,
+    "required uInt32 itemId": 2,
+    "optional uInt32 useNum": 3
+  },
+
+
+  "scene.playerHandler.learnSkill": {
+    "optional uInt32 passive": 1,
+    "optional uInt32 pNum": 2,
+    "required uInt32 skillId": 3
+  },
+
+  "scene.playerHandler.upgradeSkill": {
+    "optional uInt32 pNum": 1,
+    "required uInt32 skillId": 2,
+    "optional uInt32 passive": 3
+  },
+
+  "scene.playerHandler.sellItem": {
+    "required uInt32 bagType": 1,
+    "optional uInt32 itemId": 2,
+    "optional string entityId": 3
+  },
+
+  "scene.playerHandler.sellItemByQuality": {
+    "repeated uInt32 quality": 1,
+    "required uInt32 bagType": 2
+  },
+
+  "scene.taskHandler.startTask": {
+    "required uInt32 taskId": 1
+  },
+
+
+  "test,scene.taskHandler.startTask": {
+    "required uInt32 taskId": 1
+  },
+
+  "scene.taskHandler.handoverTask": {
+    "required uInt32 taskId": 1
+  },
+
+  "scene.animalHandler.catchHorse": {
+    "optional uInt32 cType": 1,
+    "optional uInt32 copyId": 2
+  },
+
+  "scene.playerHandler.rewardGiftByCdKey": {
+    "optional string cdkey": 1,
+    "optional uInt32 activeId": 2
+  },
+
+  "scene.playerHandler.rewardGiftByFree": {
+    "optional uInt32 activeId": 1,
+    "optional uInt32 pNum": 2
+  }
+}

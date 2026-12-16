@@ -1,0 +1,68 @@
+{
+  "rdataSha256": "801d65edf859e2945db14d4cce91276fcb14bf6d462f49bcc5e0065b980b3a9d",
+  "maps": [
+    {
+      "controlId": 371570131,
+      "mapId": 59,
+      "name": "桃止山",
+      "originalEmbeddedBossDeadNotices": 0,
+      "embeddedRecord": "\r\n-->副本ID59:\r\n",
+      "publicConfig": {
+        "dailyCountMax": "-1",
+        "weekCountMax": "-1",
+        "consumePower": "-1",
+        "classType": ""
+      },
+      "mode": "nonClearingNoPoints",
+      "realMultiRoundVerified": false
+    },
+    {
+      "controlId": 371683240,
+      "mapId": 60,
+      "name": "幽都鬼城",
+      "originalEmbeddedBossDeadNotices": 0,
+      "embeddedRecord": "\r\n-->副本ID60:\r\n",
+      "publicConfig": {
+        "dailyCountMax": "-1",
+        "weekCountMax": "-1",
+        "consumePower": "-1",
+        "classType": ""
+      },
+      "mode": "nonClearingNoPoints",
+      "realMultiRoundVerified": false
+    },
+    {
+      "controlId": 371755021,
+      "mapId": 61,
+      "name": "万世冥阁",
+      "originalEmbeddedBossDeadNotices": 0,
+      "embeddedRecord": "\r\n-->副本ID61:\r\n",
+      "publicConfig": {
+        "dailyCountMax": "-1",
+        "weekCountMax": "-1",
+        "consumePower": "-1",
+        "classType": ""
+      },
+      "mode": "nonClearingNoPoints",
+      "realMultiRoundVerified": false
+    },
+    {
+      "controlId": 372052373,
+      "mapId": 62,
+      "name": "血河池",
+      "originalEmbeddedBossDeadNotices": 0,
+      "embeddedRecord": "\r\n-->副本ID62:\r\n",
+      "publicConfig": {
+        "dailyCountMax": "-1",
+        "weekCountMax": "-1",
+        "consumePower": "-1",
+        "classType": ""
+      },
+      "mode": "nonClearingNoPoints",
+      "realMultiRoundVerified": false
+    }
+  ],
+  "genericSource": "0x42fdb3/create -> original no bossDead notices -> 0x432bae/finishDungeon -> configured delay -> 0x435d50/syncDropInfoNew completed=0",
+  "sourceSpecialMapComparisonsExclude59To62": true,
+  "scope": "Only four adjacent main-story material maps. No quota, shared stamina, point-spending or clearing branches enabled."
+}

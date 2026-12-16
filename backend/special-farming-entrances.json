@@ -1,0 +1,276 @@
+[
+  {
+    "controlId": 372446793,
+    "name": "幕山 [摩多材料]",
+    "kind": "materials",
+    "phases": [
+      45
+    ],
+    "phaseNames": [
+      "幕山"
+    ],
+    "sourceFunction": "0x44a74b",
+    "sourceCall": "0x44a84f",
+    "sourceWrapper": "0x4412c9",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446792,
+    "name": "播冢山巅[无冥材料]",
+    "kind": "materials",
+    "phases": [
+      49
+    ],
+    "phaseNames": [
+      "播冢山巅"
+    ],
+    "sourceFunction": "0x4cf932",
+    "sourceCall": "0x4cfa36",
+    "sourceWrapper": "0x4412c9",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446791,
+    "name": "梦影寺[间仟材料]",
+    "kind": "materials",
+    "phases": [
+      52
+    ],
+    "phaseNames": [
+      "梦影寺"
+    ],
+    "sourceFunction": "0x46e3cd",
+    "sourceCall": "0x46e4d1",
+    "sourceWrapper": "0x4412c9",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446790,
+    "name": "往生路[那刹材料]",
+    "kind": "materials",
+    "phases": [
+      55
+    ],
+    "phaseNames": [
+      "往生路"
+    ],
+    "sourceFunction": "0x4c6da2",
+    "sourceCall": "0x4c6ea6",
+    "sourceWrapper": "0x4412c9",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446787,
+    "name": "业火莲台[洛湮材料]",
+    "kind": "materials",
+    "phases": [
+      58
+    ],
+    "phaseNames": [
+      "业火莲台"
+    ],
+    "sourceFunction": "0x46eb66",
+    "sourceCall": "0x46ec6a",
+    "sourceWrapper": "0x4412c9",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446788,
+    "name": "万世冥阁[迦岚材料]",
+    "kind": "materials",
+    "phases": [
+      61
+    ],
+    "phaseNames": [
+      "万世冥阁"
+    ],
+    "sourceFunction": "0x48d741",
+    "sourceCall": "0x48d824",
+    "sourceWrapper": "0x4412c9",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446789,
+    "name": "天禄金山[贪妄材料]",
+    "kind": "materials",
+    "phases": [
+      63
+    ],
+    "phaseNames": [
+      "天禄金山"
+    ],
+    "sourceFunction": "0x4b8b7d",
+    "sourceCall": "0x4b8c60",
+    "sourceWrapper": "0x4412c9",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446796,
+    "name": "奢天第二心法武器",
+    "kind": "secondArt",
+    "phases": [
+      31,
+      1016
+    ],
+    "phaseNames": [
+      "寒山坡",
+      "寒山隐藏"
+    ],
+    "sourceFunction": "0x48456b",
+    "sourceCall": "0x484646",
+    "sourceWrapper": "0x4258d5",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446797,
+    "name": "帝空第二心法武器",
+    "kind": "secondArt",
+    "phases": [
+      1017,
+      34
+    ],
+    "phaseNames": [
+      "幻境阁隐藏",
+      "幻境阁"
+    ],
+    "sourceFunction": "0x48932c",
+    "sourceCall": "0x489404",
+    "sourceWrapper": "0x43cb6e",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446798,
+    "name": "烛时第二心法武器",
+    "kind": "secondArt",
+    "phases": [
+      1019,
+      37
+    ],
+    "phaseNames": [
+      "太虚星河隐藏",
+      "太虚星河"
+    ],
+    "sourceFunction": "0x486c77",
+    "sourceCall": "0x486d4f",
+    "sourceWrapper": "0x43cb6e",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446799,
+    "name": "无冥第二心法武器",
+    "kind": "secondArt",
+    "phases": [
+      48,
+      1027
+    ],
+    "phaseNames": [
+      "通冥铁索",
+      "通冥铁索隐藏-BOSS"
+    ],
+    "sourceFunction": "0x48e0c9",
+    "sourceCall": "0x48e1a4",
+    "sourceWrapper": "0x4258d5",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446800,
+    "name": "间仟第二心法武器",
+    "kind": "secondArt",
+    "phases": [
+      51,
+      1031
+    ],
+    "phaseNames": [
+      "岁暮荒园",
+      "岁暮荒园隐藏-BOSS"
+    ],
+    "sourceFunction": "0x4b8eb2",
+    "sourceCall": "0x4b8f8d",
+    "sourceWrapper": "0x4258d5",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446801,
+    "name": "那刹第二心法武器",
+    "kind": "secondArt",
+    "phases": [
+      54,
+      1036
+    ],
+    "phaseNames": [
+      "彼岸花海",
+      "叶妖沙华-BOSS"
+    ],
+    "sourceFunction": "0x424db9",
+    "sourceCall": "0x424e94",
+    "sourceWrapper": "0x4258d5",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446802,
+    "name": "洛湮第二心法武器",
+    "kind": "secondArt",
+    "phases": [
+      57,
+      1041
+    ],
+    "phaseNames": [
+      "九泉",
+      "九渊鬼王-BOSS"
+    ],
+    "sourceFunction": "0x46f2de",
+    "sourceCall": "0x46f3b9",
+    "sourceWrapper": "0x4258d5",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446803,
+    "name": "迦岚第二心法武器",
+    "kind": "secondArt",
+    "phases": [
+      60,
+      1045
+    ],
+    "phaseNames": [
+      "幽都鬼城",
+      "幽冥鬼子-BOSS"
+    ],
+    "sourceFunction": "0x44f600",
+    "sourceCall": "0x44f6ba",
+    "sourceWrapper": "0x4258d5",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  },
+  {
+    "controlId": 372446804,
+    "name": "贪妄第二心法武器",
+    "kind": "secondArt",
+    "phases": [
+      64,
+      1050
+    ],
+    "phaseNames": [
+      "伏龙宝树",
+      "魔将百臂-BOSS"
+    ],
+    "sourceFunction": "0x4841c6",
+    "sourceCall": "0x484280",
+    "sourceWrapper": "0x4258d5",
+    "staminaCost": 0,
+    "quotaLimit": 0
+  }
+]

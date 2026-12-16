@@ -1,0 +1,702 @@
+{
+  "message awakenModel":{
+    "optional uInt32 skillId": 1,
+    "optional uInt32 level": 2
+  },
+
+  "message killListModel": {
+    "optional uInt32 modbId": 1,
+    "optional uInt32 num": 2
+  },
+
+  "message taskModel": {
+    "optional uInt32 mobKilled": 1,
+    "optional uInt32 collectedNum": 2,
+    "repeated killListModel killedList": 3
+  },
+  "message taskDataModel": {
+    "optional uInt32 taskId": 1,
+    "optional taskModel taskData": 2,
+    "optional uInt32 taskState": 3,
+    "optional uInt32 num": 4
+  },
+  "message copyHistoryModel":{
+    "optional uInt32 id": 1,
+    "optional uInt32 num": 2,
+    "optional uInt32 level": 3
+  },
+
+  "message skillModel": {
+    "required uInt32 skillId": 1,
+    "required uInt32 level": 2,
+    "required string type": 3,
+    "optional awakenModel awaken": 4
+  },
+
+  "message allEquipModel": {
+    "optional uInt32 itemId": 1,
+    "optional string entityId": 2,
+    "optional string itemType": 3,
+    "optional double hpMax": 4,
+    "optional double mpMax": 5,
+    "optional double atk": 6,
+    "optional double phyDef": 7,
+    "optional double magRes": 8,
+    "optional double reduceMagDef": 9,
+    "optional double hit": 10,
+    "optional double dodge": 11,
+    "optional double critical": 12,
+    "optional double toughness": 13,
+    "optional double lucky": 14,
+    "optional double guardian": 15,
+    "optional double reHP": 16,
+    "optional double reMP": 17,
+    "optional uInt32 level": 18,
+    "optional uInt32 count": 19,
+    "optional uInt32 pos": 20,
+    "optional uInt32 soar": 21,
+    "optional uInt32 sprint": 22,
+    "optional uInt32 id": 23
+  },
+
+  "message wingModel": {
+    "optional uInt32 id": 1,
+    "optional uInt32 face": 2,
+    "repeated uInt32 faceList": 3,
+    "optional double hpMax": 4,
+    "optional double mpMax": 5,
+    "optional double atk": 6,
+    "optional double phyDef": 7,
+    "optional double magRes": 8,
+    "optional double reduceMagDef": 9,
+    "optional double hit": 10,
+    "optional double dodge": 11,
+    "optional double critical": 12,
+    "optional double toughness": 13,
+    "optional double lucky": 14,
+    "optional uInt32 status": 15,
+    "optional uInt32 soar": 16,
+    "optional uInt32 sprint": 17,
+    "repeated allEquipModel featherInfo": 18,
+    "optional double reHP": 19,
+    "optional double reMP": 20
+  },
+
+  "message playerWingModel": {
+    "repeated wingModel wing": 1
+  },
+
+  "message wingListModel": {
+    "repeated wingModel p1": 1,
+    "repeated wingModel p2": 2
+  },
+
+  "message equipModel": {
+    "required uInt32 id": 1,
+    "optional string entityId": 2,
+    "optional string itemType": 3,
+    "optional double hpMax": 4,
+    "optional double mpMax": 5,
+    "optional double atk": 6,
+    "optional double phyDef": 7,
+    "optional double magRes": 8,
+    "optional double reduceMagDef": 9,
+    "optional double hit": 10,
+    "optional double dodge": 11,
+    "optional double critical": 12,
+    "optional double toughness": 13,
+    "optional double lucky": 14,
+    "optional double guardian": 15,
+    "optional double reHP": 16,
+    "optional double reMP": 17,
+    "optional uInt32 level": 18,
+    "optional double growthRate": 19,
+    "optional string fiveElements": 20,
+    "optional string buyTime": 21,
+    "optional uInt32 count": 22,
+    "optional uInt32 intensifyExp": 23,
+    "optional double xMove": 24,
+    "optional double fatigueMax": 25,
+    "optional double reFatigue": 26,
+    "optional double time": 27,
+    "optional uInt32 status": 28,
+    "repeated allEquipModel inlayInfo": 29
+  },
+
+  "message horseEquip": {
+    "optional equipModel armor": 1,
+    "optional equipModel rein": 2,
+    "optional equipModel saddle": 3,
+    "optional equipModel shoe": 4,
+    "optional equipModel gear": 5,
+    "optional equipModel necklace": 6,
+    "optional equipModel armet": 7,
+    "optional equipModel armour": 8,
+    "optional equipModel glove": 9,
+    "optional equipModel caliga": 10
+  },
+
+  "message horseModel": {
+    "repeated skillModel fightSkills": 1,
+    "required uInt32 id": 2,
+    "required string entityId": 3,
+    "required uInt32 level": 4,
+    "required uInt32 exp": 5,
+    "required uInt32 hpMax": 6,
+    "required uInt32 atk": 7,
+    "required uInt32 phyDef": 8,
+    "optional uInt32 status": 9,
+    "optional uInt32 hpQualification": 10,
+    "optional uInt32 atkQualification": 11,
+    "optional uInt32 defQualification": 12,
+    "optional horseEquip equipments": 13,
+    "optional uInt32 capacity": 14,
+    "optional uInt32 bone": 15,
+    "optional uInt32 wakan": 16,
+    "repeated uInt32 fosterList": 17,
+    "repeated uInt32 fosters": 18
+  },
+
+
+  "message equipmentsModel": {
+    "optional equipModel weapon": 1,
+    "optional equipModel armor": 2,
+    "optional equipModel amulet": 3,
+    "optional equipModel title": 4,
+    "optional equipModel ornament": 5,
+    "optional wingModel wing": 6,
+    "optional equipModel suit": 7,
+    "optional equipModel fashionWeapon": 8,
+    "optional equipModel weaponTwo": 9
+  },
+  "message itemModel": {
+    "required uInt32 id": 1,
+    "optional string itemType": 2,
+    "required uInt32 count": 3
+  },
+  "message itemsBagModel": {
+    "required uInt32 itemCount": 1,
+    "repeated itemModel items": 2
+  },
+  "message equipsBagModel": {
+    "required uInt32 itemCount": 1,
+    "repeated equipModel items": 2,
+    "required uInt32 freeCount": 3
+  },
+  "message fashionsBagModel": {
+    "required uInt32 itemCount": 1,
+    "repeated equipModel items": 2,
+    "required uInt32 freeCount": 3
+  },
+  "message horseListModel": {
+    "required uInt32 itemCount": 1,
+    "repeated horseModel horses": 2,
+    "required uInt32 freeCount": 3,
+    "repeated horseModel pets": 4
+  },
+  "message featherBagModel": {
+    "optional uInt32 itemCount": 1,
+    "repeated allEquipModel items": 2,
+    "optional uInt32 freeCount": 3
+  },
+
+  "message equipsModel": {
+    "repeated equipModel items": 1
+  },
+
+  "message playerModel": {
+    "required uInt32 charID": 1,
+    "required string kindName": 2,
+    "required uInt32 hpMax": 3,
+    "required uInt32 mpMax": 4,
+    "required uInt32 reHP": 5,
+    "required uInt32 reMP": 6,
+    "required uInt32 lucky": 7,
+    "required uInt32 level": 8,
+    "required uInt32 experience": 9,
+    "required uInt32 atk": 10,
+    "required double magRes": 11,
+    "required uInt32 phyDef": 12,
+    "required double toughness": 13,
+    "required double critical": 14,
+    "required uInt32 guardian": 15,
+    "required double hit": 16,
+    "required double dodge": 17,
+    "repeated uInt32 titles": 18,
+    "required uInt32 awakenPoint1": 19,
+    "required uInt32 awakenPoint2": 20,
+    "optional uInt32 showFashion": 21
+  },
+
+  "message dataModel": {
+    "optional string _id": 1,
+    "optional uInt32 userId": 2,
+    "optional uInt32 areaId": 3,
+    "optional uInt32 rank": 4,
+    "optional uInt32 skillPoint": 5,
+    "optional uInt32 pMode": 6,
+    "optional uInt32 spirit": 7,
+    "optional double logoutTime": 8,
+    "repeated copyHistoryModel copyHistory": 9,
+    "optional playerModel p1": 10,
+    "optional playerModel p2": 11
+  },
+
+  "message recordModel": {
+    "required uInt32 active": 1,
+    "optional dataModel data": 2
+  },
+
+  "message keyBoardModel": {
+    "optional uInt32 keyCode": 1,
+    "optional uInt32 ac": 2
+  },
+  "message pModel": {
+    "required uInt32 charID": 1,
+    "required string kindName": 2,
+    "required string type": 3,
+    "required uInt32 hpMax": 4,
+    "required uInt32 mpMax": 5,
+    "required uInt32 reHP": 6,
+    "required uInt32 reMP": 7,
+    "required uInt32 level": 8,
+    "required uInt32 experience": 9,
+    "required uInt32 atk": 10,
+    "required double magRes": 11,
+    "required uInt32 phyDef": 12,
+    "required uInt32 guardian": 13,
+    "required uInt32 lucky": 14,
+    "optional double toughness": 15,
+    "optional double critical": 16,
+    "optional uInt32 guardian": 17,
+    "optional double hit": 18,
+    "optional double dodge": 19,
+    "repeated uInt32 titles": 20,
+    "optional equipmentsModel equipments": 21,
+    "repeated skillModel fightSkills": 22,
+    "optional uInt32 awakenPoint1": 23,
+    "optional uInt32 awakenPoint2": 24,
+    "optional uInt32 showFashion": 25,
+    "optional double ex": 26,
+    "optional double ey": 27,
+    "repeated keyBoardModel keyBoard": 28,
+    "optional string recordId": 29,
+    "optional uInt32 professionType": 30,
+    "repeated keyBoardModel keyBoardTwo": 31
+  },
+
+  "message buffModel":{
+    "optional string id": 1,
+    "optional uInt32 buffId": 2,
+    "optional double endTime": 3,
+    "optional uInt32 number": 4
+  },
+
+  "message vipInfoModel":{
+    "optional uInt32 secretStallNum": 1,
+    "optional uInt32 magicEquipNum": 2,
+    "optional uInt32 blackMarketNum": 3
+  },
+
+  "message specialItemModel": {
+    "optional uInt32 goodsId": 1,
+    "optional uInt32 num": 2
+  },
+
+  "message treasuresInfoModel": {
+    "optional uInt32 num": 1,
+    "optional double nextTime": 2,
+    "optional uInt32 itemId": 3,
+    "repeated uInt32 openNum": 4
+  },
+
+  "message commonModel": {
+    "optional uInt32 itemId": 1,
+    "optional uInt32 num": 2,
+    "optional uInt32 id": 3
+  },
+
+  "message extraConditionsModel": {
+    "optional uInt32 hitNum": 1
+  },
+
+  "message curRecordModel": {
+    "required string _id": 1,
+    "required double userId": 2,
+    "optional uInt32 rank": 3,
+    "required uInt32 pMode": 4,
+    "required string type": 5,
+    "required uInt32 areaId": 6,
+    "required uInt32 skillPoint": 7,
+    "required uInt32 teamId": 8,
+    "optional uInt32 isCaptain": 9,
+    "required uInt32 spirit": 10,
+    "required double logoutTime": 11,
+    "optional itemsBagModel itemsBag": 12,
+    "optional equipsBagModel equipsBag": 13,
+    "optional fashionsBagModel fashionsBag": 14,
+    "optional horseListModel horseList": 15,
+    "optional pModel p1": 16,
+    "optional pModel p2": 17,
+    "repeated copyHistoryModel copyHistory": 18,
+    "repeated taskDataModel curTasks": 19,
+    "repeated taskDataModel oldTasks": 20,
+    "repeated buffModel buffs": 21,
+    "optional equipsModel titleList": 22,
+    "optional uInt32 dailyTasksNum": 23,
+    "repeated taskDataModel dailyTasks": 24,
+    "optional uInt32 arenaCoin": 25,
+    "optional uInt32 arenaChallengeNum": 26,
+    "optional uInt32 arenaChallengeFindNum": 27,
+    "optional vipInfoModel vipInfo": 28,
+    "optional horseListModel petList": 29,
+    "repeated specialItemModel specialItemBuyNum": 30,
+    "optional treasuresInfoModel treasureInfo": 31,
+    "optional double time": 32,
+    "optional wingListModel wingList": 33,
+    "optional uInt32 enterNum": 34,
+    "repeated uInt32 giftList": 35,
+    "optional uInt32 enterNumOne": 36,
+    "optional treasuresInfoModel sailingInfo": 37,
+    "optional uInt32 autumnNum": 38,
+    "optional featherBagModel featherBag": 39,
+    "optional uInt32 resetFeatherNum": 40,
+    "optional double collectPower": 41,
+    "repeated commonModel weekBuyGoodsNum": 42,
+    "repeated commonModel achievementList": 43,
+    "repeated extraConditionsModel extraConditions": 44,
+    "optional uInt32 achievementPoint": 45,
+    "optional uInt32 petArenaCoin": 46,
+    "optional uInt32 petArenaChallengeNum": 47,
+    "optional uInt32 petArenaChallengeFindNum": 48,
+    "optional uInt32 enterNumOneGift": 49
+  },
+
+  "message vipGiftListModel":{
+    "optional uInt32 vipLevel": 1,
+    "optional uInt32 rewardId": 2
+  },
+
+  "message gmCopyCountModel":{
+    "optional uInt32 id": 1,
+    "optional uInt32 num": 2
+  },
+
+  "message userModel": {
+    "required uInt32 _id": 1,
+    "required string name": 2,
+    "required uInt32 gem": 3,
+    "required uInt32 totalGem": 4,
+    "required uInt32 usedGem": 5,
+    "required uInt32 vipLevel": 6,
+    "required uInt32 vipExp": 7,
+    "required string from": 8,
+    "required uInt32 loginCount": 9,
+    "required double lastLoginTime": 10,
+    "required string createTime": 11,
+    "required uInt32 gmLevel": 12,
+    "repeated recordModel records": 13,
+    "optional string leagueId": 14,
+    "optional uInt32 leaguePost": 15,
+    "optional double time": 16,
+    "repeated vipGiftListModel vipGiftList": 17,
+    "optional uInt32 isCanGetFirstGift": 18,
+    "optional uInt32 rechargeCount": 19,
+    "optional string oldLeaguePost": 20,
+    "optional uInt32 isPassword": 21,
+    "repeated uInt32 userGiftList": 22,
+    "optional uInt32 rechargeOrder": 23,
+    "optional uInt32 additionalGem": 24,
+    "repeated gmCopyCountModel gmCopyCount": 25
+  },
+  "gate.gateHandler.queryEntry": {
+    "required uInt32 code": 1,
+    "optional uInt32 port": 2,
+    "optional string host": 3
+  },
+  "scene.animalHandler.rideHorse": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional string entityId": 3,
+    "optional uInt32 status": 4
+  },
+  "scene.animalHandler.downHorse": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional string entityId": 3,
+    "optional uInt32 status": 4
+  },
+  "scene.animalHandler.freeHorse": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional string entityId": 3
+  },
+  "scene.animalHandler.learnHorseSkill": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional string entityId": 3,
+    "optional uInt32 skillId": 4
+  },
+  "scene.animalHandler.useHorseProp": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 itemId": 3,
+    "optional horseModel horse": 4
+  },
+
+  "message addModel":{
+    "repeated equipModel newEquips": 1,
+    "repeated horseModel horseInfo": 2,
+    "optional uInt32 totalSpirit": 3,
+    "repeated double checkInfo1": 4,
+    "repeated double checkInfo2": 5,
+    "repeated double tmp1": 6,
+    "repeated double tmp2": 7,
+    "repeated buffModel buffs": 8,
+    "repeated horseModel petInfo": 9,
+    "repeated allEquipModel newFeatherInfo": 10
+  },
+
+  "scene.copyHandler.syncDropInfo": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional addModel add": 3
+  },
+
+  "scene.copyHandler.completeSinglePlayerCopy": {
+   "required uInt32 code": 1,
+    "optional string error": 2
+  },
+
+  "scene.equipHandler.equip": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional string entityId": 3,
+    "optional uInt32 pNum": 4
+  },
+  "scene.equipHandler.unEquip": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 pNum": 3,
+    "optional string part": 4,
+    "optional uInt32 itemId": 5
+  },
+  "scene.equipHandler.upgradeMagicEquip": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 pNum": 3,
+    "optional uInt32 totalSpirit": 4,
+    "optional equipModel magicEquip": 5
+  },
+  "scene.equipHandler.resetAmuletHandler": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 pNum": 3,
+    "optional equipModel magicEquip": 4
+  },
+  "scene.equipHandler.composite": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 isSuccess": 3,
+    "optional equipModel item": 4,
+    "optional uInt32 totalSpirit": 5
+  },
+  "scene.equipHandler.intensify": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 isSuccess": 3,
+    "optional equipModel equip": 4,
+    "optional uInt32 totalSpirit": 5,
+    "optional uInt32 pNum": 6 ,
+    "optional string part": 7
+  },
+  "connector.entryHandler.auth": {
+    "required uInt32 code": 1,
+    "optional userModel user": 2
+  },
+
+  "scene.playerHandler.enterScene": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional userModel user": 3,
+    "optional curRecordModel curRecord": 4
+  },
+
+  "scene.playerHandler.trumpet": {
+    "required uInt32 code": 1,
+    "optional string error": 2
+  },
+
+  "scene.playerHandler.useItem": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 itemId": 3,
+    "optional uInt32 pNum": 4,
+    "repeated itemModel items": 5,
+    "repeated equipModel equips": 6,
+    "optional uInt32 totalSpirit": 7,
+    "optional uInt32 exp": 8,
+    "optional string name": 9,
+    "repeated equipModel fashions": 10,
+    "optional horseModel horse": 11,
+    "optional uInt32 useNum": 12,
+    "optional horseModel pet": 13,
+    "optional uInt32 jjcMoney": 14,
+    "optional taskDataModel taskData": 15,
+    "repeated buffModel buffs": 16,
+    "repeated allEquipModel feathers": 17
+  },
+
+  "scene.playerHandler.learnSkill": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 pNum": 3,
+    "optional skillModel skill": 4,
+    "optional uInt32 totalSpirit": 5
+  },
+  "scene.playerHandler.upgradeSkill": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 skillId": 3,
+    "optional uInt32 pNum": 4,
+    "optional uInt32 totalSpirit": 5,
+    "repeated string itemIds": 6,
+    "repeated string nums": 7
+  },
+  "scene.playerHandler.sellItem": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 itemId": 3,
+    "optional uInt32 totalSpirit": 4,
+    "optional uInt32 bagType": 5,
+    "optional string entityId": 6
+  },
+
+
+  "scene.playerHandler.sellItemByQuality": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "repeated uInt32 quality": 3,
+    "optional uInt32 totalSpirit": 4,
+    "optional uInt32 bagType": 5
+  },
+
+  "scene.taskHandler.startTask": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "repeated taskDataModel taskData": 3
+  },
+
+  "scene.taskHandler.handoverTask": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 taskId": 3,
+    "repeated itemModel items": 4,
+    "repeated equipModel equips": 5,
+    "optional uInt32 addExp": 6,
+    "optional uInt32 addSpirit": 7
+  },
+
+  "scene.animalHandler.catchHorse": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 itemId": 3,
+    "optional horseModel horse": 4
+  },
+
+  "scene.playerHandler.rewardGiftByCdKey": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 propId": 3
+  },
+
+  "scene.playerHandler.rewardGiftByFree": {
+    "required uInt32 code": 1,
+    "optional string error": 2,
+    "optional uInt32 propId": 3,
+    "repeated buffModel buffs": 4
+  },
+
+  "message enterLeagueRoomModel": {
+    "optional double userId": 1,
+    "optional string name": 2,
+    "optional pModel p1Info": 3,
+    "optional pModel p2Info": 4
+  },
+
+  "message decorationModel": {
+    "optional uInt32 itemId": 1,
+    "optional uInt32 type": 2
+  },
+
+  "scene.leagueHandler.enterLeagueRoom": {
+    "optional uInt32 code": 1,
+    "repeated enterLeagueRoomModel userList": 2,
+    "repeated decorationModel curDecoration": 3
+  },
+
+  "message statusModel": {
+    "optional double countdownTime": 1,
+    "optional double bossOpenTime": 2
+  },
+
+  "message bossModel": {
+    "optional double id": 1,
+    "optional double hpMax": 2
+  },
+
+  "scene.leagueBossHandler.enterLeagueBossRoom": {
+    "optional uInt32 code": 1,
+    "repeated enterLeagueRoomModel userList": 2,
+    "optional statusModel bossStatus": 3,
+    "optional bossModel leagueBoss": 4,
+    "optional string error": 5
+  },
+
+  "onRoleEnterLeagueRoom": {
+    "optional double userId": 1,
+    "optional string name": 2,
+    "optional pModel p1Info": 3,
+    "optional pModel p2Info": 4
+  },
+
+  "message battleReportModel":{
+    "optional uInt32 isSuccess":1,
+    "optional uInt32 pkRid": 2,
+    "optional string pkRecordId": 3,
+    "optional string pkName": 4,
+    "optional uInt32 winNum": 5,
+    "optional uInt32 battleType": 6
+  },
+
+  "message rivalInfoModel":{
+    "optional uInt32 uid": 1,
+    "optional string name": 2,
+    "optional string recordId": 3,
+    "optional uInt32 chardId": 4,
+    "optional double atkPoint": 5,
+    "optional uInt32 exploitPoint": 6,
+    "repeated battleReportModel battleReport": 7,
+    "optional uInt32 rid": 8,
+    "optioanl uInt32 winNm": 9,
+    "optional uInt32 heightWinNum": 10,
+    "optional uInt32 rank": 11,
+    "optioanl uInt32 isApply": 12,
+    "optioanl uInt32 currentArenaNum": 13
+  },
+
+  "online.onlineHandler.getRivalInfo": {
+    "optional uInt32 code": 1,
+    "repeated rivalInfoModel rivalInfo": 2
+  },
+
+  "rank.rankHandler.getRivalInfo": {
+    "optional uInt32 code": 1,
+    "repeated rivalInfoModel rivalInfo": 2
+  },
+
+  "scene.playerSecondHandler.getWareHouseInfo":{
+    "optional uInt32 code": 1,
+    "optional itemsBagModel itemWareHouse": 2
+  }
+}

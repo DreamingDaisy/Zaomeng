@@ -1,0 +1,6837 @@
+{
+  "version": "0.21-preview1",
+  "scope": "34 batch recipes,63 daily action/reset bindings,2 quest selectors",
+  "sourceHashes": {
+    "text.bin": "dc67ef0f6d56bc4b7a70b12dd0748f1d9d0c4afad9eaf266c58bd1ca9efa50ac",
+    "rdata.bin": "801d65edf859e2945db14d4cce91276fcb14bf6d462f49bcc5e0065b980b3a9d"
+  },
+  "dispatcher": "0x4da252..0x4e15c3",
+  "rows": [
+    {
+      "id": "RCP-001",
+      "name": "福禄寿",
+      "order": 1,
+      "guard": "0x4da378",
+      "skip": "0x4da447",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062102,
+          "originalKey": ".自动福禄寿.是否开启",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-001",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2003
+              ],
+              "entranceId": 0,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4da397",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2020
+              ],
+              "entranceId": 0,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4da3ca",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2046
+              ],
+              "entranceId": 0,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4da3fd",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        }
+      ],
+      "finding": "按原顺序完成福、禄、寿三个目标；与单项可选提升难度的入口分别保留。"
+    },
+    {
+      "id": "RCP-011",
+      "name": "自动学艺",
+      "order": 2,
+      "guard": "0x4da455",
+      "skip": "0x4da4cf",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062103,
+          "originalKey": ".自动学艺.是否开启",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "learn",
+      "selectorCases": [],
+      "finding": "读取师徒关系、拜师时间和VIP档位，使用原版灵魂学艺分支，不自动改为点券。"
+    },
+    {
+      "id": "RCP-013",
+      "name": "群组签到",
+      "order": 3,
+      "guard": "0x4da4dd",
+      "skip": "0x4da531",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062104,
+          "originalKey": ".登录签到.是否开启",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "forum",
+      "selectorCases": [],
+      "finding": "独立官方论坛会话中的固定签到请求；首次手动登录及点击，游戏令牌不能代替论坛凭证。未知回包不记成功、不重发。"
+    },
+    {
+      "id": "RCP-002",
+      "name": "竞技场",
+      "order": 4,
+      "guard": "0x4da53f",
+      "skip": "0x4da57a",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370182282,
+          "originalKey": ".自动竞技场.是否开启",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "arena",
+      "selectorCases": [],
+      "finding": "实时读取排名、单/双人对手和免费次数，保留开始、退出、副本通知、结束顺序；点券追加单独授权并核对余额。"
+    },
+    {
+      "id": "RCP-003",
+      "name": "斗宠大会",
+      "order": 5,
+      "guard": "0x4da588",
+      "skip": "0x4da5c3",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370182288,
+          "originalKey": ".自动斗宠.是否开启",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "pet-arena",
+      "selectorCases": [],
+      "finding": "读取真实宠物列表并绑定三只实体编号；也保留原版斗宠1/2/3命名队伍。核对所有权、对手、免费次数和结算。"
+    },
+    {
+      "id": "RCP-004",
+      "name": "联盟贡献",
+      "order": 6,
+      "guard": "0x4da5d1",
+      "skip": "0x4da7a6",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062105,
+          "originalKey": ".联盟贡献.是否开启",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "league-donate",
+      "selectorCases": [],
+      "finding": "原版灵魂贡献，每次1,000灵魂；需启用灵魂消耗并设置累计上限。"
+    },
+    {
+      "id": "RCP-005",
+      "name": "神秘商店",
+      "order": 7,
+      "guard": "0x4da7b4",
+      "skip": "0x4daa6b",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062106,
+          "originalKey": ".神秘商店.是否开启",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "secret-shop",
+      "selectorCases": [],
+      "finding": "每轮读取当前摊位1及商品报价，分别核对灵魂/点券，不购买额外进店次数。原默认三次。"
+    },
+    {
+      "id": "RCP-007",
+      "name": "生存冒险",
+      "order": 8,
+      "guard": "0x4daa79",
+      "skip": "0x4daaaf",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062108,
+          "originalKey": ".生存冒险.是否开启",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "survival",
+      "selectorCases": [],
+      "finding": "读取现有答题进度，按配置本地推演或使用十题手动答案；每题采用服务器实际属性和分数。跨日/重开受点券预算限制。"
+    },
+    {
+      "id": "RCP-008",
+      "name": "4399冒险",
+      "order": 9,
+      "guard": "0x4daabd",
+      "skip": "0x4dac92",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062109,
+          "originalKey": ".4399冒险.是否开启",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "grid-dice",
+      "selectorCases": [],
+      "finding": "只领取可领骰子；与三个年份投骰按钮分别保留，投骰需要道具消耗权限。"
+    },
+    {
+      "id": "RCP-009",
+      "name": "造梦寻宝",
+      "order": 10,
+      "guard": "0x4daca0",
+      "skip": "0x4db3ef",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062110,
+          "originalKey": ".造梦寻宝.是否开启",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "maze",
+      "selectorCases": [],
+      "finding": "三份迷宫礼包；第二、三份前取消冷却各消耗10,000灵魂，须单独开启取消冷却及灵魂预算。"
+    },
+    {
+      "id": "RCP-010",
+      "name": "航海寻宝",
+      "order": 11,
+      "guard": "0x4db3fd",
+      "skip": "0x4db9d9",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062111,
+          "originalKey": ".航海寻宝.是否开启",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "sailing",
+      "selectorCases": [],
+      "finding": "完整航海场景、航程更新、状态查询及领取奖励。按原默认三次及每日上限处理。"
+    },
+    {
+      "id": "RCP-012",
+      "name": "每日点赞",
+      "order": 12,
+      "guard": "0x4db9e7",
+      "skip": "0x4dbe92",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062112,
+          "originalKey": ".每日点赞.是否开启",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "likes",
+      "selectorCases": [],
+      "finding": "读取官方当前榜首作为实际点赞对象，不保留原版隐藏的作者UID目标。原默认三次。"
+    },
+    {
+      "id": "RCP-014",
+      "name": "主题挑战",
+      "order": 13,
+      "guard": "0x4dbea0",
+      "skip": "0x4dbed6",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062257,
+          "originalKey": ".主题挑战.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062258,
+          "originalKey": ".主题挑战.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "第一个",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "第二个",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "第三个",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "第四个",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 3,
+          "originalControlId": 370062259,
+          "originalKey": ".主题挑战.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "theme",
+      "selectorCases": [],
+      "finding": "先查本期主题，再按原下拉位置选择；不绑定过期主题地图。"
+    },
+    {
+      "id": "RCP-015",
+      "name": "地藏冥殿",
+      "order": 14,
+      "guard": "0x4dbee4",
+      "skip": "0x4dc36b",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062261,
+          "originalKey": ".地藏冥殿.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062262,
+          "originalKey": ".地藏冥殿.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "宝珠地藏",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "宝印地藏",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "日光地藏",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "檀陀地藏",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "持地地藏",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 3,
+          "originalControlId": 370062263,
+          "originalKey": ".地藏冥殿.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-015",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6021
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dbfcd",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-015",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6022
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dc0ab",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-015",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6023
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dc189",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-015",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6024
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dc267",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-015",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6025
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dc345",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        }
+      ],
+      "finding": "五个地藏选项保留原地图和次数绑定，复用完整场景和掉落解析。"
+    },
+    {
+      "id": "RCP-016",
+      "name": "螺旋地域",
+      "order": 15,
+      "guard": "0x4dc379",
+      "skip": "0x4dca03",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062265,
+          "originalKey": ".螺旋地域.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062266,
+          "originalKey": ".螺旋地域.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "蟾之地狱",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "蛛之地狱",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "蝎之地狱",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "蚣之地狱",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "蛇之地狱",
+              "isSeparator": false
+            },
+            {
+              "index": 5,
+              "text": "转轮地域+转轮王",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 1,
+          "originalControlId": 370062267,
+          "originalKey": ".螺旋地域.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-016",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2007,
+                2008
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dc48f",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-016",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2007,
+                2009
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dc59f",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-016",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2007,
+                2010
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dc6af",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-016",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2007,
+                2011
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dc7bf",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-016",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2007,
+                2012
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dc8cf",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-016",
+          "target": 5,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2007,
+                2023,
+                2027
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dc9d8",
+              "sourceHelper": "0x4e7298"
+            }
+          ]
+        }
+      ],
+      "finding": "保留公共前置、目标关和转轮王专用后续；分别核对共用次数及自身次数。"
+    },
+    {
+      "id": "RCP-020",
+      "name": "罗汉堂",
+      "order": 16,
+      "guard": "0x4dca11",
+      "skip": "0x4dca47",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062299,
+          "originalKey": ".罗汉堂.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062300,
+          "originalKey": ".罗汉堂.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "坐鹿罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "欢喜罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "举钵罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "托塔罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "静坐罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 5,
+              "text": "过江罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 6,
+              "text": "布袋罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 7,
+              "text": "骑象罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 8,
+              "text": "芭蕉罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 9,
+              "text": "看门罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 10,
+              "text": "降龙罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 11,
+              "text": "伏虎罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 12,
+              "text": "探手罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 13,
+              "text": "长眉罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 14,
+              "text": "沉思罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 15,
+              "text": "笑狮罗汉",
+              "isSeparator": false
+            },
+            {
+              "index": 16,
+              "text": "挖耳罗汉",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "mode",
+          "label": "阶级",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062301,
+          "originalKey": ".罗汉堂.层类型",
+          "options": [
+            {
+              "index": 0,
+              "text": "一阶",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "二阶",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "三阶",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 3,
+          "originalControlId": 370062302,
+          "originalKey": ".罗汉堂.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-020",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6002
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e7c15",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 0,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6102
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e7d20",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 0,
+          "mode": 2,
+          "battles": []
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6003
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e7ea5",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 1,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6103
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e7fb0",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 1,
+          "mode": 2,
+          "battles": []
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6004
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e8135",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 2,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6104
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e81c6",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 2,
+          "mode": 2,
+          "battles": [
+            {
+              "phases": [
+                6104
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e81c6",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6005
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e834b",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 3,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6105
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e8456",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 3,
+          "mode": 2,
+          "battles": []
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6006
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e85db",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 4,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6106
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e86e6",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 4,
+          "mode": 2,
+          "battles": []
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 5,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6007
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e886b",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 5,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6107
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e8976",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 5,
+          "mode": 2,
+          "battles": []
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 6,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6008
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e8afb",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 6,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6108
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e8c06",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 6,
+          "mode": 2,
+          "battles": []
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 7,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6009
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e8d11",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 7,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6009
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e8d11",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 7,
+          "mode": 2,
+          "battles": [
+            {
+              "phases": [
+                6009
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e8d11",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 8,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6010
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e8e1c",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 8,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6010
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e8e1c",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 8,
+          "mode": 2,
+          "battles": [
+            {
+              "phases": [
+                6010
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e8e1c",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 9,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6011
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e9032",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 9,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6111
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e8fc2",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 9,
+          "mode": 2,
+          "battles": [
+            {
+              "phases": [
+                6011
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e9032",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 10,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6012
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e913d",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 10,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6012
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e913d",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 10,
+          "mode": 2,
+          "battles": [
+            {
+              "phases": [
+                6012
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e913d",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 11,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6013
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e92c2",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 11,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6113
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e93cd",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 11,
+          "mode": 2,
+          "battles": [
+            {
+              "phases": [
+                6213
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e94d8",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 12,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6014
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e95e3",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 12,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6014
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e95e3",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 12,
+          "mode": 2,
+          "battles": [
+            {
+              "phases": [
+                6014
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e95e3",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 13,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6015
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e96ee",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 13,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6015
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e96ee",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 13,
+          "mode": 2,
+          "battles": [
+            {
+              "phases": [
+                6015
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e96ee",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 14,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6016
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e97f9",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 14,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6016
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e97f9",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 14,
+          "mode": 2,
+          "battles": [
+            {
+              "phases": [
+                6016
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e97f9",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 15,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6017
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e9904",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 15,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6017
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e9904",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 15,
+          "mode": 2,
+          "battles": [
+            {
+              "phases": [
+                6017
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e9904",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 16,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6018
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e9a0f",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 16,
+          "mode": 1,
+          "battles": [
+            {
+              "phases": [
+                6018
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e9a0f",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-020",
+          "target": 16,
+          "mode": 2,
+          "battles": [
+            {
+              "phases": [
+                6018
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e9a0f",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        }
+      ],
+      "finding": "17罗汉×3阶逐个取原分支；不可用组合明确阻止，旧目标的二/三阶回退按原代码预览。"
+    },
+    {
+      "id": "RCP-021",
+      "name": "悲鸣冰川",
+      "order": 17,
+      "guard": "0x4dca55",
+      "skip": "0x4dca8b",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062269,
+          "originalKey": ".悲鸣冰川.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062270,
+          "originalKey": ".悲鸣冰川.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "冰封层",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "水岩层",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "熔岩层",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "全部副本",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 3,
+          "originalControlId": 370062271,
+          "originalKey": ".悲鸣冰川.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-021",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2001,
+                2004,
+                2005,
+                2006
+              ],
+              "entranceId": 369432056,
+              "countFromField": false,
+              "count": 2005,
+              "sourceAddress": "0x4e9b37",
+              "sourceHelper": "0x4e9df3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-021",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2026,
+                2028,
+                2031,
+                2032
+              ],
+              "entranceId": 369432057,
+              "countFromField": false,
+              "count": 2031,
+              "sourceAddress": "0x4e9bf3",
+              "sourceHelper": "0x4e9df3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-021",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2044,
+                2045,
+                2047,
+                2048
+              ],
+              "entranceId": 369432058,
+              "countFromField": false,
+              "count": 2047,
+              "sourceAddress": "0x4e9caf",
+              "sourceHelper": "0x4e9df3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-021",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2001,
+                2004,
+                2005,
+                2006
+              ],
+              "entranceId": 369432056,
+              "countFromField": false,
+              "count": 2005,
+              "sourceAddress": "0x4e9d6b",
+              "sourceHelper": "0x4e9df3"
+            },
+            {
+              "phases": [
+                2026,
+                2028,
+                2031,
+                2032
+              ],
+              "entranceId": 369432057,
+              "countFromField": false,
+              "count": 2031,
+              "sourceAddress": "0x4e9da8",
+              "sourceHelper": "0x4e9df3"
+            },
+            {
+              "phases": [
+                2044,
+                2045,
+                2047,
+                2048
+              ],
+              "entranceId": 369432058,
+              "countFromField": false,
+              "count": 2047,
+              "sourceAddress": "0x4e9de5",
+              "sourceHelper": "0x4e9df3"
+            }
+          ]
+        }
+      ],
+      "finding": "冰封/水岩/熔岩及全部选项，完整保留各目标的阶段链与顺序。"
+    },
+    {
+      "id": "RCP-022",
+      "name": "枯焰流沙",
+      "order": 18,
+      "guard": "0x4dca99",
+      "skip": "0x4dcacf",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062273,
+          "originalKey": ".枯焰流沙.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062274,
+          "originalKey": ".枯焰流沙.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "沙底层",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "沙暴层",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "寒沙层",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "流沙层",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "沙底层+寒沙层",
+              "isSeparator": false
+            },
+            {
+              "index": 5,
+              "text": "沙底层+流沙层",
+              "isSeparator": false
+            },
+            {
+              "index": 6,
+              "text": "沙暴层+寒沙层",
+              "isSeparator": false
+            },
+            {
+              "index": 7,
+              "text": "沙暴层+流沙层",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 3,
+          "originalControlId": 370062275,
+          "originalKey": ".枯焰流沙.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-022",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2094,
+                2095
+              ],
+              "entranceId": 369432059,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4eaac5",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-022",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2096,
+                2097
+              ],
+              "entranceId": 369432060,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4eab83",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-022",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2098,
+                2099
+              ],
+              "entranceId": 369432061,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4eac41",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-022",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2100,
+                2101
+              ],
+              "entranceId": 369432062,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4eacff",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-022",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2094,
+                2095
+              ],
+              "entranceId": 369432059,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eadbf",
+              "sourceHelper": "0x4e6638"
+            },
+            {
+              "phases": [
+                2098,
+                2099
+              ],
+              "entranceId": 369432061,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eae00",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-022",
+          "target": 5,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2094,
+                2095
+              ],
+              "entranceId": 369432059,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eaec0",
+              "sourceHelper": "0x4e6638"
+            },
+            {
+              "phases": [
+                2100,
+                2101
+              ],
+              "entranceId": 369432062,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eaf01",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-022",
+          "target": 6,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2096,
+                2097
+              ],
+              "entranceId": 369432060,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eafc1",
+              "sourceHelper": "0x4e6638"
+            },
+            {
+              "phases": [
+                2098,
+                2099
+              ],
+              "entranceId": 369432061,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eb002",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-022",
+          "target": 7,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2096,
+                2097
+              ],
+              "entranceId": 369432060,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eb0c2",
+              "sourceHelper": "0x4e6638"
+            },
+            {
+              "phases": [
+                2100,
+                2101
+              ],
+              "entranceId": 369432062,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eb103",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        }
+      ],
+      "finding": "原四层和四种组合，组合逐目标执行，不虚构新地图或单独次数池。"
+    },
+    {
+      "id": "RCP-023",
+      "name": "迷雾沮泽",
+      "order": 19,
+      "guard": "0x4dcadd",
+      "skip": "0x4dcb13",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062277,
+          "originalKey": ".迷雾沮泽.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062278,
+          "originalKey": ".迷雾沮泽.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "藤蔓层",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "毒雾层",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "沼泽层",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "鬼火层",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "藤蔓层+沼泽层",
+              "isSeparator": false
+            },
+            {
+              "index": 5,
+              "text": "藤蔓层+鬼火层",
+              "isSeparator": false
+            },
+            {
+              "index": 6,
+              "text": "毒雾层+沼泽层",
+              "isSeparator": false
+            },
+            {
+              "index": 7,
+              "text": "毒雾层+鬼火层",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 3,
+          "originalControlId": 370062279,
+          "originalKey": ".迷雾沮泽.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-023",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2102,
+                2103
+              ],
+              "entranceId": 369432063,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4eb22d",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-023",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2104,
+                2105
+              ],
+              "entranceId": 369432064,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4eb2eb",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-023",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2106,
+                2107
+              ],
+              "entranceId": 369432065,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4eb3a9",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-023",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2108,
+                2109
+              ],
+              "entranceId": 369432066,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4eb467",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-023",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2102,
+                2103
+              ],
+              "entranceId": 369432063,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eb527",
+              "sourceHelper": "0x4e6638"
+            },
+            {
+              "phases": [
+                2106,
+                2107
+              ],
+              "entranceId": 369432065,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eb568",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-023",
+          "target": 5,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2102,
+                2103
+              ],
+              "entranceId": 369432063,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eb628",
+              "sourceHelper": "0x4e6638"
+            },
+            {
+              "phases": [
+                2108,
+                2109
+              ],
+              "entranceId": 369432066,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eb669",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-023",
+          "target": 6,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2104,
+                2105
+              ],
+              "entranceId": 369432064,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eb729",
+              "sourceHelper": "0x4e6638"
+            },
+            {
+              "phases": [
+                2106,
+                2107
+              ],
+              "entranceId": 369432065,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eb76a",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-023",
+          "target": 7,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2104,
+                2105
+              ],
+              "entranceId": 369432064,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eb82a",
+              "sourceHelper": "0x4e6638"
+            },
+            {
+              "phases": [
+                2108,
+                2109
+              ],
+              "entranceId": 369432066,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eb86b",
+              "sourceHelper": "0x4e6638"
+            }
+          ]
+        }
+      ],
+      "finding": "原层级和组合包含的双场景均结算，不把首场景当作全部完成。"
+    },
+    {
+      "id": "RCP-024",
+      "name": "丰花原野",
+      "order": 20,
+      "guard": "0x4dcb21",
+      "skip": "0x4dcb57",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062281,
+          "originalKey": ".丰花原野.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062282,
+          "originalKey": ".丰花原野.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "丰草层",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "繁花层",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "河谷层",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "云顶层",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "丰草层+河谷层",
+              "isSeparator": false
+            },
+            {
+              "index": 5,
+              "text": "丰草层+云顶层",
+              "isSeparator": false
+            },
+            {
+              "index": 6,
+              "text": "繁花层+河谷层",
+              "isSeparator": false
+            },
+            {
+              "index": 7,
+              "text": "繁花层+云顶层",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 3,
+          "originalControlId": 370062283,
+          "originalKey": ".丰花原野.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-024",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2128
+              ],
+              "entranceId": 369882464,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4eb984",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-024",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2129
+              ],
+              "entranceId": 370182249,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4eba31",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-024",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2130
+              ],
+              "entranceId": 370421539,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ebade",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-024",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2131
+              ],
+              "entranceId": 370421540,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ebb8b",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-024",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2128
+              ],
+              "entranceId": 369882464,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ebc3a",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2130
+              ],
+              "entranceId": 370421539,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ebc6a",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-024",
+          "target": 5,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2128
+              ],
+              "entranceId": 369882464,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ebd19",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2131
+              ],
+              "entranceId": 370421540,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ebd49",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-024",
+          "target": 6,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2129
+              ],
+              "entranceId": 370182249,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ebdf8",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2130
+              ],
+              "entranceId": 370421539,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ebe28",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-024",
+          "target": 7,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2129
+              ],
+              "entranceId": 370182249,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ebed7",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2131
+              ],
+              "entranceId": 370421540,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ebf07",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        }
+      ],
+      "finding": "原层级/组合与完整场景链，选择索引不随展示名称改变。"
+    },
+    {
+      "id": "RCP-026",
+      "name": "万灵馆",
+      "order": 21,
+      "guard": "0x4dcb65",
+      "skip": "0x4dcb9b",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062285,
+          "originalKey": ".万灵馆.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062286,
+          "originalKey": ".万灵馆.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "静行",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "静武",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "静磐",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "静幻",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "静行+静磐",
+              "isSeparator": false
+            },
+            {
+              "index": 5,
+              "text": "静武+静幻",
+              "isSeparator": false
+            },
+            {
+              "index": 6,
+              "text": "静行+静武",
+              "isSeparator": false
+            },
+            {
+              "index": 7,
+              "text": "静磐+静幻",
+              "isSeparator": false
+            },
+            {
+              "index": 8,
+              "text": "全部副本",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 3,
+          "originalControlId": 370062287,
+          "originalKey": ".万灵馆.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-026",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                7001,
+                7002
+              ],
+              "entranceId": 369432386,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ec01b",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-026",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                7001,
+                7003
+              ],
+              "entranceId": 369432387,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ec0c8",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-026",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                7001,
+                7004
+              ],
+              "entranceId": 369432388,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ec175",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-026",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                7001,
+                7005
+              ],
+              "entranceId": 369432389,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ec222",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-026",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                7001,
+                7002
+              ],
+              "entranceId": 369432386,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ec2d1",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                7001,
+                7004
+              ],
+              "entranceId": 369432388,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ec301",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-026",
+          "target": 5,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                7001,
+                7003
+              ],
+              "entranceId": 369432387,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ec3b0",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                7001,
+                7005
+              ],
+              "entranceId": 369432389,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ec3e0",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-026",
+          "target": 6,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                7001,
+                7002
+              ],
+              "entranceId": 369432386,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ec48f",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                7001,
+                7003
+              ],
+              "entranceId": 369432387,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ec4bf",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-026",
+          "target": 7,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                7001,
+                7004
+              ],
+              "entranceId": 369432388,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ec56e",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                7001,
+                7005
+              ],
+              "entranceId": 369432389,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ec59e",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-026",
+          "target": 8,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                7001,
+                7002
+              ],
+              "entranceId": 369432386,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ec64d",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                7001,
+                7003
+              ],
+              "entranceId": 369432387,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ec67d",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                7001,
+                7004
+              ],
+              "entranceId": 369432388,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ec6ad",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                7001,
+                7005
+              ],
+              "entranceId": 369432389,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ec6dd",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        }
+      ],
+      "finding": "四训练、组合及全部共九项，保留训练结算后的领奖。"
+    },
+    {
+      "id": "RCP-027",
+      "name": "空桑谷",
+      "order": 22,
+      "guard": "0x4dcba9",
+      "skip": "0x4dcbdf",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062289,
+          "originalKey": ".空桑谷.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062290,
+          "originalKey": ".空桑谷.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "桃花林",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "雷云台",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "盘根窟",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "流萤森",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "桃花林+盘根窟",
+              "isSeparator": false
+            },
+            {
+              "index": 5,
+              "text": "雷云台+流萤森",
+              "isSeparator": false
+            },
+            {
+              "index": 6,
+              "text": "桃花林+流萤森",
+              "isSeparator": false
+            },
+            {
+              "index": 7,
+              "text": "雷云台+盘根窟",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 3,
+          "originalControlId": 370062291,
+          "originalKey": ".空桑谷.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-027",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2112
+              ],
+              "entranceId": 369432395,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ec7f6",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-027",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2113
+              ],
+              "entranceId": 369432396,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ec8a3",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-027",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2114
+              ],
+              "entranceId": 369432397,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ec950",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-027",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2115
+              ],
+              "entranceId": 369432398,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ec9fd",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-027",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2112
+              ],
+              "entranceId": 369432395,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ecaac",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2114
+              ],
+              "entranceId": 369432397,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ecadc",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-027",
+          "target": 5,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2113
+              ],
+              "entranceId": 369432396,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ecb8b",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2115
+              ],
+              "entranceId": 369432398,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ecbbb",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-027",
+          "target": 6,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2112
+              ],
+              "entranceId": 369432395,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ecc6a",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2115
+              ],
+              "entranceId": 369432398,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ecc9a",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-027",
+          "target": 7,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2113
+              ],
+              "entranceId": 369432396,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ecd49",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2114
+              ],
+              "entranceId": 369432397,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ecd79",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        }
+      ],
+      "finding": "八个层级/组合按原前置、主场景及后续顺序执行。"
+    },
+    {
+      "id": "RCP-028",
+      "name": "月华镜",
+      "order": 23,
+      "guard": "0x4dcbed",
+      "skip": "0x4dcc23",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062293,
+          "originalKey": ".月华镜.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062294,
+          "originalKey": ".月华镜.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "幽野林",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "炼狱海",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "风雪原",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "碧水潭",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "幽野林+风雪原",
+              "isSeparator": false
+            },
+            {
+              "index": 5,
+              "text": "炼狱海+碧水谭",
+              "isSeparator": false
+            },
+            {
+              "index": 6,
+              "text": "幽野林+碧水谭",
+              "isSeparator": false
+            },
+            {
+              "index": 7,
+              "text": "炼狱海+风雪原",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 3,
+          "originalControlId": 370062295,
+          "originalKey": ".月华镜.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-028",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2123
+              ],
+              "entranceId": 369432400,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ece92",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-028",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2122
+              ],
+              "entranceId": 369432401,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ecf3f",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-028",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2124
+              ],
+              "entranceId": 369434256,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ecfec",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-028",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2125
+              ],
+              "entranceId": 369644793,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ed099",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-028",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2123
+              ],
+              "entranceId": 369432400,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed148",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2124
+              ],
+              "entranceId": 369434256,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed178",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-028",
+          "target": 5,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2122
+              ],
+              "entranceId": 369432401,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed227",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2125
+              ],
+              "entranceId": 369644793,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed257",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-028",
+          "target": 6,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2123
+              ],
+              "entranceId": 369432400,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed306",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2125
+              ],
+              "entranceId": 369644793,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed336",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-028",
+          "target": 7,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2122
+              ],
+              "entranceId": 369432401,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed3e5",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2124
+              ],
+              "entranceId": 369434256,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed415",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        }
+      ],
+      "finding": "八个层级/组合保持原索引、场景与次数绑定。"
+    },
+    {
+      "id": "RCP-029",
+      "name": "云隐渊",
+      "order": 24,
+      "guard": "0x4dcc31",
+      "skip": "0x4dcc67",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 371180210,
+          "originalKey": ".云隐渊.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 371180211,
+          "originalKey": ".云隐渊.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "云武台",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "熔心廊",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "咒石岭",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "罡风崖",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "熔心廊+罡风崖",
+              "isSeparator": false
+            },
+            {
+              "index": 5,
+              "text": "熔心廊+咒石岭",
+              "isSeparator": false
+            },
+            {
+              "index": 6,
+              "text": "云武台+咒石岭",
+              "isSeparator": false
+            },
+            {
+              "index": 7,
+              "text": "罡风崖+云武台",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 2,
+          "originalControlId": 371180212,
+          "originalKey": ".云隐渊.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-029",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2142
+              ],
+              "entranceId": 371180171,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ed52e",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-029",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2143
+              ],
+              "entranceId": 371210236,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ed5db",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-029",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2144
+              ],
+              "entranceId": 371257959,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ed688",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-029",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2145
+              ],
+              "entranceId": 371300326,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ed735",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-029",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2143
+              ],
+              "entranceId": 371210236,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed7e4",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2145
+              ],
+              "entranceId": 371300326,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed814",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-029",
+          "target": 5,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2143
+              ],
+              "entranceId": 371210236,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed8c3",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2144
+              ],
+              "entranceId": 371257959,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed8f3",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-029",
+          "target": 6,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2142
+              ],
+              "entranceId": 371180171,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed9a2",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2144
+              ],
+              "entranceId": 371257959,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4ed9d2",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-029",
+          "target": 7,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2142
+              ],
+              "entranceId": 371180171,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4eda81",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2145
+              ],
+              "entranceId": 371300326,
+              "countFromField": false,
+              "count": 1,
+              "sourceAddress": "0x4edab1",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        }
+      ],
+      "finding": "八个层级/组合和原默认两次，核对公共资源池。"
+    },
+    {
+      "id": "RCP-019",
+      "name": "守卫须弥山",
+      "order": 25,
+      "guard": "0x4dcc75",
+      "skip": "0x4dccab",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370182090,
+          "originalKey": ".守卫须弥山.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370182091,
+          "originalKey": ".守卫须弥山.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "城南",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "城东",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "城北",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "城西",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "全部",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 1,
+          "originalControlId": 370182092,
+          "originalKey": ".守卫须弥山.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-019",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2034
+              ],
+              "entranceId": 369413928,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4edc00",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-019",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2054
+              ],
+              "entranceId": 369413929,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4edcde",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-019",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2067,
+                2080
+              ],
+              "entranceId": 369413930,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4eddbc",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-019",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2126
+              ],
+              "entranceId": 369413931,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ede9a",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-019",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2034
+              ],
+              "entranceId": 369413928,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4edc00",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2054
+              ],
+              "entranceId": 369413929,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4edcde",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2067,
+                2080
+              ],
+              "entranceId": 369413930,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4eddbc",
+              "sourceHelper": "0x4e15c3"
+            },
+            {
+              "phases": [
+                2126
+              ],
+              "entranceId": 369413931,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ede9a",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        }
+      ],
+      "finding": "四城门及全部选项均按原分支。白/绿/蓝品质羽毛分解独立开关，默认关闭。"
+    },
+    {
+      "id": "RCP-017",
+      "name": "普通悬赏",
+      "order": 26,
+      "guard": "0x4dccb9",
+      "skip": "0x4dccef",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062304,
+          "originalKey": ".普通悬赏.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062306,
+          "originalKey": ".普通悬赏.类型",
+          "options": [
+            {
+              "index": 0,
+              "text": "全部类型",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "挑战化蛇",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "捉拿大盗",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "挑战化蛇+捉拿大盗",
+              "isSeparator": false
+            }
+          ]
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "wanted",
+      "selectorCases": [],
+      "finding": "实时悬赏列表按原类型筛选，接取、完成及交付；wantedDayNum是已用次数，VIP第六次已保留。不购买次数或付费刷新。"
+    },
+    {
+      "id": "RCP-018",
+      "name": "神域悬赏",
+      "order": 27,
+      "guard": "0x4dccfd",
+      "skip": "0x4dcd33",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062307,
+          "originalKey": ".神域悬赏.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 370062309,
+          "originalKey": ".神域悬赏.类型",
+          "options": [
+            {
+              "index": 0,
+              "text": "全部类型",
+              "isSeparator": false
+            }
+          ]
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "wanted-shenyu",
+      "selectorCases": [],
+      "finding": "神域freeCnt按已用次数扣除，VIP7起保留第六次；不混用普通悬赏次数池。"
+    },
+    {
+      "id": "RCP-030",
+      "name": "太古秘境",
+      "order": 28,
+      "guard": "0x4dcd41",
+      "skip": "0x4dd702",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 371303957,
+          "originalKey": ".太古秘境.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 371303958,
+          "originalKey": ".太古秘境.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "凤凰祭坛·地枢",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "凤凰祭坛·天穹",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "蛟龙祭坛·地枢",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "蛟龙祭坛·天穹",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "麒麟祭坛·地枢",
+              "isSeparator": false
+            },
+            {
+              "index": 5,
+              "text": "麒麟祭坛·天穹",
+              "isSeparator": false
+            },
+            {
+              "index": 6,
+              "text": "白泽祭坛·地枢",
+              "isSeparator": false
+            },
+            {
+              "index": 7,
+              "text": "白泽祭坛·天穹",
+              "isSeparator": false
+            },
+            {
+              "index": 8,
+              "text": "灵龟祭坛·地枢",
+              "isSeparator": false
+            },
+            {
+              "index": 9,
+              "text": "灵龟祭坛·天穹",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 2,
+          "originalControlId": 371303959,
+          "originalKey": ".太古秘境.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-030",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2146
+              ],
+              "entranceId": 371902876,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dce46",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-030",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2160
+              ],
+              "entranceId": 371902881,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dcf29",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-030",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2147
+              ],
+              "entranceId": 371902877,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dd02d",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-030",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2162
+              ],
+              "entranceId": 371962822,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dd110",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-030",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2155
+              ],
+              "entranceId": 371902878,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dd214",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-030",
+          "target": 5,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2163
+              ],
+              "entranceId": 371992378,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dd318",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-030",
+          "target": 6,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2158
+              ],
+              "entranceId": 371902879,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dd41c",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-030",
+          "target": 7,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2167
+              ],
+              "entranceId": 371992455,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dd51b",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-030",
+          "target": 8,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2150
+              ],
+              "entranceId": 371902880,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dd5fe",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-030",
+          "target": 9,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2168
+              ],
+              "entranceId": 372022041,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dd6dc",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        }
+      ],
+      "finding": "十个祭坛/层级选择以真实代码地图参数为准；不采用原日志中误写的地图名。"
+    },
+    {
+      "id": "RCP-031",
+      "name": "虚空藏院",
+      "order": 29,
+      "guard": "0x4dd710",
+      "skip": "0x4dd81a",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 372506526,
+          "originalKey": ".虚空藏院.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 372506527,
+          "originalKey": ".虚空藏院.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "金刚虚空藏",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 2,
+          "originalControlId": 372506528,
+          "originalKey": ".虚空藏院.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-031",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                6026
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dd7f4",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        }
+      ],
+      "finding": "金刚虚空藏原默认两次，计划次数与真实每日上限分别计算。"
+    },
+    {
+      "id": "RCP-032",
+      "name": "噩梦副本",
+      "order": 30,
+      "guard": "0x4dd828",
+      "skip": "0x4df68c",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 371653447,
+          "originalKey": ".噩梦副本.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 371653448,
+          "originalKey": ".噩梦副本.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "苍梧渊",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "寒山坡",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "冻天",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "蜃楼城",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "幻境阁",
+              "isSeparator": false
+            },
+            {
+              "index": 5,
+              "text": "壶中洞天",
+              "isSeparator": false
+            },
+            {
+              "index": 6,
+              "text": "夙夜径 ",
+              "isSeparator": false
+            },
+            {
+              "index": 7,
+              "text": "太虚星河",
+              "isSeparator": false
+            },
+            {
+              "index": 8,
+              "text": "钟暑极地",
+              "isSeparator": false
+            },
+            {
+              "index": 9,
+              "text": "凌云渡",
+              "isSeparator": false
+            },
+            {
+              "index": 10,
+              "text": "蓝毗尼园",
+              "isSeparator": false
+            },
+            {
+              "index": 11,
+              "text": "菩提道场",
+              "isSeparator": false
+            },
+            {
+              "index": 12,
+              "text": "七叶树窟",
+              "isSeparator": false
+            },
+            {
+              "index": 13,
+              "text": "寒暑水",
+              "isSeparator": false
+            },
+            {
+              "index": 14,
+              "text": "幕山",
+              "isSeparator": false
+            },
+            {
+              "index": 15,
+              "text": "不周山",
+              "isSeparator": false
+            },
+            {
+              "index": 16,
+              "text": "孤魂岭",
+              "isSeparator": false
+            },
+            {
+              "index": 17,
+              "text": "通冥铁索",
+              "isSeparator": false
+            },
+            {
+              "index": 18,
+              "text": "播冢山巅",
+              "isSeparator": false
+            },
+            {
+              "index": 19,
+              "text": "罗浮山",
+              "isSeparator": false
+            },
+            {
+              "index": 20,
+              "text": "岁暮荒园",
+              "isSeparator": false
+            },
+            {
+              "index": 21,
+              "text": "梦影寺",
+              "isSeparator": false
+            },
+            {
+              "index": 22,
+              "text": "抱犊山",
+              "isSeparator": false
+            },
+            {
+              "index": 23,
+              "text": "彼岸花海",
+              "isSeparator": false
+            },
+            {
+              "index": 24,
+              "text": "往生路",
+              "isSeparator": false
+            },
+            {
+              "index": 25,
+              "text": "罗酆谷",
+              "isSeparator": false
+            },
+            {
+              "index": 26,
+              "text": "九泉",
+              "isSeparator": false
+            },
+            {
+              "index": 27,
+              "text": "业火莲台",
+              "isSeparator": false
+            },
+            {
+              "index": 28,
+              "text": "桃止山",
+              "isSeparator": false
+            },
+            {
+              "index": 29,
+              "text": "幽都鬼城",
+              "isSeparator": false
+            },
+            {
+              "index": 30,
+              "text": "万世冥阁",
+              "isSeparator": false
+            },
+            {
+              "index": 31,
+              "text": "血河池",
+              "isSeparator": false
+            },
+            {
+              "index": 32,
+              "text": "天禄金山",
+              "isSeparator": false
+            },
+            {
+              "index": 33,
+              "text": "伏龙宝树",
+              "isSeparator": false
+            },
+            {
+              "index": 34,
+              "text": "金蟾宝宫",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 10,
+          "originalControlId": 371653449,
+          "originalKey": ".噩梦副本.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-032",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                300
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dd90c",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                310
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dd9e5",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                320
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ddabe",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                330
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ddb97",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                340
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ddc70",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 5,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                350
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ddd49",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 6,
+          "mode": 0,
+          "battles": []
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 7,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                370
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ddefb",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 8,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                380
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ddfd4",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 9,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                400
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4de0ad",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 10,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                410
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4de186",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 11,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                420
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4de25f",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 12,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                430
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4de338",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 13,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                440
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4de411",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 14,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                450
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4de4ea",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 15,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                460,
+                461
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4de5d4",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 16,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                500
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4de6be",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 17,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                501,
+                10260
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4de7a8",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 18,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                502
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4de892",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 19,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                503
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4de97c",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 20,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                504,
+                10300
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dea66",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 21,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                505
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4deb3f",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 22,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                506
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dec18",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 23,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                507,
+                10350
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4ded02",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 24,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                508
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4deddb",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 25,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                509
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4deeb4",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 26,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                510,
+                10360
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4def8d",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 27,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                511
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4df066",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 28,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                512
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4df13f",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 29,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                513,
+                10390
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4df218",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 30,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                514
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4df2f1",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 31,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                515,
+                516
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4df3db",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 32,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                600
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4df4b4",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 33,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                601,
+                10400
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4df58d",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-032",
+          "target": 34,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                602
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4df666",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        }
+      ],
+      "finding": "35个噩梦目标复用完整场景、材料和制作书结算，同一体力池逐轮读取。"
+    },
+    {
+      "id": "RCP-033",
+      "name": "弥天神域",
+      "order": 31,
+      "guard": "0x4df69a",
+      "skip": "0x4e017f",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 371653598,
+          "originalKey": ".弥天神域.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 371653599,
+          "originalKey": ".弥天神域.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "逆星台[魂珏]",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "碧落海[魂锥+魂环]",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "浩瀚舍沙[魂铃]",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "-",
+              "isSeparator": true
+            },
+            {
+              "index": 4,
+              "text": "曼陀罗崖[魂珏]",
+              "isSeparator": false
+            },
+            {
+              "index": 5,
+              "text": "无极深渊[魂锥+魂环]",
+              "isSeparator": false
+            },
+            {
+              "index": 6,
+              "text": "厄夜地宫[魂铃]",
+              "isSeparator": false
+            },
+            {
+              "index": 7,
+              "text": "神域金木[魂珏]",
+              "isSeparator": false
+            },
+            {
+              "index": 8,
+              "text": "-",
+              "isSeparator": true
+            },
+            {
+              "index": 9,
+              "text": "永生泉[魂锥]",
+              "isSeparator": false
+            },
+            {
+              "index": 10,
+              "text": "永生泉[魂环]",
+              "isSeparator": false
+            },
+            {
+              "index": 11,
+              "text": "云水镜[魂铃]",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 5,
+          "originalControlId": 371653600,
+          "originalKey": ".弥天神域.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-033",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                9001
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4df77e",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-033",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                9002,
+                9003
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4df868",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-033",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                9004
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4df941",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-033",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                9005,
+                9006
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dfa2b",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-033",
+          "target": 5,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                9007,
+                9008
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dfb15",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-033",
+          "target": 6,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                9009,
+                9011
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dfbff",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-033",
+          "target": 7,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                9012,
+                9013
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dfce9",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-033",
+          "target": 9,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                9014,
+                9015
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dfdd3",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-033",
+          "target": 10,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                9014,
+                9016
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dfebd",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-033",
+          "target": 11,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                9017,
+                9018
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4dffa7",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        }
+      ],
+      "finding": "12行中两条分隔项不可执行；魂锥/魂环分别走原路线，保留120体力和后续场景。"
+    },
+    {
+      "id": "RCP-034",
+      "name": "弥天镜域",
+      "order": 32,
+      "guard": "0x4e018d",
+      "skip": "0x4e0370",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 371653628,
+          "originalKey": ".弥天镜域.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 371653629,
+          "originalKey": ".弥天镜域.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "厄夜地宫[神域石]",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "云水镜[高级神域石]",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 10,
+          "originalControlId": 371653630,
+          "originalKey": ".弥天镜域.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-034",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                90008
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e0271",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-034",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                90012
+              ],
+              "entranceId": 0,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e034a",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        }
+      ],
+      "finding": "两个镜域目标保留原默认十次，共用每周次数，不为每个目标重复分配预算。"
+    },
+    {
+      "id": "RCP-025",
+      "name": "神兽森林",
+      "order": 33,
+      "guard": "0x4e037e",
+      "skip": "0x4e0901",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 372052736,
+          "originalKey": ".神兽森林.是否开启",
+          "options": []
+        },
+        {
+          "key": "target",
+          "label": "目标 / 类型",
+          "type": "choice",
+          "initialValue": 0,
+          "originalControlId": 372052737,
+          "originalKey": ".神兽森林.层名",
+          "options": [
+            {
+              "index": 0,
+              "text": "赤鲤巢穴",
+              "isSeparator": false
+            },
+            {
+              "index": 1,
+              "text": "黄尝巢穴",
+              "isSeparator": false
+            },
+            {
+              "index": 2,
+              "text": "白鳝巢穴",
+              "isSeparator": false
+            },
+            {
+              "index": 3,
+              "text": "乌鲳巢穴",
+              "isSeparator": false
+            },
+            {
+              "index": 4,
+              "text": "水之石",
+              "isSeparator": false
+            },
+            {
+              "index": 5,
+              "text": "火之石",
+              "isSeparator": false
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "执行次数",
+          "type": "integer",
+          "initialValue": 1,
+          "originalControlId": 372052738,
+          "originalKey": ".神兽森林.次数",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "dungeon-recipe",
+      "selectorCases": [
+        {
+          "definitionId": "RCP-025",
+          "target": 0,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2024,
+                2036
+              ],
+              "entranceId": 369433331,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e0473",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-025",
+          "target": 1,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2024,
+                2037
+              ],
+              "entranceId": 369433332,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e0562",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-025",
+          "target": 2,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2024,
+                2038
+              ],
+              "entranceId": 369433333,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e0651",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-025",
+          "target": 3,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2024,
+                2043
+              ],
+              "entranceId": 369433334,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e0740",
+              "sourceHelper": "0x4258d5"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-025",
+          "target": 4,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2025
+              ],
+              "entranceId": 369434166,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e081e",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        },
+        {
+          "definitionId": "RCP-025",
+          "target": 5,
+          "mode": 0,
+          "battles": [
+            {
+              "phases": [
+                2049
+              ],
+              "entranceId": 369434169,
+              "countFromField": true,
+              "count": 2,
+              "sourceAddress": "0x4e08fc",
+              "sourceHelper": "0x4e15c3"
+            }
+          ]
+        }
+      ],
+      "finding": "六个森林目标保留前置双场景及水/火之石独立路线。"
+    },
+    {
+      "id": "RCP-006",
+      "name": "活跃宝箱",
+      "order": 34,
+      "guard": "0x4e090f",
+      "skip": "0x4e151d",
+      "fields": [
+        {
+          "key": "enabled",
+          "label": "启用",
+          "type": "boolean",
+          "initialValue": false,
+          "originalControlId": 370062107,
+          "originalKey": ".活跃宝箱.是否开启",
+          "options": []
+        }
+      ],
+      "implemented": true,
+      "verification": "native/public-source audit and offline tests; real game acceptance not performed",
+      "operation": "liveness-recipe",
+      "selectorCases": [],
+      "finding": "批量22步，单项24步；单项多出17、16两个活跃度提交，均保留原奖励档位。"
+    }
+  ],
+  "buttonBindings": [
+    {
+      "definitionId": "BTN-372082728",
+      "controlId": 372082728,
+      "name": "神马大作战",
+      "path": [
+        "活动日常"
+      ],
+      "handler": "0x4b05f9",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.getEliminateActInfo",
+        "scene.holidayHandler.startEliminate",
+        "scene.holidayHandler.useBallEliminate"
+      ]
+    },
+    {
+      "definitionId": "BTN-372052514",
+      "controlId": 372052514,
+      "name": "自定义AI答题",
+      "path": [
+        "生存大冒险"
+      ],
+      "handler": "0x495911",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.getSurvivalInfo",
+        "scene.holidayHandler.beginSurvival"
+      ]
+    },
+    {
+      "definitionId": "BTN-372052385",
+      "controlId": 372052385,
+      "name": "投掷2026骰子",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x4817c5",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.goGrid"
+      ]
+    },
+    {
+      "definitionId": "BTN-371303364",
+      "controlId": 371303364,
+      "name": "投掷9981骰子",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x4f1d04",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.goGrid"
+      ]
+    },
+    {
+      "definitionId": "BTN-371303363",
+      "controlId": 371303363,
+      "name": "投掷4399骰子",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x46dbc1",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.goGrid"
+      ]
+    },
+    {
+      "definitionId": "BTN-371240294",
+      "controlId": 371240294,
+      "name": "消耗十亿灵魂",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x445623",
+      "implemented": true,
+      "role": "single-action",
+      "routes": []
+    },
+    {
+      "definitionId": "BTN-371149071",
+      "controlId": 371149071,
+      "name": "财缘宝袋一次",
+      "path": [
+        "活动日常"
+      ],
+      "handler": "0x481d9c",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.getHolidayRedPacketReward"
+      ]
+    },
+    {
+      "definitionId": "BTN-371119324",
+      "controlId": 371119324,
+      "name": "制作月饼一次",
+      "path": [
+        "活动日常"
+      ],
+      "handler": "0x483c00",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.midAutumnActivity"
+      ]
+    },
+    {
+      "definitionId": "BTN-371056325",
+      "controlId": 371056325,
+      "name": "自定义AI答题",
+      "path": [
+        "生存大冒险"
+      ],
+      "handler": "0x48e3e4",
+      "implemented": true,
+      "role": "single-action",
+      "routes": []
+    },
+    {
+      "definitionId": "BTN-371026622",
+      "controlId": 371026622,
+      "name": "漫步夏沙三次",
+      "path": [
+        "活动日常"
+      ],
+      "handler": "0x44b4bd",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.cloudLadder"
+      ]
+    },
+    {
+      "definitionId": "BTN-370777460",
+      "controlId": 370777460,
+      "name": "领取攻击buff",
+      "path": [
+        "其他操作",
+        "联盟buff"
+      ],
+      "handler": "0x4f4a08",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.leagueHandler.getLeagueWelfare"
+      ]
+    },
+    {
+      "definitionId": "BTN-370777459",
+      "controlId": 370777459,
+      "name": "领取掉宝buff",
+      "path": [
+        "其他操作",
+        "联盟buff"
+      ],
+      "handler": "0x4425e0",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.leagueHandler.getLeagueWelfare"
+      ]
+    },
+    {
+      "definitionId": "BTN-370777458",
+      "controlId": 370777458,
+      "name": "领取回魔buff",
+      "path": [
+        "其他操作",
+        "联盟buff"
+      ],
+      "handler": "0x478e3a",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.leagueHandler.getLeagueWelfare"
+      ]
+    },
+    {
+      "definitionId": "BTN-370777457",
+      "controlId": 370777457,
+      "name": "领取回血buff",
+      "path": [
+        "其他操作",
+        "联盟buff"
+      ],
+      "handler": "0x44a087",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.leagueHandler.getLeagueWelfare"
+      ]
+    },
+    {
+      "definitionId": "BTN-370598903",
+      "controlId": 370598903,
+      "name": "疯玩暑假积分",
+      "path": [
+        "活动日常"
+      ],
+      "handler": "0x47868e",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.playerThirdHandler.integralGet"
+      ]
+    },
+    {
+      "definitionId": "BTN-370300927",
+      "controlId": 370300927,
+      "name": "赛龙舟助威",
+      "path": [
+        "活动日常"
+      ],
+      "handler": "0x43ec1c",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.DragonBoatGame"
+      ]
+    },
+    {
+      "definitionId": "BTN-370062310",
+      "controlId": 370062310,
+      "name": "一键福禄寿",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x47c69b",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.copyHandler.upCopyLevel"
+      ]
+    },
+    {
+      "definitionId": "BTN-370062311",
+      "controlId": 370062311,
+      "name": "一键竞技场",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x4d710c",
+      "implemented": true,
+      "role": "single-action",
+      "routes": []
+    },
+    {
+      "definitionId": "BTN-370062312",
+      "controlId": 370062312,
+      "name": "联盟每日贡献",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x4d4b83",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.leagueHandler.playerDevoteLeague"
+      ]
+    },
+    {
+      "definitionId": "BTN-370062313",
+      "controlId": 370062313,
+      "name": "领取时光之礼",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x49db50",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.playerThirdHandler.timeGift"
+      ]
+    },
+    {
+      "definitionId": "BTN-370062314",
+      "controlId": 370062314,
+      "name": "冒险领取骰子",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x495543",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.getGridActiveItemNew"
+      ]
+    },
+    {
+      "definitionId": "BTN-370062315",
+      "controlId": 370062315,
+      "name": "神秘商店三次",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x4782b4",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.itemHandler.enterSecretShop",
+        "scene.itemHandler.secretShop"
+      ]
+    },
+    {
+      "definitionId": "BTN-370062316",
+      "controlId": 370062316,
+      "name": "师徒学艺一次",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x4992b5",
+      "implemented": true,
+      "role": "single-action",
+      "routes": []
+    },
+    {
+      "definitionId": "BTN-370062317",
+      "controlId": 370062317,
+      "name": "一键斗宠大会",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x47a6c6",
+      "implemented": true,
+      "role": "single-action",
+      "routes": []
+    },
+    {
+      "definitionId": "BTN-370062318",
+      "controlId": 370062318,
+      "name": "领取迷宫礼包",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x4c07a7",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.playerSecondHandler.getTreasures",
+        "scene.playerSecondHandler.cancelTreasuresCd"
+      ]
+    },
+    {
+      "definitionId": "BTN-370062319",
+      "controlId": 370062319,
+      "name": "领取航海礼包",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x4f5c11",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.playerSecondHandler.updateSailingInfo",
+        "scene.playerSecondHandler.getSailingInfo",
+        "scene.playerSecondHandler.getSailingReward"
+      ]
+    },
+    {
+      "definitionId": "BTN-370062320",
+      "controlId": 370062320,
+      "name": "螺旋地狱五次",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x4afe46",
+      "implemented": true,
+      "role": "single-action",
+      "routes": []
+    },
+    {
+      "definitionId": "BTN-370062322",
+      "controlId": 370062322,
+      "name": "VIP日常礼包",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x48467f",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.vipHandler.getDailyReward"
+      ]
+    },
+    {
+      "definitionId": "BTN-370062323",
+      "controlId": 370062323,
+      "name": "周末双倍加成",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x48a5b4",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.playerHandler.rewardGiftByFree"
+      ]
+    },
+    {
+      "definitionId": "BTN-370062324",
+      "controlId": 370062324,
+      "name": "一键拯救NPC",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x48944d",
+      "implemented": true,
+      "role": "single-action",
+      "routes": []
+    },
+    {
+      "definitionId": "BTN-370062325",
+      "controlId": 370062325,
+      "name": "使用十个馒头",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x44e6a7",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.playerSecondHandler.addCollectPower"
+      ]
+    },
+    {
+      "definitionId": "BTN-370062326",
+      "controlId": 370062326,
+      "name": "领取活跃奖励",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x453fac",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.livenessHandler.getLivenessPoint",
+        "scene.livenessHandler.getReward"
+      ]
+    },
+    {
+      "definitionId": "BTN-370062327",
+      "controlId": 370062327,
+      "name": "一键完成所有日常",
+      "path": [
+        "普通日常"
+      ],
+      "handler": "0x47d68b",
+      "implemented": false,
+      "role": "create-plan",
+      "routes": []
+    },
+    {
+      "definitionId": "BTN-369941439",
+      "controlId": 369941439,
+      "name": "一键深海垂钓",
+      "path": [
+        "活动日常"
+      ],
+      "handler": "0x47d764",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.playerFourthHandler.fishing"
+      ]
+    },
+    {
+      "definitionId": "BTN-369941435",
+      "controlId": 369941435,
+      "name": "元宵猜灯谜",
+      "path": [
+        "活动日常"
+      ],
+      "handler": "0x4f44c4",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.answerYuanxiao"
+      ]
+    },
+    {
+      "definitionId": "BTN-369941436",
+      "controlId": 369941436,
+      "name": "宝壶育种两次",
+      "path": [
+        "活动日常"
+      ],
+      "handler": "0x494e2b",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.playerFourthHandler.beginComposeSeed",
+        "scene.playerFourthHandler.endComposeSeed"
+      ]
+    },
+    {
+      "definitionId": "BTN-369941437",
+      "controlId": 369941437,
+      "name": "郊游踏青三次",
+      "path": [
+        "活动日常"
+      ],
+      "handler": "0x4d3f93",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.cloudLadder"
+      ]
+    },
+    {
+      "definitionId": "BTN-369941438",
+      "controlId": 369941438,
+      "name": "垂钓小记领取",
+      "path": [
+        "活动日常"
+      ],
+      "handler": "0x44b9d9",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.taskHandler.commitActivityTask",
+        "scene.playerFourthHandler.getFishProgressReward"
+      ]
+    },
+    {
+      "definitionId": "BTN-369431616",
+      "controlId": 369431616,
+      "name": "星期一",
+      "path": [
+        "生存大冒险"
+      ],
+      "handler": "0x44c132",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.beginSurvival",
+        "scene.holidayHandler.answerSurvival"
+      ]
+    },
+    {
+      "definitionId": "BTN-369431617",
+      "controlId": 369431617,
+      "name": "星期二",
+      "path": [
+        "生存大冒险"
+      ],
+      "handler": "0x4d4f0f",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.beginSurvival",
+        "scene.holidayHandler.answerSurvival"
+      ]
+    },
+    {
+      "definitionId": "BTN-369431618",
+      "controlId": 369431618,
+      "name": "星期三",
+      "path": [
+        "生存大冒险"
+      ],
+      "handler": "0x485f48",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.beginSurvival",
+        "scene.holidayHandler.answerSurvival"
+      ]
+    },
+    {
+      "definitionId": "BTN-369431619",
+      "controlId": 369431619,
+      "name": "星期四",
+      "path": [
+        "生存大冒险"
+      ],
+      "handler": "0x4cfe87",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.beginSurvival",
+        "scene.holidayHandler.answerSurvival"
+      ]
+    },
+    {
+      "definitionId": "BTN-369431620",
+      "controlId": 369431620,
+      "name": "星期五",
+      "path": [
+        "生存大冒险"
+      ],
+      "handler": "0x4a68a3",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.beginSurvival",
+        "scene.holidayHandler.answerSurvival"
+      ]
+    },
+    {
+      "definitionId": "BTN-369431621",
+      "controlId": 369431621,
+      "name": "星期六",
+      "path": [
+        "生存大冒险"
+      ],
+      "handler": "0x449ba1",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.beginSurvival",
+        "scene.holidayHandler.answerSurvival"
+      ]
+    },
+    {
+      "definitionId": "BTN-369431622",
+      "controlId": 369431622,
+      "name": "星期日",
+      "path": [
+        "生存大冒险"
+      ],
+      "handler": "0x4f250b",
+      "implemented": true,
+      "role": "single-action",
+      "routes": [
+        "scene.holidayHandler.beginSurvival",
+        "scene.holidayHandler.answerSurvival"
+      ]
+    }
+  ],
+  "implementedBindings": [
+    {
+      "kind": "action",
+      "definitionId": "BTN-369431616"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-369431617"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-369431618"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-369431619"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-369431620"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-369431621"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-369431622"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-369941435"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-369941436"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-369941437"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-369941438"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-369941439"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062310"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062311"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062312"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062313"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062314"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062315"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062316"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062317"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062318"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062319"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062320"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062322"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062323"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062324"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062325"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370062326"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241377"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241397"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241398"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241399"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241401"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241402"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241403"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241404"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241405"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241406"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241407"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241408"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241409"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241410"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241411"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370241412"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370300927"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370598903"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370777457"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370777458"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370777459"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-370777460"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-371026622"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-371056325"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-371119324"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-371149071"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-371180560"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-371240294"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-371303363"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-371303364"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-371932444"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-372052385"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-372052514"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-372082728"
+    },
+    {
+      "kind": "action",
+      "definitionId": "BTN-372506524"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-001"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-002"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-003"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-004"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-005"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-006"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-007"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-008"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-009"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-010"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-011"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-012"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-013"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-014"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-015"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-016"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-017"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-018"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-019"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-020"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-021"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-022"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-023"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-024"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-025"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-026"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-027"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-028"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-029"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-030"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-031"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-032"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-033"
+    },
+    {
+      "kind": "daily",
+      "definitionId": "RCP-034"
+    },
+    {
+      "kind": "quest",
+      "definitionId": "QUEST-DAILY"
+    },
+    {
+      "kind": "quest",
+      "definitionId": "QUEST-SIDE"
+    }
+  ],
+  "timeResetBindings": {
+    "BTN-372506524": 19,
+    "BTN-371932444": 18,
+    "BTN-371180560": 17,
+    "BTN-370241409": 13,
+    "BTN-370241410": 14,
+    "BTN-370241411": 15,
+    "BTN-370241412": 16,
+    "BTN-370241405": 9,
+    "BTN-370241406": 10,
+    "BTN-370241407": 11,
+    "BTN-370241408": 12,
+    "BTN-370241401": 5,
+    "BTN-370241402": 6,
+    "BTN-370241403": 7,
+    "BTN-370241404": 8,
+    "BTN-370241399": 4,
+    "BTN-370241398": 3,
+    "BTN-370241397": 2,
+    "BTN-370241377": 1
+  },
+  "preparedDefinitions": 92,
+  "nativeSelectorCases": 193,
+  "dailyOnlyExtraMaps": 32,
+  "sourceArtifacts": [
+    "all-34-native-flows.json",
+    "ui-handler-bindings.json",
+    "v021-helper-audit.json",
+    "v021-selector-paths.json",
+    "public/method-*.txt"
+  ],
+  "publicClientMethods": {
+    "taskState": [
+      28980,
+      40715
+    ],
+    "sceneAndPets": [
+      25042,
+      3621,
+      5765,
+      5936
+    ],
+    "personalLeagueBuffCount": [
+      19708,
+      19709,
+      19710
+    ],
+    "mazeCooldownCost": [
+      36282,
+      36284
+    ],
+    "secretShopQuote": [
+      39783,
+      39799,
+      39808,
+      39810
+    ],
+    "eliminateBoard": [
+      42447
+    ]
+  },
+  "deliberateDifferences": [
+    "Top-rank likes use actual current official rank instead of the original author UID",
+    "Survival and eliminate use bounded local calculations instead of the original cloud service",
+    "Feather disassembly, item use, spirit/contribution and paid branches require explicit permissions/caps"
+  ],
+  "realGameOperationsTested": false,
+  "uncertainMutationReplay": false
+}

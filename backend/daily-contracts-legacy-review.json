@@ -1,0 +1,1203 @@
+{
+  "version": "0.21.9-preview1",
+  "nativeVersion": "12.6",
+  "nativeTextSha256": "7ffba1d1f45c16064ba12a7b9fc1e3483b0d7e96e5e49e5bac5ea584ec6b2ff8",
+  "publicAbcSha256": "703000d6d17c07199f5dd58e8cebb54fbf3651d9ffe62aaff973ae7aff29b9f7",
+  "threeStars": {
+    "ids": [
+      2003,
+      2020,
+      2046
+    ],
+    "sampleLoop": [
+      "0x427345",
+      "0x4273b7",
+      "0x427410",
+      "0x4274ab",
+      "0x4276cc"
+    ],
+    "settlementBranches": [
+      "0x42b898",
+      "0x42b9b1",
+      "0x42baca"
+    ],
+    "pickItemsCleared": true,
+    "fuCountDiscardRange": [
+      30,
+      50
+    ],
+    "guideExcludesNonclearForCompletion": true
+  },
+  "specialSettlementIds": [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2023,
+    2027,
+    6021,
+    6022,
+    6023,
+    6024,
+    6025,
+    6026
+  ],
+  "explicitNativeMapBranches": [
+    {
+      "source": "0x427345",
+      "mapId": 2003,
+      "mapped": true
+    },
+    {
+      "source": "0x429a4a",
+      "mapId": 3006,
+      "mapped": true
+    },
+    {
+      "source": "0x429cb2",
+      "mapId": 7002,
+      "mapped": true
+    },
+    {
+      "source": "0x429cbf",
+      "mapId": 7003,
+      "mapped": true
+    },
+    {
+      "source": "0x429ccc",
+      "mapId": 7004,
+      "mapped": true
+    },
+    {
+      "source": "0x429cd9",
+      "mapId": 7005,
+      "mapped": true
+    },
+    {
+      "source": "0x42a2fa",
+      "mapId": 2135,
+      "mapped": true
+    },
+    {
+      "source": "0x42a340",
+      "mapId": 2056,
+      "mapped": false
+    },
+    {
+      "source": "0x42a73a",
+      "mapId": 2161,
+      "mapped": true
+    },
+    {
+      "source": "0x42ab57",
+      "mapId": 2166,
+      "mapped": true
+    },
+    {
+      "source": "0x42af74",
+      "mapId": 2152,
+      "mapped": true
+    },
+    {
+      "source": "0x42b3ec",
+      "mapId": 2136,
+      "mapped": true
+    },
+    {
+      "source": "0x42b898",
+      "mapId": 2003,
+      "mapped": true
+    },
+    {
+      "source": "0x42b9b1",
+      "mapId": 2020,
+      "mapped": true
+    },
+    {
+      "source": "0x42baca",
+      "mapId": 2046,
+      "mapped": true
+    },
+    {
+      "source": "0x42bbde",
+      "mapId": 2008,
+      "mapped": true
+    },
+    {
+      "source": "0x42bbeb",
+      "mapId": 2009,
+      "mapped": true
+    },
+    {
+      "source": "0x42bbf8",
+      "mapId": 2010,
+      "mapped": true
+    },
+    {
+      "source": "0x42bc05",
+      "mapId": 2011,
+      "mapped": true
+    },
+    {
+      "source": "0x42bc12",
+      "mapId": 2012,
+      "mapped": true
+    },
+    {
+      "source": "0x42bc1f",
+      "mapId": 2023,
+      "mapped": true
+    },
+    {
+      "source": "0x42bc2c",
+      "mapId": 2027,
+      "mapped": true
+    },
+    {
+      "source": "0x42bffe",
+      "mapId": 6021,
+      "mapped": true
+    },
+    {
+      "source": "0x42c00b",
+      "mapId": 6022,
+      "mapped": true
+    },
+    {
+      "source": "0x42c018",
+      "mapId": 6023,
+      "mapped": true
+    },
+    {
+      "source": "0x42c025",
+      "mapId": 6024,
+      "mapped": true
+    },
+    {
+      "source": "0x42c032",
+      "mapId": 6025,
+      "mapped": true
+    },
+    {
+      "source": "0x42c404",
+      "mapId": 6026,
+      "mapped": true
+    },
+    {
+      "source": "0x42d122",
+      "mapId": 7002,
+      "mapped": true
+    },
+    {
+      "source": "0x42d12f",
+      "mapId": 7003,
+      "mapped": true
+    },
+    {
+      "source": "0x42d13c",
+      "mapId": 7004,
+      "mapped": true
+    },
+    {
+      "source": "0x42d149",
+      "mapId": 7005,
+      "mapped": true
+    },
+    {
+      "source": "0x42d51e",
+      "mapId": 2008,
+      "mapped": true
+    },
+    {
+      "source": "0x42d52b",
+      "mapId": 2009,
+      "mapped": true
+    },
+    {
+      "source": "0x42d538",
+      "mapId": 2010,
+      "mapped": true
+    },
+    {
+      "source": "0x42d545",
+      "mapId": 2011,
+      "mapped": true
+    },
+    {
+      "source": "0x42d552",
+      "mapId": 2012,
+      "mapped": true
+    },
+    {
+      "source": "0x42d55f",
+      "mapId": 2023,
+      "mapped": true
+    },
+    {
+      "source": "0x42d56c",
+      "mapId": 2027,
+      "mapped": true
+    },
+    {
+      "source": "0x42da45",
+      "mapId": 6021,
+      "mapped": true
+    },
+    {
+      "source": "0x42da52",
+      "mapId": 6022,
+      "mapped": true
+    },
+    {
+      "source": "0x42da5f",
+      "mapId": 6023,
+      "mapped": true
+    },
+    {
+      "source": "0x42da6c",
+      "mapId": 6024,
+      "mapped": true
+    },
+    {
+      "source": "0x42da79",
+      "mapId": 6025,
+      "mapped": true
+    },
+    {
+      "source": "0x42df52",
+      "mapId": 6026,
+      "mapped": true
+    },
+    {
+      "source": "0x42e48c",
+      "mapId": 2166,
+      "mapped": true
+    },
+    {
+      "source": "0x42ea17",
+      "mapId": 2161,
+      "mapped": true
+    },
+    {
+      "source": "0x42efa2",
+      "mapId": 2139,
+      "mapped": true
+    },
+    {
+      "source": "0x42f6e7",
+      "mapId": 2140,
+      "mapped": true
+    },
+    {
+      "source": "0x42f6f4",
+      "mapId": 2141,
+      "mapped": true
+    },
+    {
+      "source": "0x42f701",
+      "mapId": 2174,
+      "mapped": true
+    },
+    {
+      "source": "0x42f70e",
+      "mapId": 2175,
+      "mapped": true
+    },
+    {
+      "source": "0x42fcc9",
+      "mapId": 2173,
+      "mapped": true
+    }
+  ],
+  "unexposedHistoricalNativeMapIds": [
+    2056
+  ],
+  "liveness": {
+    "publicClientMethod": 35181,
+    "dailyType": 0,
+    "weeklyType": 1,
+    "weeklyThresholds": [
+      450,
+      1050
+    ],
+    "originalShortcutHasWeeklyType0": true,
+    "originalLiteralOrderRetained": true,
+    "stateMethods": [
+      35180,
+      35177
+    ],
+    "alreadyClaimedAndBelowThresholdChecked": true
+  },
+  "secretShop": {
+    "publicClientMethod": 39783,
+    "numericStringsCoerced": true,
+    "unknownPriceStillStops": true
+  },
+  "weekendBuff": {
+    "source": "0x4d5886",
+    "body": {
+      "type": 19,
+      "pNum": 1,
+      "activeId": 451,
+      "cdkey": ""
+    },
+    "payloadMatchesNative": true,
+    "availability": "unknown until server/state confirms; no automatic500-to-success conversion"
+  },
+  "fixedFlowAudit": [
+    {
+      "flow": "time-gift",
+      "callbacks": [
+        "0x47364d"
+      ],
+      "steps": 1,
+      "literalJsonStepsMatched": 1,
+      "routeNamesVerified": true,
+      "weeklyTypesIntentionallyCorrectedFromPublicClient": false
+    },
+    {
+      "flow": "vip-daily",
+      "callbacks": [
+        "0x4b2ac6"
+      ],
+      "steps": 1,
+      "literalJsonStepsMatched": 1,
+      "routeNamesVerified": true,
+      "weeklyTypesIntentionallyCorrectedFromPublicClient": false
+    },
+    {
+      "flow": "weekend-buff",
+      "callbacks": [
+        "0x4d5886"
+      ],
+      "steps": 1,
+      "literalJsonStepsMatched": 1,
+      "routeNamesVerified": true,
+      "weeklyTypesIntentionallyCorrectedFromPublicClient": false
+    },
+    {
+      "flow": "grid-dice",
+      "callbacks": [
+        "0x4b2d6b"
+      ],
+      "steps": 1,
+      "literalJsonStepsMatched": 1,
+      "routeNamesVerified": true,
+      "weeklyTypesIntentionallyCorrectedFromPublicClient": false
+    },
+    {
+      "flow": "liveness-recipe",
+      "callbacks": [],
+      "steps": 22,
+      "literalJsonStepsMatched": 0,
+      "routeNamesVerified": null,
+      "weeklyTypesIntentionallyCorrectedFromPublicClient": true
+    },
+    {
+      "flow": "liveness-shortcut",
+      "callbacks": [
+        "0x4985a3"
+      ],
+      "steps": 24,
+      "literalJsonStepsMatched": 20,
+      "routeNamesVerified": true,
+      "weeklyTypesIntentionallyCorrectedFromPublicClient": true
+    }
+  ],
+  "registeredOperations": [
+    {
+      "kind": "daily",
+      "id": "RCP-001",
+      "name": "福禄寿",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "native mini-game settlement"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-011",
+      "name": "自动学艺",
+      "operation": "learn",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-013",
+      "name": "群组签到",
+      "operation": "forum",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-002",
+      "name": "竞技场",
+      "operation": "arena",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-003",
+      "name": "斗宠大会",
+      "operation": "pet-arena",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-004",
+      "name": "联盟贡献",
+      "operation": "league-donate",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-005",
+      "name": "神秘商店",
+      "operation": "secret-shop",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "secret-shop ID normalization"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-007",
+      "name": "生存冒险",
+      "operation": "survival",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-009",
+      "name": "造梦寻宝",
+      "operation": "maze",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-010",
+      "name": "航海寻宝",
+      "operation": "sailing",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-012",
+      "name": "每日点赞",
+      "operation": "likes",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-014",
+      "name": "主题挑战",
+      "operation": "theme",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-015",
+      "name": "地藏冥殿",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-016",
+      "name": "螺旋地域",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-020",
+      "name": "罗汉堂",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-021",
+      "name": "悲鸣冰川",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-022",
+      "name": "枯焰流沙",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-023",
+      "name": "迷雾沮泽",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-024",
+      "name": "丰花原野",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-026",
+      "name": "万灵馆",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-027",
+      "name": "空桑谷",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-028",
+      "name": "月华镜",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-029",
+      "name": "云隐渊",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-019",
+      "name": "守卫须弥山",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-017",
+      "name": "普通悬赏",
+      "operation": "wanted",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-018",
+      "name": "神域悬赏",
+      "operation": "wanted-shenyu",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-030",
+      "name": "太古秘境",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-031",
+      "name": "虚空藏院",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-032",
+      "name": "噩梦副本",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-033",
+      "name": "弥天神域",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-034",
+      "name": "弥天镜域",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-025",
+      "name": "神兽森林",
+      "operation": "dungeon-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-372506524",
+      "name": "虚空藏院",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-372082728",
+      "name": "神马大作战",
+      "operation": "eliminate",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-372052514",
+      "name": "自定义AI答题",
+      "operation": "survival-optimal",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-372052385",
+      "name": "投掷2026骰子",
+      "operation": "dice-2026",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-371932444",
+      "name": "太古秘境",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-371303364",
+      "name": "投掷9981骰子",
+      "operation": "dice-9981",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-371303363",
+      "name": "投掷4399骰子",
+      "operation": "dice-4399",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-371240294",
+      "name": "消耗十亿灵魂",
+      "operation": "spend-souls",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-371180560",
+      "name": "云隐渊",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-371149071",
+      "name": "财缘宝袋一次",
+      "operation": "red-packet",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-371119324",
+      "name": "制作月饼一次",
+      "operation": "moon-cake",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-371056325",
+      "name": "自定义AI答题",
+      "operation": "survival-custom",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-371026622",
+      "name": "漫步夏沙三次",
+      "operation": "cloud-ladder",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370777460",
+      "name": "领取攻击buff",
+      "operation": "league-attack",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370777459",
+      "name": "领取掉宝buff",
+      "operation": "league-drop",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370777458",
+      "name": "领取回魔buff",
+      "operation": "league-magic",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370777457",
+      "name": "领取回血buff",
+      "operation": "league-health",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370598903",
+      "name": "疯玩暑假积分",
+      "operation": "summer-points",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370300927",
+      "name": "赛龙舟助威",
+      "operation": "dragon-boat",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241409",
+      "name": "空桑谷",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241410",
+      "name": "地藏冥殿",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241411",
+      "name": "月华境",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241412",
+      "name": "丰花原野",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241405",
+      "name": "罗汉堂",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241406",
+      "name": "主题挑战",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241407",
+      "name": "枯焰流沙",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241408",
+      "name": "迷雾沮泽",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241401",
+      "name": "福禄寿",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241402",
+      "name": "螺旋地狱",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241403",
+      "name": "日常任务",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241404",
+      "name": "悬赏任务",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241399",
+      "name": "悲鸣-熔岩层",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241398",
+      "name": "悲鸣-水岩层",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241397",
+      "name": "悲鸣-冰封层",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370241377",
+      "name": "守卫须弥山",
+      "operation": "time-reset",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062310",
+      "name": "一键福禄寿",
+      "operation": "three-stars",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "native mini-game settlement"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062311",
+      "name": "一键竞技场",
+      "operation": "arena",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062312",
+      "name": "联盟每日贡献",
+      "operation": "league-donate",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062315",
+      "name": "神秘商店三次",
+      "operation": "secret-shop",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "secret-shop ID normalization"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062316",
+      "name": "师徒学艺一次",
+      "operation": "learn",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062317",
+      "name": "一键斗宠大会",
+      "operation": "pet-arena",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062318",
+      "name": "领取迷宫礼包",
+      "operation": "maze",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062319",
+      "name": "领取航海礼包",
+      "operation": "sailing",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062320",
+      "name": "螺旋地狱五次",
+      "operation": "spiral-five",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062324",
+      "name": "一键拯救NPC",
+      "operation": "rescue-npc",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062325",
+      "name": "使用十个馒头",
+      "operation": "bread",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-369941439",
+      "name": "一键深海垂钓",
+      "operation": "fishing",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-369941435",
+      "name": "元宵猜灯谜",
+      "operation": "yuanxiao",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-369941436",
+      "name": "宝壶育种两次",
+      "operation": "compose-seed",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-369941437",
+      "name": "郊游踏青三次",
+      "operation": "cloud-ladder",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-369941438",
+      "name": "垂钓小记领取",
+      "operation": "fish-notes",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-369431616",
+      "name": "星期一",
+      "operation": "survival-day-1",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-369431617",
+      "name": "星期二",
+      "operation": "survival-day-2",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-369431618",
+      "name": "星期三",
+      "operation": "survival-day-3",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-369431619",
+      "name": "星期四",
+      "operation": "survival-day-4",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-369431620",
+      "name": "星期五",
+      "operation": "survival-day-5",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-369431621",
+      "name": "星期六",
+      "operation": "survival-day-6",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-369431622",
+      "name": "星期日",
+      "operation": "survival-day-7",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "quest",
+      "id": "QUEST-DAILY",
+      "name": "日常任务",
+      "operation": "quest-daily",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "quest",
+      "id": "QUEST-SIDE",
+      "name": "支线任务",
+      "operation": "quest-side",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "shared protocol/rejection checks; no individual live proof"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062313",
+      "name": "领取时光之礼",
+      "operation": "time-gift",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "literal request matches native; availability not inferred from500"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062322",
+      "name": "VIP日常礼包",
+      "operation": "vip-daily",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "literal request matches native; availability not inferred from500"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062323",
+      "name": "周末双倍加成",
+      "operation": "weekend-buff",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "literal request matches native; availability not inferred from500"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062314",
+      "name": "冒险领取骰子",
+      "operation": "grid-dice",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "literal request matches native; availability not inferred from500"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-008",
+      "name": "冒险领取骰子",
+      "operation": "grid-dice",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "literal request matches native; availability not inferred from500"
+    },
+    {
+      "kind": "daily",
+      "id": "RCP-006",
+      "name": "活跃宝箱",
+      "operation": "liveness-recipe",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "point totals, claim history and weekly type"
+    },
+    {
+      "kind": "action",
+      "id": "BTN-370062326",
+      "name": "领取活跃奖励",
+      "operation": "liveness-shortcut",
+      "liveAcceptance": "not verified by this revision",
+      "revisionFocus": "point totals, claim history and weekly type"
+    }
+  ],
+  "realGameOperationsPerformed": false
+}

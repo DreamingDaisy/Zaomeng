@@ -1,0 +1,15 @@
+{
+  "scope": "Bounded offline original x86 nextId arithmetic, no game or native EXE execution",
+  "cases": [
+    {
+      "root": 1017,
+      "next": 34,
+      "follow": true
+    },
+    {
+      "root": 1019,
+      "next": 37,
+      "follow": true
+    }
+  ]
+}

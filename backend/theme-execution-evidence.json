@@ -1,0 +1,261 @@
+{
+  "source": "original boss notice parser 0x442bca, worker 0x42f684; public Dungeon.xml dailyCountMax/shareDungeonID. Original UI typo 妖借父子 maps to 妖僧父子. Theme-coin variants use separate ids 2116..2119. IDs avoid all specialized worker comparisons.",
+  "maps": [
+    {
+      "mapId": 2068,
+      "originalCaption": "两只老虎",
+      "configName": "两只老虎",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2069,
+      "originalCaption": "天河双鱼",
+      "configName": "天河双鱼",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2070,
+      "originalCaption": "千年守望",
+      "configName": "千年守望",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2116,
+      "originalCaption": "千年守望[主题币]",
+      "configName": "千年守望",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2071,
+      "originalCaption": "水火不容",
+      "configName": "水火不容",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2072,
+      "originalCaption": "兄妹齐心",
+      "configName": "兄妹齐心",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2073,
+      "originalCaption": "九死一生",
+      "configName": "九死一生",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2117,
+      "originalCaption": "九死一生[主题币]",
+      "configName": "九死一生",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2074,
+      "originalCaption": "阴魂不散",
+      "configName": "阴魂不散",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2075,
+      "originalCaption": "怒目邪猴",
+      "configName": "怒目邪猴",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2076,
+      "originalCaption": "手足情深",
+      "configName": "手足情深",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2118,
+      "originalCaption": "手足情深[主题币]",
+      "configName": "手足情深",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2077,
+      "originalCaption": "妖借父子",
+      "configName": "妖僧父子",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2078,
+      "originalCaption": "坠道仙童",
+      "configName": "坠道仙童",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2079,
+      "originalCaption": "千丝百眼",
+      "configName": "千丝百眼",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    },
+    {
+      "mapId": 2119,
+      "originalCaption": "千丝百眼[主题币]",
+      "configName": "千丝百眼",
+      "noticeSource": [
+        {
+          "bossNotices": 2,
+          "bytes": 223924,
+          "sha256": "246cc6f4482eafb0abf30a31dde4b2eb0f4fa2eb15bd3a9841bd929f33885e92"
+        }
+      ],
+      "noticeDefaultZero": false,
+      "dailyLimit": 3,
+      "sharedIds": "2068;2069;2070;2071;2072;2073;2074;2075;2076;2077;2078;2079;2116;2117;2118;2119",
+      "specialBranch": false
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "version": "0.21.7-preview1",
+  "nativeVersion": "12.6",
+  "rdataSha256": "f1d17e7c546a3d4d9e1735fc584ed8729af29204ccd6bbdcf9cd429d3c6b8983",
+  "samples": [
+    {
+      "sourceVA": "0x6d518f",
+      "settlementVA": "0x6d52eb",
+      "completed": 16777217,
+      "mobIds": [],
+      "killMonsters": [],
+      "pickItems": []
+    },
+    {
+      "sourceVA": "0x704960",
+      "settlementVA": "0x704abc",
+      "completed": 16777217,
+      "mobIds": [],
+      "killMonsters": [],
+      "pickItems": []
+    },
+    {
+      "sourceVA": "0x70efed",
+      "settlementVA": "0x70f149",
+      "completed": 16777217,
+      "mobIds": [],
+      "killMonsters": [],
+      "pickItems": []
+    },
+    {
+      "sourceVA": "0x869229",
+      "settlementVA": "0x869385",
+      "completed": 16777217,
+      "mobIds": [],
+      "killMonsters": [],
+      "pickItems": []
+    },
+    {
+      "sourceVA": "0x877ef8",
+      "settlementVA": "0x878054",
+      "completed": 16777217,
+      "mobIds": [],
+      "killMonsters": [],
+      "pickItems": []
+    },
+    {
+      "sourceVA": "0x890882",
+      "settlementVA": "0x8909de",
+      "completed": 16777217,
+      "mobIds": [],
+      "killMonsters": [],
+      "pickItems": []
+    },
+    {
+      "sourceVA": "0x89aebd",
+      "settlementVA": "0x89b019",
+      "completed": 16777217,
+      "mobIds": [],
+      "killMonsters": [],
+      "pickItems": []
+    }
+  ],
+  "capturedLegacyRoute": "scene.copyHandler.syncDropInfo1",
+  "currentWorkerRoute": "scene.copyHandler.syncDropInfoNew",
+  "currentWorkerRouteUnchanged": true,
+  "guide": {
+    "sourceVA": "0x717f23",
+    "clearingDelayMustExceedMs": 10000
+  },
+  "selectedPreparationMinimumMs": 11000,
+  "liveGameAcceptanceTested": false,
+  "scope": "captured normal-clear prerequisite and native guide; generic checkbox can override the original completion flag; the assistant now fixes prerequisite completion independently",
+  "interpretationSupersededBy": "spiral-runtime-legacy-review.json"
+}
