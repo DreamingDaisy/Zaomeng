@@ -1,17 +1,16 @@
 <div align="center">
   <img src="docs/images/brand-logo.png" alt="造梦行囊徽标" width="88" height="88" />
   <h1>造梦行囊</h1>
-  <p><strong>免费开源的《造梦西游4》Windows 桌面日常与物资助手</strong></p>
+  <p><strong>《造梦西游4》开源 Windows 桌面日常与物资助手</strong></p>
   <p>
     <img alt="Platform" src="https://img.shields.io/badge/Windows-10%20%2F%2011-262119?style=flat-square&labelColor=141518&color=CFA15A" />
     <img alt=".NET 10 WPF" src="https://img.shields.io/badge/.NET%2010-WPF-262119?style=flat-square&labelColor=141518&color=CFA15A" />
-    <img alt="Free & Open Source" src="https://img.shields.io/badge/开源免费-永久免费无收费-17261F?style=flat-square&labelColor=141518&color=62B388" />
+    <a href="../../releases/latest"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/DreamingDaisy/Zaomeng4-Assistant?style=flat-square&label=Release&labelColor=141518&color=62B388" /></a>
   </p>
 </div>
 
-> **免费开源与防骗声明**  
-> 本项目**完全免费、代码公开透明**，没有任何付费功能、卡密、会员门槛或广告。开发初衷只是为了帮同样热爱《造梦西游4》的玩家省下机械重复的日常时间。  
-> **请务必仅从本仓库的 [Releases 页面](../../releases) 免费下载使用，切勿向任何个人、群聊或网店花钱购买倒卖包，也不要轻信来路不明的闭源收费工具，谨防上当受骗或造成账号受损。**
+> **发布渠道与防骗提醒**  
+> 本项目免费开源，唯一官方发布渠道为本仓库的 [Releases 页面](../../releases)。开发初衷是帮玩家省下重复的日常操作时间，**不存在任何收费版本、卡密或赞助解锁功能**。请勿向任何第三方付费购买或下载来路不明的二次打包程序，以免造成财产或账号损失。
 
 ---
 
