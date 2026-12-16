@@ -682,6 +682,7 @@ public partial class MainWindow : Window
 
         page = "daily";
         var tasks = Plan.Tasks;
+        string originalPlanName = Plan.Name;
         try
         {
             selectedTask = tasks.First(t => t.Kind == "daily");
@@ -690,6 +691,17 @@ public partial class MainWindow : Window
             selectedTask = null;
             RenderPage();
             await Save("planner-overview");
+            if (state.Theme == "dark")
+            {
+                var nonCombat = DailyExecutionCatalog.CreateNonCombatTemplate(catalog);
+                foreach (var item in nonCombat.Tasks.Take(5)) item.Enabled = true;
+                Plan.Name = "日常方案";
+                Plan.Tasks = nonCombat.Tasks;
+                RenderPage();
+                await Save("planner-noncombat");
+                Plan.Name = originalPlanName;
+                Plan.Tasks = tasks;
+            }
             Plan.Tasks = [];
             RenderPage();
             await Save("planner-empty");
@@ -699,7 +711,7 @@ public partial class MainWindow : Window
             RenderPage();
             await Save("daily-template");
         }
-        finally { Plan.Tasks = tasks; dailyQuery = ""; }
+        finally { Plan.Name = originalPlanName; Plan.Tasks = tasks; dailyQuery = ""; }
         selectedTask = tasks.First(t => t.Kind == "dungeon");
         RenderPage();
         RefreshTasks(true);

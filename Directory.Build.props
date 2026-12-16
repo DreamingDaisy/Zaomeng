@@ -5,7 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <Deterministic>true</Deterministic>
-    <Version>0.76.2</Version>
+    <Version>0.76.3</Version>
   </PropertyGroup>
   <Import Project="../UpdateSource.local.props" Condition="Exists('../UpdateSource.local.props')" />
   <ItemGroup Condition="'$(MSBuildProjectName)' == 'DreamAssistant.Core' and '$(ZAOMENG_REPOSITORY)' != ''">

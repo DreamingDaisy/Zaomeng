@@ -2033,7 +2033,7 @@ public partial class MainWindow
             finally { resourceReadback = previousReadback; }
             routineGroup="普通任务";Go("routine");UpdateLayout();
             var claimCards=string.Join("\n",Descendants<TextBlock>(PageHost).Select(t=>t.Text));
-            Require(claimCards.Contains("从日常模板创建方案") && DailyExecutionCatalog.CreateCurrentTemplate(catalog).Tasks.Count == 35,"current_daily_template_exposes_legacy_weekend_extension");
+            Require(claimCards.Contains("商店、联盟贡献等非战斗任务") && DailyExecutionCatalog.CreateCurrentTemplate(catalog).Tasks.Count == 35,"current_daily_template_exposes_legacy_weekend_extension");
             Require(claimCards.Contains("项操作") && claimCards.Contains("另含两项活跃度任务"),"daily_library_shows_live_claims_and_shortcut_difference");
             var priorPlan=Plan;
             WithAutoDialog(()=>Descendants<Button>(PageHost).Single(b=>Equals(b.Content,"一键日常"))
@@ -2248,6 +2248,8 @@ public partial class MainWindow
                 "history_shows_saved_inventory_deltas_without_logging_in");
             Plan.Tasks = []; selectedTask = null; planFacet = "全部"; page="daily"; RenderPage(); UpdateLayout();
             Require(Descendants<Button>(PageHost).Any(b => Equals(b.Content, "创建日常方案")), "empty_plan_exposes_daily_template_entry");
+            var imports=Descendants<Button>(PageHost).Select(b=>b.Content as string).ToList();
+            Require(imports.IndexOf("导入日常方案")>=0 && imports.IndexOf("导入全部活动")==imports.IndexOf("导入日常方案")+1,"plan_daily_import_before_all_activities");
             Require(!File.Exists(store.FilePath), "capture_fixture_never_saved_as_workspace");
         }
         finally

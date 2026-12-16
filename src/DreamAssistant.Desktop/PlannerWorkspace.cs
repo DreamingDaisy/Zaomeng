@@ -57,7 +57,12 @@ public partial class MainWindow
         var shortcuts = new WrapPanel { Margin = new Thickness(0, 0, 0, 12) };
         shortcuts.Children.Add(Button("＋ 日常任务", () => { routineGroup = "方案任务库"; Go("routine"); }, true));
         shortcuts.Children.Add(Button("＋ 副本刷取", () => Go("farming")));
-        shortcuts.Children.Add(Button("使用日常模板", CreateOriginalPlan));
+        var dailyImport = Button("导入日常方案", () => ImportTemplate(false));
+        dailyImport.ToolTip = "新建非战斗方案，包含神秘商店、联盟贡献、签到和领奖等任务。保留当前方案。";
+        shortcuts.Children.Add(dailyImport);
+        var fullImport = Button("导入全部活动", () => ImportTemplate(true));
+        fullImport.ToolTip = "按完整模板新建方案，包含日常、对战及副本任务。保留当前方案。";
+        shortcuts.Children.Add(fullImport);
         var management = PlannerCommand("方案操作 ▾", "M1 2 L5 6 9 2", () => { });
         management.Click += (_, _) => ShowPlanMenu(management); shortcuts.Children.Add(management);
         Add(content, shortcuts, 0, 1);
@@ -146,11 +151,11 @@ public partial class MainWindow
         if (visible.Count == 0)
         {
             bool newPlan = Plan.Tasks.Count == 0;
-            var hint = Text(newPlan ? "可以用日常模板创建方案，也可以从「日常任务」或「副本刷取」添加。" :
+            var hint = Text(newPlan ? "可导入日常方案或全部活动，也可以逐项添加任务。" :
                 "换个关键词或分类，或关闭「只看已勾选」。", 12, false, "MutedBrush");
             var empty = Placeholder(newPlan ? "从一份日常开始，也可以只刷材料。" : "没有符合筛选条件的任务",
                 hint, "M5 3H9 M15 3H19V22H5V3 M9 1H15V5H9Z M8 11L10 13 14 9 M8 17H16");
-            var action = newPlan ? Button("创建日常方案", CreateOriginalPlan, true)
+            var action = newPlan ? Button("创建日常方案", () => ImportTemplate(false), true)
                 : Button("清除筛选", () => { if (!EditsValid()) return; planFacet = "全部"; dailyQuery = ""; onlyEnabled = false; RenderPage(); });
             action.HorizontalAlignment = HorizontalAlignment.Center;
             action.Margin = new(0);
@@ -221,16 +226,30 @@ public partial class MainWindow
         else planScroll?.ScrollToVerticalOffset(offset);
         RefreshFooter();
     }
-    private void CreateOriginalPlan()
+    private void ImportTemplate(bool allActivities)
     {
-        if (!EditsValid() || state.ActiveProfile.Plans.Count >= 100 || !TrySave()) return;
-        string name = "日常方案"; int suffix = 2;
-        while (state.ActiveProfile.Plans.Any(p => p.Name == name)) name = "日常方案 " + suffix++;
-        var plan = DailyExecutionCatalog.CreateCurrentTemplate(catalog); plan.Name = name;
-        state.ActiveProfile.Plans.Add(plan); state.ActiveProfile.ActivePlanId = plan.PlanId;
-        selectedTask = plan.Tasks.First(t => t.Values.Count > 0); dailyQuery = ""; onlyEnabled = false; planFacet = "全部";
-        MarkDirty(); TrySave(); page = "daily"; RenderPage(); RefreshTasks(true);
-        LogLocal("已创建日常方案，勾选需要执行的任务即可。");
+        if (!EditsValid()) return;
+        var profile = state.ActiveProfile;
+        if (profile.Plans.Count >= 100) { Notice("已有 100 个方案，请先整理后再导入。"); return; }
+        if (!TrySave()) return;
+        var plan = allActivities ? DailyExecutionCatalog.CreateCurrentTemplate(catalog)
+                                 : DailyExecutionCatalog.CreateNonCombatTemplate(catalog);
+        string title = allActivities ? "全部活动" : "日常方案";
+        plan.Name = title;
+        for (int suffix = 2; profile.Plans.Any(p => p.Name == plan.Name); suffix++)
+            plan.Name = $"{title} {suffix}";
+        var previous = profile.ActivePlanId;
+        profile.Plans.Add(plan);
+        profile.ActivePlanId = plan.PlanId;
+        if (!TrySave())
+        {
+            profile.ActivePlanId = previous;
+            profile.Plans.Remove(plan);
+            return;
+        }
+        selectedTask = null; dailyQuery = ""; onlyEnabled = false; planFacet = "全部";
+        page = "daily"; RenderPage();
+        LogLocal($"已导入「{plan.Name}」，共 {plan.Tasks.Count} 项，请按需勾选。");
     }
     private void AddToCurrentPlan(TaskInstance task)
     {

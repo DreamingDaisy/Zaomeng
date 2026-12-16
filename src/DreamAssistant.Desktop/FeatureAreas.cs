@@ -34,11 +34,11 @@ public partial class MainWindow
         Add(template, stamp, 0);
         var templateText = new StackPanel { Margin = new Thickness(0, 0, 12, 0) };
         templateText.Children.Add(Text("日常方案", 15, true));
-        var templateHint = Text("从日常模板创建方案，按需勾选任务。", 12, false, "MutedBrush");
+        var templateHint = Text("导入商店、联盟贡献等非战斗任务，按需勾选。", 12, false, "MutedBrush");
         templateHint.Margin = new(0, 4, 0, 0);
         templateText.Children.Add(templateHint);
         Add(template, templateText, 1);
-        var create = Button("创建方案", CreateOriginalPlan);
+        var create = Button("导入日常方案", () => ImportTemplate(false));
         create.Style = Resource<Style>("AccentTintButton");
         create.Margin = new(0);
         create.VerticalAlignment = VerticalAlignment.Center;

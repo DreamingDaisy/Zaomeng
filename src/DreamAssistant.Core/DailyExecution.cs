@@ -67,6 +67,16 @@ public static class DailyExecutionCatalog
         BetweenRoundsMs=Definitions.SingleOrDefault(d=>d.Kind==kind && d.DefinitionId==id)?.Operation is "arena" or "pet-arena"?0:1000,
         DoNotClear = !IsSpiral(kind,id)
     };
+    public static RoutinePlan CreateNonCombatTemplate(Catalog catalog)
+    {
+        // An explicit list prevents future battle activities from entering this template.
+        var plan = CreateCurrentTemplate(catalog);
+        plan.Tasks.RemoveAll(t => t.Kind == "action" ? t.DefinitionId != "BTN-370062323" :
+            t.Kind != "daily" || t.DefinitionId is not ("RCP-011" or "RCP-013" or "RCP-004" or
+                "RCP-005" or "RCP-008" or "RCP-009" or "RCP-012" or "RCP-006"));
+        foreach (var task in plan.Tasks) task.Enabled = false;
+        return plan;
+    }
     public static RoutinePlan CreateCurrentTemplate(Catalog catalog)
     {
         var plan=RoutinePlan.Create(catalog);

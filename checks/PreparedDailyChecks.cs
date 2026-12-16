@@ -193,6 +193,15 @@ static class PreparedDailyChecks
                 var copy=single.Copy();copy.Daily.ChallengeCountMode="fixed";Require(single.Daily.ChallengeCountMode=="available");
             }
         });
+        check("noncombat_plan_keeps_shop_and_donation_without_battles_or_authorizations",()=>
+        {
+            var daily=DailyExecutionCatalog.CreateNonCombatTemplate(catalog);
+            Require(daily.Tasks.Select(t=>t.DefinitionId).SequenceEqual(new[]{"RCP-011","RCP-013","BTN-370062323","RCP-004","RCP-005","RCP-008","RCP-009","RCP-012","RCP-006"}));
+            Require(daily.Tasks.All(t=>!t.Enabled && !t.Settings.AllowPointCurrency && !t.Daily.AllowSouls && !t.Daily.AllowContribution));
+            Require(new PlanValidator(catalog).Validate(daily).Count==0);
+            daily.Tasks[0].Enabled=true;
+            Require(!DailyExecutionCatalog.CreateNonCombatTemplate(catalog).Tasks[0].Enabled);
+        });
         check("legacy_template_adds_weekend_before_arena_without_changing_legacy_definitions",()=>
         {
             var old=RoutinePlan.Create(catalog);var current=DailyExecutionCatalog.CreateCurrentTemplate(catalog);
