@@ -6,6 +6,7 @@
     <img alt="Platform" src="https://img.shields.io/badge/Windows-10%20%2F%2011-262119?style=flat-square&labelColor=141518&color=CFA15A" />
     <img alt=".NET 10 WPF" src="https://img.shields.io/badge/.NET%2010-WPF-262119?style=flat-square&labelColor=141518&color=CFA15A" />
     <a href="../../releases/latest"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/DreamingDaisy/Zaomeng4-Assistant?style=flat-square&label=Release&labelColor=141518&color=62B388" /></a>
+    <a href="LICENSE"><img alt="License GPL-3.0" src="https://img.shields.io/badge/License-GPL--3.0-262119?style=flat-square&labelColor=141518&color=CFA15A" /></a>
   </p>
 </div>
 
@@ -140,6 +141,8 @@
 - 反馈 Bug 时，建议附上：**当前软件版本号**（可在「设置 → 软件更新」查看）、**具体操作步骤**、以及**报错提示或相关截图**；
 - 贴图前记得打开右上角或账号页的**「隐藏账号信息」**（或自行打码），避免暴露个人账号与存档隐私。
 
+> 如果「造梦行囊」帮你省下了不少日常时间，欢迎点击页面右上角的 **⭐ Star** 支持一下，让更多《造梦西游4》玩家在搜索时能直接找到这个免费开源版本，少踩收费倒卖的坑。
+
 ---
 
 ## 开发者构建与离线测试
@@ -180,8 +183,19 @@ dotnet run --project checks/DreamAssistant.Checks.csproj -c Release -- ./check-d
 
 ---
 
-## 致谢与声明
+## 开源协议与声明
 
+- 本项目基于 **[GNU General Public License v3.0 (GPL-3.0)](LICENSE)** 协议开源，任何二次修改与分发均须遵守 GPL-3.0 协议并保持源码开源。
 - 本项目仅供个人学习、资料整理与节省日常操作时间之用，与 4399 及《造梦西游4》官方无任何隶属关系。
 - 随包使用的第三方开源协议详见发布包内的 `ThirdPartyNotices` 目录。
 - 请合理游戏、遵守平台规则，涉及账号资产与不可逆操作请始终以游戏内实际状态为准。
+
+## Star History
+
+<a href="https://www.star-history.com/#DreamingDaisy/Zaomeng4-Assistant&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=DreamingDaisy/Zaomeng4-Assistant&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=DreamingDaisy/Zaomeng4-Assistant&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=DreamingDaisy/Zaomeng4-Assistant&type=Date" />
+ </picture>
+</a>
